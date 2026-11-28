@@ -1,40 +1,37 @@
-<!-- Processing 54 RSS feeds at 2026-11-28 11:01:22 UTC -->
-<!-- Processing: XKCD -->
+<!-- Processing 54 RSS feeds at 2026-11-28 19:14:42 UTC -->
+<!-- Processing: Penny Arcade -->
 <!-- Processing: Poorly Drawn Lines -->
 <!-- Processing: Garfield -->
-<!-- Processing: Questionable Content -->
+<!-- Processing: Dilbert -->
+<!-- Processing: Cyanide & Happiness -->
+<!-- Processing: Dinosaur Comics -->
 <!-- Processing: CNN Breaking News -->
+<!-- Processing: BBC World News -->
 <!-- Processing: BBC Breaking News -->
+<!-- Processing: Al Jazeera Breaking News -->
+<!-- Processing: NPR News -->
 <!-- Processing: CBC News -->
 <!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
-<!-- Processing: Reuters Top News -->
-<!-- Processing: Associated Press Breaking -->
 <!-- Processing: NBC News Breaking -->
 <!-- Processing: Sky News World -->
 <!-- Processing: TechCrunch -->
-<!-- Processing: O'Reilly Radar -->
+<!-- Processing: Ars Technica -->
 <!-- Processing: WIRED -->
 <!-- Processing: Slashdot -->
 <!-- Processing: Dev.to -->
 <!-- Processing: StackOverflow Blog -->
-<!-- Processing: Phoronix Linux News -->
-<!-- Processing: It's FOSS -->
+<!-- Processing: OMG! Ubuntu -->
 <!-- Processing: DistroWatch -->
-<!-- Processing: Linux.com -->
 <!-- Processing: Red Hat Blog -->
 <!-- Processing: Ubuntu Blog -->
-<!-- Processing: GitHub Blog -->
-<!-- Processing: GitLab Blog -->
 <!-- Processing: InfoQ -->
-<!-- Processing: DZone -->
-<!-- Processing: Martin Fowler -->
-<!-- Processing: Lifehacker -->
+<!-- Processing: Gizmodo -->
+<!-- Processing: Kotaku -->
 <!-- Processing: Boing Boing -->
-<!-- Processing: Schneier on Security -->
-<!-- Generated 8 new posts out of 31 feeds processed -->
+<!-- Generated 14 new posts out of 28 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">🗞️ Morning Brew News</h1>
-    <div class="newspaper-date">Saturday, November 28, 2026 - 11:01 UTC</div>
+    <h1 class="newspaper-title">📰 The Tech Tribune</h1>
+    <div class="newspaper-date">Saturday, November 28, 2026 - 19:14 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -50,6 +47,33 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">🚨 Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-globe"></span>
+                <span class="title"><a href="https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss" target="_blank">Israel’s Eisenkot offers immediate talks with Netanyahu to test seriousness</a></span>
+                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
+                <span class="time">2026-11-28 18:48</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg" alt="Argentina&#x27;s bid to stop Falklands oil drilling rejected" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-earth-americas"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss" target="_blank">Argentina&#x27;s bid to stop Falklands oil drilling rejected</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-11-28 18:01</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-radio"></span>
+                <span class="title"><a href="https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing" target="_blank">EPA says initial tests show no toxic lead contamination in Iowa following detonation</a></span>
+                <span class="feed">NPR Topics: News</span>
+                <span class="time">2026-11-28 17:32</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://e3.365dm.com/26/11/1920x1080/skynews-msf-gaza-palestinian_7418384.jpg?20261128082520" alt="Doctors Without Borders &#x27;outraged&#x27; after staff killed in Gaza" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -69,39 +93,12 @@
             </div>
         </div>
 <div class="story">
-            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_11/1795823989541_nn_sro_weather_friday_261127_S3_1920x1080-bmp3b4.jpg" alt="Mass power outages after Thanksgiving Day storms" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://e3.365dm.com/26/11/1920x1080/skynews-javier-milei-argentina_7418532.jpg?20261128132530" alt="UK makes demand to Argentina after court rejects Milei&#x27;s bid to block Falklands oil project" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
-                <span class="fa fa-fw fa-broadcast-tower"></span>
-                <span class="title"><a href="https://www.nbcnews.com/nightly-news/video/mass-power-outages-after-thanksgiving-day-storms-274286149762" target="_blank">Mass power outages after Thanksgiving Day storms</a></span>
-                <span class="feed">NBC News Top Stories</span>
-                <span class="time">2026-11-27 23:59</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bb1/live/dd63ff10-ea99-11f1-a094-5fdc692f3e33.jpg" alt="Spanish PM and rivals rally supporters in final pitch for votes" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-earth-americas"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss" target="_blank">Spanish PM and rivals rally supporters in final pitch for votes</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-11-27 21:55</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6ef/live/2c353ff0-ea95-11f1-a094-5fdc692f3e33.jpg" alt="Millions lose access to benefits and pensions services after &#x27;cyber incident&#x27;" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-flag"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/c8wy5p6pv2e2o?at_medium=RSS&at_campaign=rss" target="_blank">Millions lose access to benefits and pensions services after &#x27;cyber incident&#x27;</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-11-27 20:42</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/11/27/g-s1-156004/up-first-newsletter-thanksgiving-storm-black-friday-shopping-asylum-supreme-court" target="_blank">Thanksgiving storm batters East Coast. And, Black Friday sales to hit record levels</a></span>
-                <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-11-27 11:59</span>
+                <span class="fa fa-fw fa-satellite"></span>
+                <span class="title"><a href="https://news.sky.com/story/court-rejects-argentinas-bid-to-block-falklands-oil-drilling-project-13615287" target="_blank">UK makes demand to Argentina after court rejects Milei&#x27;s bid to block Falklands oil project</a></span>
+                <span class="feed">World News - Breaking international news and headlines | Sky News</span>
+                <span class="time">2026-11-28 00:01</span>
             </div>
         </div>
 </div>
@@ -109,6 +106,33 @@
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">💻 Technology</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://media.wired.com/photos/6945849bed16db374076daad/master/pass/Deal%20JBL%20Flip%207%20Bluetooth%20Speaker%20top%20art%20122025%20SOURCE%20Amazon.jpg" alt="Best JBL Black Friday Deals (2026): Save on JBL Flip 7 and More" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-bolt"></span>
+                <span class="title"><a href="https://www.wired.com/story/best-black-friday-jbl-deals-11-28-26/" target="_blank">Best JBL Black Friday Deals (2026): Save on JBL Flip 7 and More</a></span>
+                <span class="feed">WIRED</span>
+                <span class="time">2026-11-28 19:00</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-microchip"></span>
+                <span class="title"><a href="https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/" target="_blank">OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’</a></span>
+                <span class="feed">TechCrunch</span>
+                <span class="time">2026-11-28 17:46</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/11/IMG_9931-500x500.jpeg" alt="2026 Kindle Paperwhite review: Page-turn buttons are back, for a price" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-cog"></span>
+                <span class="title"><a href="https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/" target="_blank">2026 Kindle Paperwhite review: Page-turn buttons are back, for a price</a></span>
+                <span class="feed">Ars Technica</span>
+                <span class="time">2026-11-28 12:00</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://media.wired.com/photos/6affa2c5fc894cda63c23f38/master/pass/Roborock%E2%80%99s-Early-Black-Friday-Sale-Isn%E2%80%99t-One-to-Miss.jpg" alt="Best Black Friday Robot Vacuum Deals from Roborock (2026): Up to 60% Off" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -128,37 +152,10 @@
             </div>
         </div>
 <div class="story">
-            <img src="https://media.wired.com/photos/6b065b795e00c95c05adad67/master/pass/The-Best-Black-Friday-Mattress-Deals.jpg" alt="Black Friday Mattress Deals: Get Up to 55% Off (2026)" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-bolt"></span>
-                <span class="title"><a href="https://www.wired.com/story/black-friday-mattress-deals-11-27-2026/" target="_blank">Black Friday Mattress Deals: Get Up to 55% Off (2026)</a></span>
-                <span class="feed">WIRED</span>
-                <span class="time">2026-11-27 19:07</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-laptop"></span>
-                <span class="title"><a href="https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas" target="_blank">The absolute best Black Friday deals we’ve found (so far)</a></span>
-                <span class="feed">The Verge</span>
-                <span class="time">2026-11-27 18:59</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/11/black_friday_matrix-500x500-1795796102.jpg" alt="The best Black Friday deals Ars could find" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-cog"></span>
-                <span class="title"><a href="https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/" target="_blank">The best Black Friday deals Ars could find</a></span>
-                <span class="feed">Ars Technica</span>
-                <span class="time">2026-11-27 17:05</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="GTA VI: Console Shortages, Performance Showdowns, $1B More Sales, and Some Tech Issues" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Artists Are Quitting Facebook and Instagram Over Fears AI Will Steal Their Work" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://games.slashdot.org/story/26/11/28/0445221/gta-vi-console-shortages-performance-showdowns-1b-more-sales-and-some-tech-issues?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">GTA VI: Console Shortages, Performance Showdowns, $1B More Sales, and Some Tech Issues</a></span>
+                <span class="title"><a href="https://tech.slashdot.org/story/26/11/28/073256/artists-are-quitting-facebook-and-instagram-over-fears-ai-will-steal-their-work?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Artists Are Quitting Facebook and Instagram Over Fears AI Will Steal Their Work</a></span>
                 <span class="feed">Slashdot</span>
                 
             </div>
@@ -175,6 +172,24 @@
                 <span class="title"><a href="https://www.redhat.com/en/blog/futurum-research-study-why-97-percent-enterprise-it-teams-cannot-survive-cloud-cutoff" target="_blank">Futurum Research study: Why 97 percent of enterprise IT teams cannot survive a cloud cutoff</a></span>
                 <span class="feed">Red Hat Blog</span>
                 <span class="time">2026-11-30 00:00</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-code"></span>
+                <span class="title"><a href="https://dev.to/matthew_douglas_2fa684680/we-built-a-pipeline-that-makes-a-market-show-twice-a-day-the-first-episode-aired-on-schedule-iep" target="_blank">We built a pipeline that makes a market show twice a day. The first episode aired on schedule.</a></span>
+                <span class="feed">DEV Community</span>
+                <span class="time">2026-11-28 19:05</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://res.infoq.com/news/2026/11/google-long-context-training/en/headerimage/google-maxtext-training-1795880642734.jpeg" alt="Google Enhances its Open-Source MaxText Training Framework for Long-Context Training" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-info-circle"></span>
+                <span class="title"><a href="https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">Google Enhances its Open-Source MaxText Training Framework for Long-Context Training</a></span>
+                <span class="feed">InfoQ</span>
+                <span class="time">2026-11-28 16:00</span>
             </div>
         </div>
 <div class="story">
@@ -204,24 +219,6 @@
                 <span class="time">2026-11-28 10:08</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-code"></span>
-                <span class="title"><a href="https://dev.to/kestrelquant/stripping-the-ai-of-auto-tpsl-designing-iron-laws-as-guardrails-in-complex-trading-systems-35a7" target="_blank">Stripping the AI of Auto TP/SL: Designing &#x27;Iron Laws&#x27; as Guardrails in Complex Trading Systems</a></span>
-                <span class="feed">DEV Community</span>
-                <span class="time">2026-11-28 02:17</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-y"></span>
-                <span class="title"><a href="https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer" target="_blank">Credit card skimming scripts using WebRTC found on popular shopping sites</a></span>
-                <span class="feed">Hacker News</span>
-                <span class="time">2026-11-27 15:40</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section security-news" id="security">
@@ -236,20 +233,29 @@
                 <span class="time">2026-11-27 22:01</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-lock"></span>
-                <span class="title"><a href="https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html" target="_blank">Recent Outages Have Economic Causes</a></span>
-                <span class="feed">Schneier on Security</span>
-                <span class="time">2026-11-27 12:02</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">🎮 Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://kotaku.com/app/uploads/2025/11/bowser-painting-1280x720.jpg" alt="Former Nintendo Of America President Doug Bowser Blames Friend For AI Thanksgiving Post: ‘It Made Me Smile’" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://kotaku.com/former-nintendo-of-america-president-doug-bowser-blames-friend-for-ai-thanksgiving-post-it-made-me-smile-2001001578" target="_blank">Former Nintendo Of America President Doug Bowser Blames Friend For AI Thanksgiving Post: ‘It Made Me Smile’</a></span>
+                <span class="feed">Kotaku</span>
+                <span class="time">2026-11-28 18:51</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2023/08/aa-e1780597447163.jpg?fit=768%2C513&amp;quality=60&amp;ssl=1" alt="Jets clip wings before takeoff at Reagan National Airport" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-arrow-right"></span>
+                <span class="title"><a href="https://boingboing.net/2026/11/28/1124365.html" target="_blank">Jets clip wings before takeoff at Reagan National Airport</a></span>
+                <span class="feed">Boing Boing</span>
+                <span class="time">2026-11-28 17:25</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/11/popkin-two-headed-carpet-python.jpg?fit=1600%2C1200&amp;quality=60&amp;ssl=1" alt="This two-headed carpet python is one of the coolest pets a person could own" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -257,15 +263,6 @@
                 <span class="title"><a href="https://boingboing.net/2026/11/27/popkin-two-headed-carpet-python.html" target="_blank">This two-headed carpet python is one of the coolest pets a person could own</a></span>
                 <span class="feed">Boing Boing</span>
                 <span class="time">2026-11-28 01:38</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://kotaku.com/app/uploads/2026/11/thanksgaming-26-2-1280x720.jpg" alt="Fight The Bleak Friday Blues With 12 Incredible Indie Games To Slam On Your Wishlist" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://kotaku.com/fight-the-bleak-friday-blues-with-12-astonishing-indie-games-to-slam-on-your-wishlist-2001001287" target="_blank">Fight The Bleak Friday Blues With 12 Incredible Indie Games To Slam On Your Wishlist</a></span>
-                <span class="feed">Kotaku</span>
-                <span class="time">2026-11-27 16:00</span>
             </div>
         </div>
 </div>
@@ -287,8 +284,8 @@
 
 <div class="newspaper-footer">
     <div class="stats">
-        📊 Displayed: 23 | 📅 Last 24h: 23 | 📡 Total Sources: 41 | 📸 With Images: 259 |
-        🔄 Last Updated: 11:01 UTC
+        📊 Displayed: 23 | 📅 Last 24h: 28 | 📡 Total Sources: 41 | 📸 With Images: 263 |
+        🔄 Last Updated: 19:14 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
