@@ -1,40 +1,34 @@
-<!-- Processing 54 RSS feeds at 2026-11-29 17:15:32 UTC -->
+<!-- Processing 54 RSS feeds at 2026-11-29 23:26:46 UTC -->
 <!-- Processing: Saturday Morning Breakfast Cereal -->
 <!-- Processing: Penny Arcade -->
-<!-- Processing: Garfield -->
-<!-- Processing: Dilbert -->
+<!-- Processing: Poorly Drawn Lines -->
 <!-- Processing: Cyanide & Happiness -->
-<!-- Processing: Questionable Content -->
-<!-- Processing: Girl Genius -->
-<!-- Processing: Dinosaur Comics -->
 <!-- Processing: BBC World News -->
-<!-- Processing: Al Jazeera Breaking News -->
 <!-- Processing: NPR News -->
+<!-- Processing: CBC News -->
+<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
+<!-- Processing: Reuters Top News -->
 <!-- Processing: Reuters World News -->
-<!-- Processing: Associated Press Breaking -->
-<!-- Processing: ABC News Breaking -->
+<!-- Processing: NBC News Breaking -->
 <!-- Processing: Guardian World News -->
+<!-- Processing: Sky News World -->
 <!-- Processing: TechCrunch -->
+<!-- Processing: The Verge -->
+<!-- Processing: Ars Technica -->
+<!-- Processing: Slashdot -->
 <!-- Processing: Lobsters Python -->
 <!-- Processing: Hacker News -->
-<!-- Processing: Dev.to -->
 <!-- Processing: It's FOSS -->
-<!-- Processing: OMG! Ubuntu -->
-<!-- Processing: DistroWatch -->
 <!-- Processing: Linux.com -->
-<!-- Processing: GitHub Blog -->
-<!-- Processing: GitLab Blog -->
+<!-- Processing: Red Hat Blog -->
 <!-- Processing: DZone -->
-<!-- Processing: Coding Horror -->
-<!-- Processing: The Pragmatic Engineer -->
-<!-- Processing: Gizmodo -->
-<!-- Processing: Kotaku -->
+<!-- Processing: Lifehacker -->
 <!-- Processing: Boing Boing -->
-<!-- Processing: Krebs on Security -->
-<!-- Generated 10 new posts out of 32 feeds processed -->
+<!-- Processing: Schneier on Security -->
+<!-- Generated 10 new posts out of 25 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">🗞️ Fresh Feed Times</h1>
-    <div class="newspaper-date">Sunday, November 29, 2026 - 17:15 UTC</div>
+    <h1 class="newspaper-title">🗞️ Feed Forward Times</h1>
+    <div class="newspaper-date">Sunday, November 29, 2026 - 23:27 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -50,6 +44,24 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">🚨 Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-radio"></span>
+                <span class="title"><a href="https://www.npr.org/2026/11/29/nx-s1-6054932/spain-elections" target="_blank">SPAIN ELECTIONS</a></span>
+                <span class="feed">NPR Topics: News</span>
+                <span class="time">2026-11-29 22:23</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-03/260303-Sanchez-rs-082581.jpg" alt="Conservative and far-right parties poised for convincing victory in Spain’s elections" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-broadcast-tower"></span>
+                <span class="title"><a href="https://www.nbcnews.com/world/spain/polls-close-spain-election-rcna611812" target="_blank">Conservative and far-right parties poised for convincing victory in Spain’s elections</a></span>
+                <span class="feed">NBC News Top Stories</span>
+                <span class="time">2026-11-29 21:03</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -86,29 +98,38 @@
                 <span class="time">2026-11-29 14:47</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss" target="_blank">Somali American Uber driver attacked in Minneapolis dies from injuries</a></span>
-                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-11-29 07:13</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://s.abcnews.com/images/US/airport-gty-jt-261128_1795895661805_hpMain_4x3t_384.jpg" alt="2 earthquakes, aftershocks shake Los Angeles" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-tv"></span>
-                <span class="title"><a href="https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975" target="_blank">2 earthquakes, aftershocks shake Los Angeles</a></span>
-                <span class="feed">ABC News: Top Stories</span>
-                <span class="time">2026-11-29 04:47</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">💻 Technology</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-laptop"></span>
+                <span class="title"><a href="https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas" target="_blank">The best Cyber Monday deals you can already shop</a></span>
+                <span class="feed">The Verge</span>
+                <span class="time">2026-11-29 22:21</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-microchip"></span>
+                <span class="title"><a href="https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/" target="_blank">From smart contact lenses to smart bandages, tech is getting closer to the human body</a></span>
+                <span class="feed">TechCrunch</span>
+                <span class="time">2026-11-29 21:54</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/11/visionTOP-500x500.jpg" alt="Review: VisionQuest is a satisfying end to WandaVision trilogy" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-cog"></span>
+                <span class="title"><a href="https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/" target="_blank">Review: VisionQuest is a satisfying end to WandaVision trilogy</a></span>
+                <span class="feed">Ars Technica</span>
+                <span class="time">2026-11-29 18:23</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -136,33 +157,6 @@
                 <span class="time">2026-11-29 00:29</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://media.wired.com/photos/6b089bf933af9bd86d9db0c5/master/pass/Black-Friday-Deals.jpg" alt="2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-bolt"></span>
-                <span class="title"><a href="https://www.wired.com/story/best-black-friday-deals-11-28-2026/" target="_blank">2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM</a></span>
-                <span class="feed">WIRED</span>
-                <span class="time">2026-11-28 23:47</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-microchip"></span>
-                <span class="title"><a href="https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/" target="_blank">Iran reportedly used Starlink in military operations against U.S.</a></span>
-                <span class="feed">TechCrunch</span>
-                <span class="time">2026-11-28 22:28</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://media.wired.com/photos/6945849bed16db374076daad/master/pass/Deal%20JBL%20Flip%207%20Bluetooth%20Speaker%20top%20art%20122025%20SOURCE%20Amazon.jpg" alt="Best JBL Black Friday Deals (2026): Save on JBL Flip 7 and More" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-bolt"></span>
-                <span class="title"><a href="https://www.wired.com/story/best-black-friday-jbl-deals-11-28-26/" target="_blank">Best JBL Black Friday Deals (2026): Save on JBL Flip 7 and More</a></span>
-                <span class="feed">WIRED</span>
-                <span class="time">2026-11-28 19:00</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
@@ -175,6 +169,15 @@
                 <span class="title"><a href="https://www.redhat.com/en/blog/futurum-research-study-why-97-percent-enterprise-it-teams-cannot-survive-cloud-cutoff" target="_blank">Futurum Research study: Why 97 percent of enterprise IT teams cannot survive a cloud cutoff</a></span>
                 <span class="feed">Red Hat Blog</span>
                 <span class="time">2026-11-30 00:00</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-y"></span>
+                <span class="title"><a href="https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3" target="_blank">MIT cryptography workshop had a panel on &quot;Understanding the Anthropic results&quot;</a></span>
+                <span class="feed">Hacker News</span>
+                <span class="time">2026-11-29 21:46</span>
             </div>
         </div>
 <div class="story">
@@ -213,20 +216,29 @@
                 <span class="time">2026-11-29 02:24</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/news/SquashFS-AI-Patches" target="_blank">SquashFS Seeing A Lot Of Patch Activity To Deal With AI Nuisances</a></span>
-                <span class="feed">Phoronix</span>
-                <span class="time">2026-11-28 21:35</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">🎮 Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/11/dutchhitler.jpg?fit=1279%2C750&amp;quality=60&amp;ssl=1" alt="Hitler lookalike fined for inciting hatred" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-arrow-right"></span>
+                <span class="title"><a href="https://boingboing.net/2026/11/29/hitler-lookalike-fined-for-inciting-hatred.html" target="_blank">Hitler lookalike fined for inciting hatred</a></span>
+                <span class="feed">Boing Boing</span>
+                <span class="time">2026-11-29 23:14</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://lifehacker.com/imagery/articles/01M87FBY5AP5YAENNJ44277KNX/hero-image.png" alt="This Kindle Scribe Is 30% for Early Cyber Monday" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-life-ring"></span>
+                <span class="title"><a href="https://lifehacker.com/tech/kindle-scribe-early-cyber-monday-2026-sale?utm_medium=RSS" target="_blank">This Kindle Scribe Is 30% for Early Cyber Monday</a></span>
+                <span class="feed">Lifehacker</span>
+                <span class="time">2026-11-29 17:36</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/11/pratt.jpg?fit=1600%2C1000&amp;quality=60&amp;ssl=1" alt="Self-described &quot;Coach with Benefits&quot; jailed" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -234,33 +246,6 @@
                 <span class="title"><a href="https://boingboing.net/2026/11/28/self-described-coach-with-benefits-jailed.html" target="_blank">Self-described &quot;Coach with Benefits&quot; jailed</a></span>
                 <span class="feed">Boing Boing</span>
                 <span class="time">2026-11-29 00:54</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://kotaku.com/app/uploads/2026/11/ginuwineai-1280x840.jpg" alt="Ginuwine Drops AI-Made Beat-Em-Up About Breaking Into Sony And Stealing His Masters" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://kotaku.com/ginuwine-drops-ai-made-beat-em-up-about-breaking-into-sony-and-stealing-his-masters-2001001584" target="_blank">Ginuwine Drops AI-Made Beat-Em-Up About Breaking Into Sony And Stealing His Masters</a></span>
-                <span class="feed">Kotaku</span>
-                <span class="time">2026-11-28 22:26</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://kotaku.com/app/uploads/2025/11/bowser-painting-1280x720.jpg" alt="Former Nintendo Of America President Doug Bowser Blames Friend For AI Thanksgiving Post: ‘It Made Me Smile’" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://kotaku.com/former-nintendo-of-america-president-doug-bowser-blames-friend-for-ai-thanksgiving-post-it-made-me-smile-2001001578" target="_blank">Former Nintendo Of America President Doug Bowser Blames Friend For AI Thanksgiving Post: ‘It Made Me Smile’</a></span>
-                <span class="feed">Kotaku</span>
-                <span class="time">2026-11-28 18:51</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2023/08/aa-e1780597447163.jpg?fit=768%2C513&amp;quality=60&amp;ssl=1" alt="Jets clip wings before takeoff at Reagan National Airport" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-arrow-right"></span>
-                <span class="title"><a href="https://boingboing.net/2026/11/28/1124365.html" target="_blank">Jets clip wings before takeoff at Reagan National Airport</a></span>
-                <span class="feed">Boing Boing</span>
-                <span class="time">2026-11-28 17:25</span>
             </div>
         </div>
 </div>
@@ -282,8 +267,8 @@
 
 <div class="newspaper-footer">
     <div class="stats">
-        📊 Displayed: 23 | 📅 Last 24h: 31 | 📡 Total Sources: 41 | 📸 With Images: 265 |
-        🔄 Last Updated: 17:15 UTC
+        📊 Displayed: 22 | 📅 Last 24h: 26 | 📡 Total Sources: 41 | 📸 With Images: 267 |
+        🔄 Last Updated: 23:27 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
