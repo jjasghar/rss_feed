@@ -1,37 +1,40 @@
-<!-- Processing 54 RSS feeds at 2026-11-29 08:03:35 UTC -->
+<!-- Processing 54 RSS feeds at 2026-11-29 17:15:32 UTC -->
 <!-- Processing: Saturday Morning Breakfast Cereal -->
 <!-- Processing: Penny Arcade -->
-<!-- Processing: Poorly Drawn Lines -->
+<!-- Processing: Garfield -->
+<!-- Processing: Dilbert -->
 <!-- Processing: Cyanide & Happiness -->
 <!-- Processing: Questionable Content -->
+<!-- Processing: Girl Genius -->
 <!-- Processing: Dinosaur Comics -->
-<!-- Processing: BBC Breaking News -->
+<!-- Processing: BBC World News -->
 <!-- Processing: Al Jazeera Breaking News -->
-<!-- Processing: Reuters Top News -->
+<!-- Processing: NPR News -->
+<!-- Processing: Reuters World News -->
 <!-- Processing: Associated Press Breaking -->
 <!-- Processing: ABC News Breaking -->
+<!-- Processing: Guardian World News -->
 <!-- Processing: TechCrunch -->
-<!-- Processing: The Verge -->
-<!-- Processing: Ars Technica -->
-<!-- Processing: O'Reilly Radar -->
-<!-- Processing: WIRED -->
-<!-- Processing: Slashdot -->
 <!-- Processing: Lobsters Python -->
 <!-- Processing: Hacker News -->
-<!-- Processing: Phoronix Linux News -->
+<!-- Processing: Dev.to -->
+<!-- Processing: It's FOSS -->
 <!-- Processing: OMG! Ubuntu -->
+<!-- Processing: DistroWatch -->
 <!-- Processing: Linux.com -->
-<!-- Processing: Ubuntu Blog -->
 <!-- Processing: GitHub Blog -->
-<!-- Processing: InfoQ -->
-<!-- Processing: Martin Fowler -->
+<!-- Processing: GitLab Blog -->
+<!-- Processing: DZone -->
+<!-- Processing: Coding Horror -->
+<!-- Processing: The Pragmatic Engineer -->
+<!-- Processing: Gizmodo -->
+<!-- Processing: Kotaku -->
 <!-- Processing: Boing Boing -->
 <!-- Processing: Krebs on Security -->
-<!-- Processing: Schneier on Security -->
-<!-- Generated 8 new posts out of 29 feeds processed -->
+<!-- Generated 10 new posts out of 32 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">📰 The Content Chronicle</h1>
-    <div class="newspaper-date">Sunday, November 29, 2026 - 08:03 UTC</div>
+    <h1 class="newspaper-title">🗞️ Fresh Feed Times</h1>
+    <div class="newspaper-date">Sunday, November 29, 2026 - 17:15 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -51,6 +54,42 @@
             
             <div class="story-content">
                 <span class="fa fa-fw fa-globe"></span>
+                <span class="title"><a href="https://www.aljazeera.com/video/newsfeed/2026/11/29/what-voters-in-madrid-say-they-want-from-spains-election?traffic_source=rss" target="_blank">What voters in Madrid say they want from Spain’s election</a></span>
+                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
+                <span class="time">2026-11-29 16:51</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-radio"></span>
+                <span class="title"><a href="https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts" target="_blank">College Board says hackers likely used AI to access student accounts</a></span>
+                <span class="feed">NPR Topics: News</span>
+                <span class="time">2026-11-29 16:32</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://s.abcnews.com/images/Politics/rep_mike_mccaul_abc_cw_20261129_1795967820561_hpMain_4x3t_384.jpg" alt="House Republican says Trump intervening to get Huang reinstated not appropriate" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-tv"></span>
+                <span class="title"><a href="https://abcnews.com/Politics/house-republican-trump-intervention-jensen-huang-nvidia-reinstatement/story?id=138512296" target="_blank">House Republican says Trump intervening to get Huang reinstated not appropriate</a></span>
+                <span class="feed">ABC News: Top Stories</span>
+                <span class="time">2026-11-29 16:32</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png" alt="Israeli leadership rivals discuss differences but no more talks planned, reports say" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-earth-americas"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss" target="_blank">Israeli leadership rivals discuss differences but no more talks planned, reports say</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-11-29 14:47</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-globe"></span>
                 <span class="title"><a href="https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss" target="_blank">Somali American Uber driver attacked in Minneapolis dies from injuries</a></span>
                 <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
                 <span class="time">2026-11-29 07:13</span>
@@ -65,47 +104,20 @@
                 <span class="time">2026-11-29 04:47</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_11/1795910259220_wnn_dgr_earthquake_261128_S3_1920x1080-y7r754.jpg" alt="Magnitude 5 earthquake rattles Southern California" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-broadcast-tower"></span>
-                <span class="title"><a href="https://www.nbcnews.com/nightly-news/video/magnitude-5-earthquake-rattles-southern-california-274304581878" target="_blank">Magnitude 5 earthquake rattles Southern California</a></span>
-                <span class="feed">NBC News Top Stories</span>
-                <span class="time">2026-11-28 23:57</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york" target="_blank">After historic Macy&#x27;s Parade postponement, marching bands fundraise to stay in New York</a></span>
-                <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-11-28 22:30</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://s.abcnews.com/images/US/tree-down-storm-rt-jt-261128_1795888603418_hpMain_4x3t_384.jpg" alt="Potential weather trouble spots that could affect some holiday return travel Sunday" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-tv"></span>
-                <span class="title"><a href="https://abcnews.com/US/potential-weather-trouble-spots-affect-holiday-return-travel/story?id=138503641" target="_blank">Potential weather trouble spots that could affect some holiday return travel Sunday</a></span>
-                <span class="feed">ABC News: Top Stories</span>
-                <span class="time">2026-11-28 22:29</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss" target="_blank">Israel’s Eisenkot offers immediate talks with Netanyahu to test seriousness</a></span>
-                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-11-28 18:48</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">💻 Technology</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-microchip"></span>
+                <span class="title"><a href="https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/" target="_blank">TechCrunch Mobility: Uber and Nuro enter Waymo’s turf</a></span>
+                <span class="feed">TechCrunch</span>
+                <span class="time">2026-11-29 17:06</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://media.wired.com/photos/69248bc79646e5d0d46730d3/master/pass/Now's%20the%20Best%20Time%20to%20Upgrade%20to%20a%20Herman%20Miller%20Office%20Chair.png" alt="The Best Herman Miller Black Friday Deals on Office Chairs, Desks, and More" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -151,15 +163,6 @@
                 <span class="time">2026-11-28 19:00</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-microchip"></span>
-                <span class="title"><a href="https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/" target="_blank">OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’</a></span>
-                <span class="feed">TechCrunch</span>
-                <span class="time">2026-11-28 17:46</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
@@ -172,6 +175,33 @@
                 <span class="title"><a href="https://www.redhat.com/en/blog/futurum-research-study-why-97-percent-enterprise-it-teams-cannot-survive-cloud-cutoff" target="_blank">Futurum Research study: Why 97 percent of enterprise IT teams cannot survive a cloud cutoff</a></span>
                 <span class="feed">Red Hat Blog</span>
                 <span class="time">2026-11-30 00:00</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4uircsyicpv15x81v98z.gif" alt="Introducing Vahana: run MoE models bigger than your GPU, with the same bits on every device" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-code"></span>
+                <span class="title"><a href="https://dev.to/vahana/introducing-vahana-run-moe-models-bigger-than-your-gpu-with-the-same-bits-on-every-device-4d67" target="_blank">Introducing Vahana: run MoE models bigger than your GPU, with the same bits on every device</a></span>
+                <span class="feed">DEV Community</span>
+                <span class="time">2026-11-29 17:09</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-ubuntu"></span>
+                <span class="title"><a href="https://feed.itsfoss.com/link/24361/17543091/retro-games-linux" target="_blank">20 Classic and Retro-Themed Games You Can Play on Linux</a></span>
+                <span class="feed">It's FOSS</span>
+                <span class="time">2026-11-29 13:20</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-y"></span>
+                <span class="title"><a href="https://github.com/google-antigravity/antigravity-cli/issues/1890" target="_blank">Google Antigravity ACP using &quot;custom-agent&quot; consumes 4x quota per token</a></span>
+                <span class="feed">Hacker News</span>
+                <span class="time">2026-11-29 10:46</span>
             </div>
         </div>
 <div class="story">
@@ -192,33 +222,6 @@
                 <span class="time">2026-11-28 21:35</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-code"></span>
-                <span class="title"><a href="https://dev.to/matthew_douglas_2fa684680/we-built-a-pipeline-that-makes-a-market-show-twice-a-day-the-first-episode-aired-on-schedule-iep" target="_blank">We built a pipeline that makes a market show twice a day. The first episode aired on schedule.</a></span>
-                <span class="feed">DEV Community</span>
-                <span class="time">2026-11-28 19:05</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://res.infoq.com/news/2026/11/google-long-context-training/en/headerimage/google-maxtext-training-1795880642734.jpeg" alt="Google Enhances its Open-Source MaxText Training Framework for Long-Context Training" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-info-circle"></span>
-                <span class="title"><a href="https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">Google Enhances its Open-Source MaxText Training Framework for Long-Context Training</a></span>
-                <span class="feed">InfoQ</span>
-                <span class="time">2026-11-28 16:00</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-code"></span>
-                <span class="title"><a href="https://dev.to/damogallagher/cloudwatch-otel-enrichment-promql-on-aws-metrics-and-the-paid-default-3m09" target="_blank">CloudWatch OTel Enrichment: PromQL on AWS Metrics, and the Paid Default</a></span>
-                <span class="feed">DEV Community</span>
-                <span class="time">2026-11-28 11:00</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section lifestyle-news" id="lifestyle">
@@ -231,6 +234,15 @@
                 <span class="title"><a href="https://boingboing.net/2026/11/28/self-described-coach-with-benefits-jailed.html" target="_blank">Self-described &quot;Coach with Benefits&quot; jailed</a></span>
                 <span class="feed">Boing Boing</span>
                 <span class="time">2026-11-29 00:54</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://kotaku.com/app/uploads/2026/11/ginuwineai-1280x840.jpg" alt="Ginuwine Drops AI-Made Beat-Em-Up About Breaking Into Sony And Stealing His Masters" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://kotaku.com/ginuwine-drops-ai-made-beat-em-up-about-breaking-into-sony-and-stealing-his-masters-2001001584" target="_blank">Ginuwine Drops AI-Made Beat-Em-Up About Breaking Into Sony And Stealing His Masters</a></span>
+                <span class="feed">Kotaku</span>
+                <span class="time">2026-11-28 22:26</span>
             </div>
         </div>
 <div class="story">
@@ -251,27 +263,18 @@
                 <span class="time">2026-11-28 17:25</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://lifehacker.com/imagery/articles/01M787GCMY3SJ8XXY4JD5NJ4E7/hero-image.jpg" alt="The Best Last Minute Black Friday Deals on Peloton Bikes, Treads, and Rowers" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-life-ring"></span>
-                <span class="title"><a href="https://lifehacker.com/health/best-last-minute-peloton-deals-black-friday-2026?utm_medium=RSS" target="_blank">The Best Last Minute Black Friday Deals on Peloton Bikes, Treads, and Rowers</a></span>
-                <span class="feed">Lifehacker</span>
-                <span class="time">2026-11-28 15:08</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
 <h2 class="section-header">🎨 Daily Comics</h2>
 <div class="stories-container">
 <div class="story">
-            <img src="https://www.smbc-comics.com/comics/1795732598-20261128.webp" alt="Saturday Morning Breakfast Cereal - Mustache" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://www.smbc-comics.com/comics/1795915253-20261129.webp" alt="Saturday Morning Breakfast Cereal - Pray" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-smile"></span>
-                <span class="title"><a href="https://www.smbc-comics.com/comic/mustache" target="_blank">Saturday Morning Breakfast Cereal - Mustache</a></span>
+                <span class="title"><a href="https://www.smbc-comics.com/comic/pray-3" target="_blank">Saturday Morning Breakfast Cereal - Pray</a></span>
                 <span class="feed">Saturday Morning Breakfast Cereal</span>
-                <span class="time">2026-11-28 16:20</span>
+                <span class="time">2026-11-29 16:20</span>
             </div>
         </div>
 </div>
@@ -279,8 +282,8 @@
 
 <div class="newspaper-footer">
     <div class="stats">
-        📊 Displayed: 23 | 📅 Last 24h: 29 | 📡 Total Sources: 41 | 📸 With Images: 265 |
-        🔄 Last Updated: 08:03 UTC
+        📊 Displayed: 23 | 📅 Last 24h: 31 | 📡 Total Sources: 41 | 📸 With Images: 265 |
+        🔄 Last Updated: 17:15 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
