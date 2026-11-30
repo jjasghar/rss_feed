@@ -1,37 +1,35 @@
-<!-- Processing 54 RSS feeds at 2026-11-30 04:55:11 UTC -->
-<!-- Processing: Saturday Morning Breakfast Cereal -->
-<!-- Processing: Cyanide & Happiness -->
+<!-- Processing 54 RSS feeds at 2026-11-30 16:21:17 UTC -->
+<!-- Processing: XKCD -->
+<!-- Processing: Penny Arcade -->
+<!-- Processing: Garfield -->
 <!-- Processing: Questionable Content -->
+<!-- Processing: Girl Genius -->
 <!-- Processing: CNN Top Stories -->
 <!-- Processing: CNN Breaking News -->
-<!-- Processing: BBC World News -->
 <!-- Processing: BBC Breaking News -->
-<!-- Processing: Reuters World News -->
+<!-- Processing: CBC News -->
+<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
 <!-- Processing: Associated Press Breaking -->
-<!-- Processing: NBC News Breaking -->
-<!-- Processing: Guardian World News -->
+<!-- Processing: ABC News Breaking -->
 <!-- Processing: TechCrunch -->
-<!-- Processing: The Verge -->
+<!-- Processing: Ars Technica -->
 <!-- Processing: O'Reilly Radar -->
-<!-- Processing: WIRED -->
 <!-- Processing: Slashdot -->
-<!-- Processing: Lobsters Python -->
+<!-- Processing: Hacker News -->
 <!-- Processing: Phoronix Linux News -->
 <!-- Processing: It's FOSS -->
-<!-- Processing: OMG! Ubuntu -->
 <!-- Processing: DistroWatch -->
-<!-- Processing: Red Hat Blog -->
-<!-- Processing: Ubuntu Blog -->
+<!-- Processing: GitLab Blog -->
+<!-- Processing: InfoQ -->
+<!-- Processing: DZone -->
 <!-- Processing: Martin Fowler -->
-<!-- Processing: Coding Horror -->
 <!-- Processing: The Pragmatic Engineer -->
-<!-- Processing: Lifehacker -->
-<!-- Processing: Gizmodo -->
-<!-- Processing: Krebs on Security -->
-<!-- Generated 10 new posts out of 29 feeds processed -->
+<!-- Processing: Kotaku -->
+<!-- Processing: Schneier on Security -->
+<!-- Generated 13 new posts out of 26 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">🗞️ News Nugget Herald</h1>
-    <div class="newspaper-date">Monday, November 30, 2026 - 04:55 UTC</div>
+    <h1 class="newspaper-title">🗞️ Digital Daily</h1>
+    <div class="newspaper-date">Monday, November 30, 2026 - 16:21 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -47,6 +45,24 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">🚨 Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d37/live/36c0f650-e8e0-11f1-a3b9-79c60ec9ab33.jpg" alt="Two men plead guilty to burglary at home of William and Catherine" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-flag"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cqm25l1m7rl5o?at_medium=RSS&at_campaign=rss" target="_blank">Two men plead guilty to burglary at home of William and Catherine</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-11-30 15:26</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://s.abcnews.com/images/US/nvidia-1-rt-gmh-261117_1794932603918_hpMain_4x3t_384.jpg" alt="Nvidia announces new measures on national security, export control compliance" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-tv"></span>
+                <span class="title"><a href="https://abcnews.com/Business/nvidia-announces-new-measures-national-security-export-control/story?id=138534267" target="_blank">Nvidia announces new measures on national security, export control compliance</a></span>
+                <span class="feed">ABC News: Top Stories</span>
+                <span class="time">2026-11-30 15:23</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5b4e/live/76ec7f10-ec2d-11f1-a116-1d5ead48141a.jpg" alt="Government to unveil &#x27;once-in-a-generation&#x27; curriculum overhaul" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -83,29 +99,29 @@
                 <span class="time">2026-11-29 22:23</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-03/260303-Sanchez-rs-082581.jpg" alt="Conservative and far-right parties poised for convincing victory in Spain’s elections" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-broadcast-tower"></span>
-                <span class="title"><a href="https://www.nbcnews.com/world/spain/polls-close-spain-election-rcna611812" target="_blank">Conservative and far-right parties poised for convincing victory in Spain’s elections</a></span>
-                <span class="feed">NBC News Top Stories</span>
-                <span class="time">2026-11-29 21:03</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/video/newsfeed/2026/11/29/what-voters-in-madrid-say-they-want-from-spains-election?traffic_source=rss" target="_blank">What voters in Madrid say they want from Spain’s election</a></span>
-                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-11-29 16:51</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">💻 Technology</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-microchip"></span>
+                <span class="title"><a href="https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/" target="_blank">Nvidia tightens chip controls with new hires and tracking requirements</a></span>
+                <span class="feed">TechCrunch</span>
+                <span class="time">2026-11-30 16:15</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2280120373-500x500.jpg" alt="OpenAI says Apple is trying to crush its hardware ambitions" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-cog"></span>
+                <span class="title"><a href="https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/" target="_blank">OpenAI says Apple is trying to crush its hardware ambitions</a></span>
+                <span class="feed">Ars Technica</span>
+                <span class="time">2026-11-30 14:40</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://media.wired.com/photos/6b04c7dbd465d36db5e33dd5/master/pass/_Apple-2026-MacBook-Air.jpg" alt="The Best Cyber Monday MacBook Deals Take Up to $300 Off" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -142,29 +158,47 @@
                 <span class="time">2026-11-29 21:54</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/11/visionTOP-500x500.jpg" alt="Review: VisionQuest is a satisfying end to WandaVision trilogy" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-cog"></span>
-                <span class="title"><a href="https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/" target="_blank">Review: VisionQuest is a satisfying end to WandaVision trilogy</a></span>
-                <span class="feed">Ars Technica</span>
-                <span class="time">2026-11-29 18:23</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-microchip"></span>
-                <span class="title"><a href="https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/" target="_blank">TechCrunch Mobility: Uber and Nuro enter Waymo’s turf</a></span>
-                <span class="feed">TechCrunch</span>
-                <span class="time">2026-11-29 17:06</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">🛠️ Development</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg" alt="DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-info-circle"></span>
+                <span class="title"><a href="https://www.infoq.com/news/2026/11/doordash-decoupled-search/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning</a></span>
+                <span class="feed">InfoQ</span>
+                <span class="time">2026-11-30 14:55</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-linux"></span>
+                <span class="title"><a href="https://www.phoronix.com/review/amd-opteron-epyc-zen6" target="_blank">AMD Server Performance Up 200x Geo Mean &amp; 13,402x Peak In Under 20 Years: Opteron vs. 6th Gen EPYC Benchmarks</a></span>
+                <span class="feed">Phoronix</span>
+                <span class="time">2026-11-30 14:40</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-ubuntu"></span>
+                <span class="title"><a href="https://feed.itsfoss.com/link/24361/17543588/virola-review" target="_blank">We Tested This Lightweight, Self-Hosted Team Messenger With Video Calls</a></span>
+                <span class="feed">It's FOSS</span>
+                <span class="time">2026-11-30 13:26</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-y"></span>
+                <span class="title"><a href="https://weights-as-code.pages.dev/" target="_blank">I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)</a></span>
+                <span class="feed">Hacker News</span>
+                <span class="time">2026-11-30 13:00</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2025/08/INTELLIJ-IDEA.jpg?resize=406%2C232&amp;ssl=1" alt="JetBrains IDEs now use GPU rendering by default on Wayland" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -183,40 +217,18 @@
                 <span class="time">2026-11-30 00:00</span>
             </div>
         </div>
+</div>
+</div>
+<div class="news-section security-news" id="security">
+<h2 class="section-header">🔒 Security</h2>
+<div class="stories-container">
 <div class="story">
             
             <div class="story-content">
-                <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/news/Linux-7.4-rc5-Released" target="_blank">Linux 7.4-rc5 Released: &quot;Another Huge RC&quot; With All The AI Activity</a></span>
-                <span class="feed">Phoronix</span>
-                <span class="time">2026-11-29 22:38</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-y"></span>
-                <span class="title"><a href="https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3" target="_blank">MIT cryptography workshop had a panel on &quot;Understanding the Anthropic results&quot;</a></span>
-                <span class="feed">Hacker News</span>
-                <span class="time">2026-11-29 21:46</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4uircsyicpv15x81v98z.gif" alt="Introducing Vahana: run MoE models bigger than your GPU, with the same bits on every device" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-code"></span>
-                <span class="title"><a href="https://dev.to/vahana/introducing-vahana-run-moe-models-bigger-than-your-gpu-with-the-same-bits-on-every-device-4d67" target="_blank">Introducing Vahana: run MoE models bigger than your GPU, with the same bits on every device</a></span>
-                <span class="feed">DEV Community</span>
-                <span class="time">2026-11-29 17:09</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-ubuntu"></span>
-                <span class="title"><a href="https://feed.itsfoss.com/link/24361/17543091/retro-games-linux" target="_blank">20 Classic and Retro-Themed Games You Can Play on Linux</a></span>
-                <span class="feed">It's FOSS</span>
-                <span class="time">2026-11-29 13:20</span>
+                <span class="fa fa-fw fa-lock"></span>
+                <span class="title"><a href="https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html" target="_blank">Reclaiming AI for the Public Good</a></span>
+                <span class="feed">Schneier on Security</span>
+                <span class="time">2026-11-30 12:03</span>
             </div>
         </div>
 </div>
@@ -224,6 +236,15 @@
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">🎮 Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://kotaku.com/app/uploads/2025/11/mass-effect-krogan-civil-war-1.jpg" alt="As EA Wipes BioWare’s History From The Internet, Fans Make Moves To Preserve It" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://kotaku.com/bioware-website-mass-effect-save-archive-ea-concept-art-blogs-2001001910" target="_blank">As EA Wipes BioWare’s History From The Internet, Fans Make Moves To Preserve It</a></span>
+                <span class="feed">Kotaku</span>
+                <span class="time">2026-11-30 16:00</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/11/dutchhitler.jpg?fit=1279%2C750&amp;quality=60&amp;ssl=1" alt="Hitler lookalike fined for inciting hatred" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -248,6 +269,15 @@
 <h2 class="section-header">🎨 Daily Comics</h2>
 <div class="stories-container">
 <div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://www.penny-arcade.com/comic/2026/11/30/resinant-evil" target="_blank">Resinant Evil</a></span>
+                <span class="feed">Penny Arcade</span>
+                <span class="time">2026-11-30 08:01</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://www.questionablecontent.net/comics/5971.png" alt="Drinks And A Show" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-music"></span>
@@ -256,22 +286,13 @@
                 <span class="time">2026-11-30 01:40</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://www.smbc-comics.com/comics/1795915253-20261129.webp" alt="Saturday Morning Breakfast Cereal - Pray" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-smile"></span>
-                <span class="title"><a href="https://www.smbc-comics.com/comic/pray-3" target="_blank">Saturday Morning Breakfast Cereal - Pray</a></span>
-                <span class="feed">Saturday Morning Breakfast Cereal</span>
-                <span class="time">2026-11-29 16:20</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        📊 Displayed: 22 | 📅 Last 24h: 27 | 📡 Total Sources: 41 | 📸 With Images: 270 |
-        🔄 Last Updated: 04:55 UTC
+        📊 Displayed: 24 | 📅 Last 24h: 33 | 📡 Total Sources: 41 | 📸 With Images: 267 |
+        🔄 Last Updated: 16:21 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
