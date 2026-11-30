@@ -1,34 +1,37 @@
-<!-- Processing 54 RSS feeds at 2026-11-29 23:26:46 UTC -->
+<!-- Processing 54 RSS feeds at 2026-11-30 04:55:11 UTC -->
 <!-- Processing: Saturday Morning Breakfast Cereal -->
-<!-- Processing: Penny Arcade -->
-<!-- Processing: Poorly Drawn Lines -->
 <!-- Processing: Cyanide & Happiness -->
+<!-- Processing: Questionable Content -->
+<!-- Processing: CNN Top Stories -->
+<!-- Processing: CNN Breaking News -->
 <!-- Processing: BBC World News -->
-<!-- Processing: NPR News -->
-<!-- Processing: CBC News -->
-<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
-<!-- Processing: Reuters Top News -->
+<!-- Processing: BBC Breaking News -->
 <!-- Processing: Reuters World News -->
+<!-- Processing: Associated Press Breaking -->
 <!-- Processing: NBC News Breaking -->
 <!-- Processing: Guardian World News -->
-<!-- Processing: Sky News World -->
 <!-- Processing: TechCrunch -->
 <!-- Processing: The Verge -->
-<!-- Processing: Ars Technica -->
+<!-- Processing: O'Reilly Radar -->
+<!-- Processing: WIRED -->
 <!-- Processing: Slashdot -->
 <!-- Processing: Lobsters Python -->
-<!-- Processing: Hacker News -->
+<!-- Processing: Phoronix Linux News -->
 <!-- Processing: It's FOSS -->
-<!-- Processing: Linux.com -->
+<!-- Processing: OMG! Ubuntu -->
+<!-- Processing: DistroWatch -->
 <!-- Processing: Red Hat Blog -->
-<!-- Processing: DZone -->
+<!-- Processing: Ubuntu Blog -->
+<!-- Processing: Martin Fowler -->
+<!-- Processing: Coding Horror -->
+<!-- Processing: The Pragmatic Engineer -->
 <!-- Processing: Lifehacker -->
-<!-- Processing: Boing Boing -->
-<!-- Processing: Schneier on Security -->
-<!-- Generated 10 new posts out of 25 feeds processed -->
+<!-- Processing: Gizmodo -->
+<!-- Processing: Krebs on Security -->
+<!-- Generated 10 new posts out of 29 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">🗞️ Feed Forward Times</h1>
-    <div class="newspaper-date">Sunday, November 29, 2026 - 23:27 UTC</div>
+    <h1 class="newspaper-title">🗞️ News Nugget Herald</h1>
+    <div class="newspaper-date">Monday, November 30, 2026 - 04:55 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -44,6 +47,33 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">🚨 Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5b4e/live/76ec7f10-ec2d-11f1-a116-1d5ead48141a.jpg" alt="Government to unveil &#x27;once-in-a-generation&#x27; curriculum overhaul" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-flag"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss" target="_blank">Government to unveil &#x27;once-in-a-generation&#x27; curriculum overhaul</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-11-30 04:18</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9287/live/879a8670-ec61-11f1-99b6-a35a62fa4264.jpg" alt="Watch: Spain&#x27;s far right celebrates as it eyes role in power for first time in 51 years" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-earth-americas"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss" target="_blank">Watch: Spain&#x27;s far right celebrates as it eyes role in power for first time in 51 years</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-11-30 02:40</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-11/161128-LAX-earthquake-aa-310-d6307b.jpg" alt="Here’s the biggest news you missed this weekend" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-broadcast-tower"></span>
+                <span class="title"><a href="https://www.nbcnews.com/news/us-news/weekend-rundown-november-29-rcna611671" target="_blank">Here’s the biggest news you missed this weekend</a></span>
+                <span class="feed">NBC News Top Stories</span>
+                <span class="time">2026-11-29 23:00</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -71,38 +101,29 @@
                 <span class="time">2026-11-29 16:51</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts" target="_blank">College Board says hackers likely used AI to access student accounts</a></span>
-                <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-11-29 16:32</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://s.abcnews.com/images/Politics/rep_mike_mccaul_abc_cw_20261129_1795967820561_hpMain_4x3t_384.jpg" alt="House Republican says Trump intervening to get Huang reinstated not appropriate" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-tv"></span>
-                <span class="title"><a href="https://abcnews.com/Politics/house-republican-trump-intervention-jensen-huang-nvidia-reinstatement/story?id=138512296" target="_blank">House Republican says Trump intervening to get Huang reinstated not appropriate</a></span>
-                <span class="feed">ABC News: Top Stories</span>
-                <span class="time">2026-11-29 16:32</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png" alt="Israeli leadership rivals discuss differences but no more talks planned, reports say" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-earth-americas"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss" target="_blank">Israeli leadership rivals discuss differences but no more talks planned, reports say</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-11-29 14:47</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">💻 Technology</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://media.wired.com/photos/6b04c7dbd465d36db5e33dd5/master/pass/_Apple-2026-MacBook-Air.jpg" alt="The Best Cyber Monday MacBook Deals Take Up to $300 Off" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-bolt"></span>
+                <span class="title"><a href="https://www.wired.com/story/best-cyber-monday-macbook-deals-11-29-2026/" target="_blank">The Best Cyber Monday MacBook Deals Take Up to $300 Off</a></span>
+                <span class="feed">WIRED</span>
+                <span class="time">2026-11-30 02:13</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-microchip"></span>
+                <span class="title"><a href="https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/" target="_blank">India’s Astrobase raises $75M to build SpaceX-style reusable rockets</a></span>
+                <span class="feed">TechCrunch</span>
+                <span class="time">2026-11-30 00:00</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -139,29 +160,20 @@
                 <span class="time">2026-11-29 17:06</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://media.wired.com/photos/69248bc79646e5d0d46730d3/master/pass/Now's%20the%20Best%20Time%20to%20Upgrade%20to%20a%20Herman%20Miller%20Office%20Chair.png" alt="The Best Herman Miller Black Friday Deals on Office Chairs, Desks, and More" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-bolt"></span>
-                <span class="title"><a href="https://www.wired.com/story/herman-miller-black-friday-sale-11-28-2026/" target="_blank">The Best Herman Miller Black Friday Deals on Office Chairs, Desks, and More</a></span>
-                <span class="feed">WIRED</span>
-                <span class="time">2026-11-29 02:00</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-laptop"></span>
-                <span class="title"><a href="https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas" target="_blank">Almost every great Black Friday deal is still available</a></span>
-                <span class="feed">The Verge</span>
-                <span class="time">2026-11-29 00:29</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">🛠️ Development</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2025/08/INTELLIJ-IDEA.jpg?resize=406%2C232&amp;ssl=1" alt="JetBrains IDEs now use GPU rendering by default on Wayland" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-ubuntu"></span>
+                <span class="title"><a href="https://www.omgubuntu.co.uk/2026/11/jetbrains-gpu-rendering-on-wayland" target="_blank">JetBrains IDEs now use GPU rendering by default on Wayland</a></span>
+                <span class="feed">OMG! Ubuntu</span>
+                <span class="time">2026-11-30 04:28</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -169,6 +181,15 @@
                 <span class="title"><a href="https://www.redhat.com/en/blog/futurum-research-study-why-97-percent-enterprise-it-teams-cannot-survive-cloud-cutoff" target="_blank">Futurum Research study: Why 97 percent of enterprise IT teams cannot survive a cloud cutoff</a></span>
                 <span class="feed">Red Hat Blog</span>
                 <span class="time">2026-11-30 00:00</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-linux"></span>
+                <span class="title"><a href="https://www.phoronix.com/news/Linux-7.4-rc5-Released" target="_blank">Linux 7.4-rc5 Released: &quot;Another Huge RC&quot; With All The AI Activity</a></span>
+                <span class="feed">Phoronix</span>
+                <span class="time">2026-11-29 22:38</span>
             </div>
         </div>
 <div class="story">
@@ -198,24 +219,6 @@
                 <span class="time">2026-11-29 13:20</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-y"></span>
-                <span class="title"><a href="https://github.com/google-antigravity/antigravity-cli/issues/1890" target="_blank">Google Antigravity ACP using &quot;custom-agent&quot; consumes 4x quota per token</a></span>
-                <span class="feed">Hacker News</span>
-                <span class="time">2026-11-29 10:46</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-y"></span>
-                <span class="title"><a href="https://www.attentionshoppers.net/" target="_blank">Attention Kmart shoppers – music played over the store PA</a></span>
-                <span class="feed">Hacker News</span>
-                <span class="time">2026-11-29 02:24</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section lifestyle-news" id="lifestyle">
@@ -239,20 +242,20 @@
                 <span class="time">2026-11-29 17:36</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/11/pratt.jpg?fit=1600%2C1000&amp;quality=60&amp;ssl=1" alt="Self-described &quot;Coach with Benefits&quot; jailed" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-arrow-right"></span>
-                <span class="title"><a href="https://boingboing.net/2026/11/28/self-described-coach-with-benefits-jailed.html" target="_blank">Self-described &quot;Coach with Benefits&quot; jailed</a></span>
-                <span class="feed">Boing Boing</span>
-                <span class="time">2026-11-29 00:54</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
 <h2 class="section-header">🎨 Daily Comics</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://www.questionablecontent.net/comics/5971.png" alt="Drinks And A Show" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-music"></span>
+                <span class="title"><a href="https://questionablecontent.net/view.php?comic=5971" target="_blank">Drinks And A Show</a></span>
+                <span class="feed">QC RSS v2</span>
+                <span class="time">2026-11-30 01:40</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://www.smbc-comics.com/comics/1795915253-20261129.webp" alt="Saturday Morning Breakfast Cereal - Pray" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -267,8 +270,8 @@
 
 <div class="newspaper-footer">
     <div class="stats">
-        📊 Displayed: 22 | 📅 Last 24h: 26 | 📡 Total Sources: 41 | 📸 With Images: 267 |
-        🔄 Last Updated: 23:27 UTC
+        📊 Displayed: 22 | 📅 Last 24h: 27 | 📡 Total Sources: 41 | 📸 With Images: 270 |
+        🔄 Last Updated: 04:55 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
