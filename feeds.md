@@ -1,34 +1,37 @@
-<!-- Processing 54 RSS feeds at 2026-12-01 07:23:39 UTC -->
+<!-- Processing 54 RSS feeds at 2026-12-02 05:08:11 UTC -->
+<!-- Processing: XKCD -->
+<!-- Processing: Saturday Morning Breakfast Cereal -->
 <!-- Processing: Poorly Drawn Lines -->
-<!-- Processing: Dilbert -->
-<!-- Processing: Cyanide & Happiness -->
 <!-- Processing: Questionable Content -->
 <!-- Processing: Girl Genius -->
-<!-- Processing: CNN Top Stories -->
+<!-- Processing: Dinosaur Comics -->
 <!-- Processing: CNN Breaking News -->
-<!-- Processing: BBC World News -->
 <!-- Processing: BBC Breaking News -->
-<!-- Processing: Al Jazeera Breaking News -->
-<!-- Processing: Reuters Top News -->
+<!-- Processing: NPR News -->
+<!-- Processing: CBC News -->
+<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
 <!-- Processing: Reuters World News -->
 <!-- Processing: Associated Press Breaking -->
-<!-- Processing: Guardian World News -->
-<!-- Processing: TechCrunch -->
-<!-- Processing: The Verge -->
-<!-- Processing: Ars Technica -->
-<!-- Processing: O'Reilly Radar -->
+<!-- Processing: ABC News Breaking -->
+<!-- Processing: Sky News World -->
 <!-- Processing: WIRED -->
+<!-- Processing: Slashdot -->
 <!-- Processing: Hacker News -->
-<!-- Processing: It's FOSS -->
-<!-- Processing: Red Hat Blog -->
-<!-- Processing: InfoQ -->
-<!-- Processing: Martin Fowler -->
-<!-- Processing: Gizmodo -->
+<!-- Processing: Dev.to -->
+<!-- Processing: StackOverflow Blog -->
+<!-- Processing: DistroWatch -->
+<!-- Processing: Linux.com -->
+<!-- Processing: GitHub Blog -->
+<!-- Processing: GitLab Blog -->
+<!-- Processing: Coding Horror -->
+<!-- Processing: The Pragmatic Engineer -->
+<!-- Processing: Lifehacker -->
 <!-- Processing: Kotaku -->
-<!-- Generated 13 new posts out of 26 feeds processed -->
+<!-- Processing: Schneier on Security -->
+<!-- Generated 19 new posts out of 28 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">🗞️ Feed & Fortune</h1>
-    <div class="newspaper-date">Tuesday, December 01, 2026 - 07:23 UTC</div>
+    <h1 class="newspaper-title">📰 The Info Gazette</h1>
+    <div class="newspaper-date">Wednesday, December 02, 2026 - 05:08 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -44,6 +47,42 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">🚨 Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/94f4/live/af7d94f0-edc1-11f1-99a1-253766e7ad8b.jpg" alt="Tributes paid to &#x27;titan of British cinema&#x27; Sir Michael Caine" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-flag"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss" target="_blank">Tributes paid to &#x27;titan of British cinema&#x27; Sir Michael Caine</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-02 01:34</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://s.abcnews.com/images/US/epstein-main_1796129113910_hpMain_4x3t_384.jpg" alt="House overwhelmingly passes 2nd Epstein files transparency bill" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-tv"></span>
+                <span class="title"><a href="https://abcnews.com/US/house-vote-2nd-epstein-files-transparency-bill-seeking/story?id=138559138" target="_blank">House overwhelmingly passes 2nd Epstein files transparency bill</a></span>
+                <span class="feed">ABC News: Top Stories</span>
+                <span class="time">2026-12-02 01:03</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-radio"></span>
+                <span class="title"><a href="https://www.npr.org/2026/12/01/nx-s1-6060121/faa-administrator-bedford-house-committee-air-traffic-control" target="_blank">FAA head details causes behind November national ground stop</a></span>
+                <span class="feed">NPR Topics: News</span>
+                <span class="time">2026-12-02 00:05</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://e3.365dm.com/26/12/1920x1080/skynews-warren-buffett-us_7421991.jpg?20261201232318" alt="Legendary US investor and billionaire Warren Buffett dies" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-satellite"></span>
+                <span class="title"><a href="https://news.sky.com/story/legendary-us-investor-and-philanthropist-warren-buffett-dies-aged-96-13619005" target="_blank">Legendary US investor and billionaire Warren Buffett dies</a></span>
+                <span class="feed">World News - Breaking international news and headlines | Sky News</span>
+                <span class="time">2026-12-01 23:10</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -62,38 +101,20 @@
                 <span class="time">2026-12-01 06:12</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d219/live/12cc6f30-eca6-11f1-99a1-253766e7ad8b.jpg" alt="Power of attorney expert tried to seize control of elderly sisters&#x27; money, BBC finds" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-flag"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cqy7r6nrkzv2o?at_medium=RSS&at_campaign=rss" target="_blank">Power of attorney expert tried to seize control of elderly sisters&#x27; money, BBC finds</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-01 06:00</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d37/live/36c0f650-e8e0-11f1-a3b9-79c60ec9ab33.jpg" alt="Two men plead guilty to burglary at home of William and Catherine" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-flag"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cqm25l1m7rl5o?at_medium=RSS&at_campaign=rss" target="_blank">Two men plead guilty to burglary at home of William and Catherine</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-11-30 15:26</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://s.abcnews.com/images/US/nvidia-1-rt-gmh-261117_1794932603918_hpMain_4x3t_384.jpg" alt="Nvidia announces new measures on national security, export control compliance" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-tv"></span>
-                <span class="title"><a href="https://abcnews.com/Business/nvidia-announces-new-measures-national-security-export-control/story?id=138534267" target="_blank">Nvidia announces new measures on national security, export control compliance</a></span>
-                <span class="feed">ABC News: Top Stories</span>
-                <span class="time">2026-11-30 15:23</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">💻 Technology</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://media.wired.com/photos/6b0f5a84e4220ef4d6ba756d/master/pass/Death-Valley-Much-More-Rain-Science-2016310525.jpg" alt="Death Valley Got More Rain Today Than It Normally Does in a Year" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-bolt"></span>
+                <span class="title"><a href="https://www.wired.com/story/death-valley-got-as-much-rain-today-as-it-normally-does-in-a-year/" target="_blank">Death Valley Got More Rain Today Than It Normally Does in a Year</a></span>
+                <span class="feed">WIRED</span>
+                <span class="time">2026-12-02 01:15</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -122,30 +143,21 @@
             </div>
         </div>
 <div class="story">
-            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2270382580-500x500.jpg" alt="VMware migration reduces Romanoff Renovations IT costs by 40 percent" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="US Population Expected To Shrink For First Time In History" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
-                <span class="fa fa-fw fa-cog"></span>
-                <span class="title"><a href="https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/" target="_blank">VMware migration reduces Romanoff Renovations IT costs by 40 percent</a></span>
-                <span class="feed">Ars Technica</span>
-                <span class="time">2026-11-30 23:29</span>
+                <span class="fa fa-fw fa-comments"></span>
+                <span class="title"><a href="https://news.slashdot.org/story/26/12/01/233222/us-population-expected-to-shrink-for-first-time-in-history?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">US Population Expected To Shrink For First Time In History</a></span>
+                <span class="feed">Slashdot</span>
+                
             </div>
         </div>
 <div class="story">
-            
+            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Amazon Unveils AI-powered Word Processing and Spreadsheet Apps to Challenge Microsoft" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
-                <span class="fa fa-fw fa-microchip"></span>
-                <span class="title"><a href="https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/" target="_blank">Nvidia tightens chip controls with new hires and tracking requirements</a></span>
-                <span class="feed">TechCrunch</span>
-                <span class="time">2026-11-30 16:15</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2280120373-500x500.jpg" alt="OpenAI says Apple is trying to crush its hardware ambitions" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-cog"></span>
-                <span class="title"><a href="https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/" target="_blank">OpenAI says Apple is trying to crush its hardware ambitions</a></span>
-                <span class="feed">Ars Technica</span>
-                <span class="time">2026-11-30 14:40</span>
+                <span class="fa fa-fw fa-comments"></span>
+                <span class="title"><a href="https://tech.slashdot.org/story/26/11/30/095239/amazon-unveils-ai-powered-word-processing-and-spreadsheet-apps-to-challenge-microsoft?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Amazon Unveils AI-powered Word Processing and Spreadsheet Apps to Challenge Microsoft</a></span>
+                <span class="feed">Slashdot</span>
+                
             </div>
         </div>
 </div>
@@ -153,6 +165,15 @@
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">🛠️ Development</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-code"></span>
+                <span class="title"><a href="https://dev.to/sandscale/mcp-yong-stdio-huan-shi-streamable-httptuan-dui-de-coding-agent-gai-zen-yao-lian-3jba" target="_blank">MCP 用 stdio 还是 Streamable HTTP：团队的 coding agent 该怎么连</a></span>
+                <span class="feed">DEV Community</span>
+                <span class="time">2026-12-02 05:00</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -166,45 +187,36 @@
             
             <div class="story-content">
                 <span class="fa fa-fw fa-y"></span>
-                <span class="title"><a href="https://cirg.org/statements/1/" target="_blank">Initial Assessment of Anthropic&#x27;s Findings on Lattice Cryptography</a></span>
+                <span class="title"><a href="https://www.aboutamazon.com/amazon-ergo" target="_blank">Amazon Ergo: A fast, cost-effective open-weights model</a></span>
                 <span class="feed">Hacker News</span>
-                <span class="time">2026-11-30 22:55</span>
+                <span class="time">2026-12-01 17:52</span>
             </div>
         </div>
 <div class="story">
-            <img src="https://res.infoq.com/news/2026/11/kuberay-cncf-sandbox/en/headerimage/header-1795820232892.jpeg" alt="CNCF Accepts KubeRay as a Sandbox Project" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://substackcdn.com/image/fetch/$s_!pkPA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc58eda10-fcf6-4831-b962-024934a09a03_1908x1004.png" alt="Inside Ramp&#x27;s AI Transformation" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
-                <span class="fa fa-fw fa-info-circle"></span>
-                <span class="title"><a href="https://www.infoq.com/news/2026/11/kuberay-cncf-sandbox/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">CNCF Accepts KubeRay as a Sandbox Project</a></span>
-                <span class="feed">InfoQ</span>
-                <span class="time">2026-11-30 22:51</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg" alt="DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-info-circle"></span>
-                <span class="title"><a href="https://www.infoq.com/news/2026/11/doordash-decoupled-search/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning</a></span>
-                <span class="feed">InfoQ</span>
-                <span class="time">2026-11-30 14:55</span>
+                <span class="fa fa-fw fa-wrench"></span>
+                <span class="title"><a href="https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation" target="_blank">Inside Ramp&#x27;s AI Transformation</a></span>
+                <span class="feed">The Pragmatic Engineer</span>
+                <span class="time">2026-12-01 16:17</span>
             </div>
         </div>
 <div class="story">
             
             <div class="story-content">
-                <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/review/amd-opteron-epyc-zen6" target="_blank">AMD Server Performance Up 200x Geo Mean &amp; 13,402x Peak In Under 20 Years: Opteron vs. 6th Gen EPYC Benchmarks</a></span>
-                <span class="feed">Phoronix</span>
-                <span class="time">2026-11-30 14:40</span>
+                <span class="fa fa-fw fa-stack-overflow"></span>
+                <span class="title"><a href="https://stackoverflow.blog/2026/12/01/trust-your-code-when-you-didn-t-write-it/" target="_blank">How can you trust your code when you didn’t write it?</a></span>
+                <span class="feed">Stack Overflow Blog</span>
+                <span class="time">2026-12-01 08:40</span>
             </div>
         </div>
 <div class="story">
             
             <div class="story-content">
-                <span class="fa fa-fw fa-ubuntu"></span>
-                <span class="title"><a href="https://feed.itsfoss.com/link/24361/17543588/virola-review" target="_blank">We Tested This Lightweight, Self-Hosted Team Messenger With Video Calls</a></span>
-                <span class="feed">It's FOSS</span>
-                <span class="time">2026-11-30 13:26</span>
+                <span class="fa fa-fw fa-server"></span>
+                <span class="title"><a href="https://distrowatch.com/13056" target="_blank">Distribution Release: Mabox Linux 26.11</a></span>
+                <span class="feed">DistroWatch.com: News</span>
+                
             </div>
         </div>
 </div>
@@ -216,9 +228,9 @@
             
             <div class="story-content">
                 <span class="fa fa-fw fa-lock"></span>
-                <span class="title"><a href="https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html" target="_blank">Reclaiming AI for the Public Good</a></span>
+                <span class="title"><a href="https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html" target="_blank">A Three-Point Plan for AI Regulation</a></span>
                 <span class="feed">Schneier on Security</span>
-                <span class="time">2026-11-30 12:03</span>
+                <span class="time">2026-12-01 12:02</span>
             </div>
         </div>
 </div>
@@ -227,21 +239,21 @@
 <h2 class="section-header">🎮 Lifestyle & Culture</h2>
 <div class="stories-container">
 <div class="story">
-            <img src="https://kotaku.com/app/uploads/2022/04/18j1erop9hyhzjpg-e1788096089169-1280x726.jpg" alt="Valve Is So Overwhelmed Right Now It’s Canceling The February 2027 Steam Next Fest" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://kotaku.com/app/uploads/2026/12/gta-6-sex-1280x720.jpg" alt="How To See GTA 6′s Hottest Sex Scenes" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://kotaku.com/valve-is-so-overwhelmed-right-now-its-canceling-the-february-2027-steam-next-fest-2001001983" target="_blank">Valve Is So Overwhelmed Right Now It’s Canceling The February 2027 Steam Next Fest</a></span>
+                <span class="title"><a href="https://kotaku.com/how-to-see-gta-6s-hottest-sex-scenes-2001002237" target="_blank">How To See GTA 6′s Hottest Sex Scenes</a></span>
                 <span class="feed">Kotaku</span>
-                <span class="time">2026-11-30 22:11</span>
+                <span class="time">2026-12-01 23:15</span>
             </div>
         </div>
 <div class="story">
-            <img src="https://kotaku.com/app/uploads/2025/11/mass-effect-krogan-civil-war-1.jpg" alt="As EA Wipes BioWare’s History From The Internet, Fans Make Moves To Preserve It" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://lifehacker.com/imagery/articles/01M2R2DHXQB19Y97Y9T8Z8CTXG/hero-image.jpg" alt="Seven Things That Surprised Me About Apple&#x27;s New Health App" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://kotaku.com/bioware-website-mass-effect-save-archive-ea-concept-art-blogs-2001001910" target="_blank">As EA Wipes BioWare’s History From The Internet, Fans Make Moves To Preserve It</a></span>
-                <span class="feed">Kotaku</span>
-                <span class="time">2026-11-30 16:00</span>
+                <span class="fa fa-fw fa-life-ring"></span>
+                <span class="title"><a href="https://lifehacker.com/health/things-that-surprised-me-about-apples-new-health-app?utm_medium=RSS" target="_blank">Seven Things That Surprised Me About Apple&#x27;s New Health App</a></span>
+                <span class="feed">Lifehacker</span>
+                <span class="time">2026-12-01 22:30</span>
             </div>
         </div>
 </div>
@@ -250,21 +262,21 @@
 <h2 class="section-header">🎨 Daily Comics</h2>
 <div class="stories-container">
 <div class="story">
-            <img src="https://www.questionablecontent.net/comics/5972.png" alt="Directember 2026: ENGAGE" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://www.questionablecontent.net/comics/5973.png" alt="Directember 2026: Hello" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-music"></span>
-                <span class="title"><a href="https://questionablecontent.net/view.php?comic=5972" target="_blank">Directember 2026: ENGAGE</a></span>
+                <span class="title"><a href="https://questionablecontent.net/view.php?comic=5973" target="_blank">Directember 2026: Hello</a></span>
                 <span class="feed">QC RSS v2</span>
-                <span class="time">2026-12-01 01:54</span>
+                <span class="time">2026-12-02 02:05</span>
             </div>
         </div>
 <div class="story">
-            
+            <img src="https://www.smbc-comics.com/comics/1796083095-20261201.webp" alt="Saturday Morning Breakfast Cereal - Kill" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://www.penny-arcade.com/comic/2026/11/30/resinant-evil" target="_blank">Resinant Evil</a></span>
-                <span class="feed">Penny Arcade</span>
-                <span class="time">2026-11-30 08:01</span>
+                <span class="fa fa-fw fa-smile"></span>
+                <span class="title"><a href="https://www.smbc-comics.com/comic/kill-2" target="_blank">Saturday Morning Breakfast Cereal - Kill</a></span>
+                <span class="feed">Saturday Morning Breakfast Cereal</span>
+                <span class="time">2026-12-01 16:20</span>
             </div>
         </div>
 </div>
@@ -272,8 +284,8 @@
 
 <div class="newspaper-footer">
     <div class="stats">
-        📊 Displayed: 22 | 📅 Last 24h: 23 | 📡 Total Sources: 41 | 📸 With Images: 267 |
-        🔄 Last Updated: 07:23 UTC
+        📊 Displayed: 23 | 📅 Last 24h: 21 | 📡 Total Sources: 41 | 📸 With Images: 270 |
+        🔄 Last Updated: 05:08 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
