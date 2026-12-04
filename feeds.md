@@ -1,35 +1,35 @@
-<!-- Processing 54 RSS feeds at 2026-12-04 06:30:26 UTC -->
+<!-- Processing 54 RSS feeds at 2026-12-04 15:28:52 UTC -->
 <!-- Processing: XKCD -->
 <!-- Processing: Saturday Morning Breakfast Cereal -->
 <!-- Processing: Penny Arcade -->
 <!-- Processing: Poorly Drawn Lines -->
 <!-- Processing: Garfield -->
-<!-- Processing: Dilbert -->
-<!-- Processing: Questionable Content -->
-<!-- Processing: Girl Genius -->
+<!-- Processing: Cyanide & Happiness -->
+<!-- Processing: Dinosaur Comics -->
+<!-- Processing: CNN Top Stories -->
+<!-- Processing: CNN Breaking News -->
+<!-- Processing: BBC World News -->
 <!-- Processing: BBC Breaking News -->
 <!-- Processing: Al Jazeera Breaking News -->
 <!-- Processing: NPR News -->
-<!-- Processing: Reuters World News -->
-<!-- Processing: Associated Press Breaking -->
-<!-- Processing: ABC News Breaking -->
-<!-- Processing: NBC News Breaking -->
+<!-- Processing: Sky News World -->
+<!-- Processing: The Verge -->
+<!-- Processing: Ars Technica -->
 <!-- Processing: Slashdot -->
-<!-- Processing: Dev.to -->
 <!-- Processing: StackOverflow Blog -->
 <!-- Processing: Phoronix Linux News -->
-<!-- Processing: It's FOSS -->
 <!-- Processing: DistroWatch -->
+<!-- Processing: Red Hat Blog -->
+<!-- Processing: GitHub Blog -->
 <!-- Processing: DZone -->
 <!-- Processing: Lifehacker -->
-<!-- Processing: Gizmodo -->
-<!-- Processing: Kotaku -->
+<!-- Processing: Boing Boing -->
 <!-- Processing: Krebs on Security -->
 <!-- Processing: Schneier on Security -->
-<!-- Generated 18 new posts out of 27 feeds processed -->
+<!-- Generated 16 new posts out of 27 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">📰 The Content Chronicle</h1>
-    <div class="newspaper-date">Friday, December 04, 2026 - 06:30 UTC</div>
+    <h1 class="newspaper-title">📰 The Info Gazette</h1>
+    <div class="newspaper-date">Friday, December 04, 2026 - 15:29 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -48,46 +48,55 @@
 <div class="story">
             
             <div class="story-content">
-                <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/news/2026/12/4/why-is-burnham-pushing-a-call-on-uks-rosebank-oil-field-back-to-2027?traffic_source=rss" target="_blank">Why is the UK delaying a decision on Rosebank oil until 2027?</a></span>
-                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-12-04 05:24</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/nn_cln_rno_nvidia_261203-damxj3.jpg" alt="Democrats and Republicans grill Nvidia CEO Jensen Huang in Senate hearing" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-broadcast-tower"></span>
-                <span class="title"><a href="https://www.nbcnews.com/nightly-news/video/democrats-and-republicans-grill-nvidia-ceo-jensen-huang-in-senate-hearing-274636357751" target="_blank">Democrats and Republicans grill Nvidia CEO Jensen Huang in Senate hearing</a></span>
-                <span class="feed">NBC News Top Stories</span>
-                <span class="time">2026-12-04 04:58</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://s.abcnews.com/images/US/jensen-huang-2-gty-gmh-261112_1794493681980_hpMain_4x3t_384.jpg" alt="Trump says he could &#x27;very easily&#x27; change his mind on Jensen Huang" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-tv"></span>
-                <span class="title"><a href="https://abcnews.com/Politics/trump-easily-change-mind-jensen-huang/story?id=138650085" target="_blank">Trump says he could &#x27;very easily&#x27; change his mind on Jensen Huang</a></span>
-                <span class="feed">ABC News: Top Stories</span>
-                <span class="time">2026-12-04 01:18</span>
+                <span class="fa fa-fw fa-radio"></span>
+                <span class="title"><a href="https://www.npr.org/2026/12/04/nx-s1-6062477/east-potomac-golfers-lawsuit-planning-commission" target="_blank">East Potomac&#x27;s future is unclear. Golfers keep showing up, with tees and trash bags</a></span>
+                <span class="feed">NPR Topics: News</span>
+                <span class="time">2026-12-04 14:25</span>
             </div>
         </div>
 <div class="story">
             
             <div class="story-content">
-                <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs" target="_blank">Supreme Court rules against parent challenging state vaccine laws on religious grounds</a></span>
-                <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-12-03 21:55</span>
+                <span class="fa fa-fw fa-globe"></span>
+                <span class="title"><a href="https://www.aljazeera.com/news/2026/12/4/us-backed-peacekeeping-force-to-enter-gaza-what-are-the-risks?traffic_source=rss" target="_blank">US-backed ‘peacekeeping force’ to enter Gaza: What are the risks?</a></span>
+                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
+                <span class="time">2026-12-04 14:06</span>
             </div>
         </div>
 <div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29e4/live/7c8a9520-ef38-11f1-8877-c55f6d31b950.jpg" alt="David Jason says online allegations of being sexual predator are &#x27;nasty and false&#x27;" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2484/live/e56c56a0-efce-11f1-99a1-253766e7ad8b.jpg" alt="Parcel-theft victims tackle the crimes police can&#x27;t stop" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-flag"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/c6x28yxye5eno?at_medium=RSS&at_campaign=rss" target="_blank">David Jason says online allegations of being sexual predator are &#x27;nasty and false&#x27;</a></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cm98xj189ly3o?at_medium=RSS&at_campaign=rss" target="_blank">Parcel-theft victims tackle the crimes police can&#x27;t stop</a></span>
                 <span class="feed">BBC News</span>
-                <span class="time">2026-12-03 18:44</span>
+                <span class="time">2026-12-04 13:30</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c33a/live/3f4229a0-efd1-11f1-a094-5fdc692f3e33.jpg" alt="Five killed in explosives accident at Russian nuclear centre, officials say" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-earth-americas"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss" target="_blank">Five killed in explosives accident at Russian nuclear centre, officials say</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-04 13:27</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://e3.365dm.com/26/12/1920x1080/skynews-scientific-research_7424027.jpg?20261204104331" alt="Five die after gunpowder spontaneously ignites at Russian nuclear arms centre" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-satellite"></span>
+                <span class="title"><a href="https://news.sky.com/story/five-die-in-fire-at-russias-main-nuclear-research-centre-13618708" target="_blank">Five die after gunpowder spontaneously ignites at Russian nuclear arms centre</a></span>
+                <span class="feed">World News - Breaking international news and headlines | Sky News</span>
+                <span class="time">2026-12-04 06:23</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-globe"></span>
+                <span class="title"><a href="https://www.aljazeera.com/news/2026/12/4/why-is-burnham-pushing-a-call-on-uks-rosebank-oil-field-back-to-2027?traffic_source=rss" target="_blank">Why is the UK delaying a decision on Rosebank oil until 2027?</a></span>
+                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
+                <span class="time">2026-12-04 05:24</span>
             </div>
         </div>
 </div>
@@ -95,6 +104,33 @@
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">💻 Technology</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-laptop"></span>
+                <span class="title"><a href="https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute" target="_blank">Jensen Huang’s testimony does not compute</a></span>
+                <span class="feed">The Verge</span>
+                <span class="time">2026-12-04 15:03</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://cdn.arstechnica.net/wp-content/uploads/2017/10/12308593123_9123082aa1_k-500x500.jpg" alt="An unprecedented El Niño is making a bad climate situation worse" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-cog"></span>
+                <span class="title"><a href="https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/" target="_blank">An unprecedented El Niño is making a bad climate situation worse</a></span>
+                <span class="feed">Ars Technica</span>
+                <span class="time">2026-12-04 14:59</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Amazon Breaks Its Own Record With Largest Launch Contract In History" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-comments"></span>
+                <span class="title"><a href="https://tech.slashdot.org/story/26/12/03/2310255/amazon-breaks-its-own-record-with-largest-launch-contract-in-history?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Amazon Breaks Its Own Record With Largest Launch Contract In History</a></span>
+                <span class="feed">Slashdot</span>
+                
+            </div>
+        </div>
 <div class="story">
             <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="With the New Apple Watch, Everyone Will Record What Everyone Says, All of the Time" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -122,38 +158,20 @@
                 
             </div>
         </div>
-<div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Amazon Unveils AI-powered Word Processing and Spreadsheet Apps to Challenge Microsoft" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://tech.slashdot.org/story/26/11/30/095239/amazon-unveils-ai-powered-word-processing-and-spreadsheet-apps-to-challenge-microsoft?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Amazon Unveils AI-powered Word Processing and Spreadsheet Apps to Challenge Microsoft</a></span>
-                <span class="feed">Slashdot</span>
-                
-            </div>
-        </div>
-<div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Nvidia CEO Jensen Huang Faces New Criticism from US Congressmen" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://news.slashdot.org/story/26/11/30/022228/nvidia-ceo-jensen-huang-faces-new-criticism-from-us-congressmen?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Nvidia CEO Jensen Huang Faces New Criticism from US Congressmen</a></span>
-                <span class="feed">Slashdot</span>
-                
-            </div>
-        </div>
-<div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Microsoft Deprecates Its Telnet App in Windows" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://tech.slashdot.org/story/26/11/29/1231234/microsoft-deprecates-its-telnet-app-in-windows?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Microsoft Deprecates Its Telnet App in Windows</a></span>
-                <span class="feed">Slashdot</span>
-                
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">🛠️ Development</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-linux"></span>
+                <span class="title"><a href="https://www.phoronix.com/news/AMDGPU-PF-SR-IOV-Host-Driver" target="_blank">AMD Posts Big Linux Patch Series For AMDGPU PF SR-IOV Host Driver</a></span>
+                <span class="feed">Phoronix</span>
+                <span class="time">2026-12-04 14:49</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -184,26 +202,17 @@
 <div class="story">
             
             <div class="story-content">
-                <span class="fa fa-fw fa-ubuntu"></span>
-                <span class="title"><a href="https://feed.itsfoss.com/link/24361/17555303/foss-weekly-26-49" target="_blank">FOSS Weekly #26.49: Mint KDE, Mint Dock, Mint 27 Features and Other Non-Mint Linux Stuff</a></span>
-                <span class="feed">It's FOSS</span>
-                <span class="time">2026-12-03 14:26</span>
+                <span class="fa fa-fw fa-hat-cowboy"></span>
+                <span class="title"><a href="https://www.redhat.com/en/blog/prove-it-region-run-it-enclave-4-questions-sovereign-ai" target="_blank">Prove it in the region, run it in the enclave: 4 questions for sovereign AI</a></span>
+                <span class="feed">Red Hat Blog</span>
+                <span class="time">2026-12-04 00:00</span>
             </div>
         </div>
 <div class="story">
             
             <div class="story-content">
                 <span class="fa fa-fw fa-server"></span>
-                <span class="title"><a href="https://distrowatch.com/13058" target="_blank">Distribution Release: NixOS 26.11</a></span>
-                <span class="feed">DistroWatch.com: News</span>
-                
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-server"></span>
-                <span class="title"><a href="https://distrowatch.com/13057" target="_blank">Distribution Release: FyshOS 0.1</a></span>
+                <span class="title"><a href="https://distrowatch.com/13059" target="_blank">Development Release: SliTaz 5.1 RC1</a></span>
                 <span class="feed">DistroWatch.com: News</span>
                 
             </div>
@@ -217,9 +226,9 @@
             
             <div class="story-content">
                 <span class="fa fa-fw fa-lock"></span>
-                <span class="title"><a href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html" target="_blank">NSA Urging Rapid Transition to Post-Quantum Cryptography</a></span>
+                <span class="title"><a href="https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html" target="_blank">Detecting Police Cars Using Wi-Fi and Bluetooth</a></span>
                 <span class="feed">Schneier on Security</span>
-                <span class="time">2026-12-03 12:25</span>
+                <span class="time">2026-12-04 12:02</span>
             </div>
         </div>
 </div>
@@ -227,6 +236,15 @@
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">🎮 Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://lifehacker.com/imagery/articles/01M8Z19376GT8JXDX9PHKN2HG4/hero-image.png" alt="The Top 10 Movies This Month, According to Streaming Data" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-life-ring"></span>
+                <span class="title"><a href="https://lifehacker.com/entertainment/top-movies-right-now-november-2026?utm_medium=RSS" target="_blank">The Top 10 Movies This Month, According to Streaming Data</a></span>
+                <span class="feed">Lifehacker</span>
+                <span class="time">2026-12-04 15:04</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://gizmodo.com/app/uploads/2026/12/Huang-1280x853.jpeg" alt="That Security Clearance Jensen Huang Wasn’t Sure He Had Was a Q Clearance, Likely for Simulated Nuclear Tests" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -245,11 +263,29 @@
                 <span class="time">2026-12-03 23:30</span>
             </div>
         </div>
+<div class="story">
+            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/Hostdeal-Unlimited-Plan.jpg?fit=2250%2C1500&amp;quality=89&amp;ssl=1" alt="Stop paying monthly to host your websites and set them all up for life for $130" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-arrow-right"></span>
+                <span class="title"><a href="https://boingboing.net/2026/12/03/stop-paying-monthly-to-host-your-websites-and-set-them-all-up-for-life-for-130.html" target="_blank">Stop paying monthly to host your websites and set them all up for life for $130</a></span>
+                <span class="feed">Boing Boing</span>
+                <span class="time">2026-12-03 22:00</span>
+            </div>
+        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
 <h2 class="section-header">🎨 Daily Comics</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://www.penny-arcade.com/comic/2026/12/04/joltron" target="_blank">Joltron</a></span>
+                <span class="feed">Penny Arcade</span>
+                <span class="time">2026-12-04 08:01</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://www.questionablecontent.net/comics/5975.png" alt="DIRECTEMBER: oh no they&#x27;re cute" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -273,8 +309,8 @@
 
 <div class="newspaper-footer">
     <div class="stats">
-        📊 Displayed: 22 | 📅 Last 24h: 14 | 📡 Total Sources: 41 | 📸 With Images: 265 |
-        🔄 Last Updated: 06:30 UTC
+        📊 Displayed: 26 | 📅 Last 24h: 25 | 📡 Total Sources: 41 | 📸 With Images: 265 |
+        🔄 Last Updated: 15:29 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
