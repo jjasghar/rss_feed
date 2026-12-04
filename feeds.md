@@ -1,35 +1,35 @@
-<!-- Processing 54 RSS feeds at 2026-12-04 15:28:52 UTC -->
+<!-- Processing 54 RSS feeds at 2026-12-04 22:51:05 UTC -->
 <!-- Processing: XKCD -->
 <!-- Processing: Saturday Morning Breakfast Cereal -->
 <!-- Processing: Penny Arcade -->
-<!-- Processing: Poorly Drawn Lines -->
-<!-- Processing: Garfield -->
-<!-- Processing: Cyanide & Happiness -->
+<!-- Processing: Questionable Content -->
+<!-- Processing: Girl Genius -->
 <!-- Processing: Dinosaur Comics -->
 <!-- Processing: CNN Top Stories -->
-<!-- Processing: CNN Breaking News -->
-<!-- Processing: BBC World News -->
-<!-- Processing: BBC Breaking News -->
-<!-- Processing: Al Jazeera Breaking News -->
-<!-- Processing: NPR News -->
-<!-- Processing: Sky News World -->
+<!-- Processing: Reuters Top News -->
+<!-- Processing: Reuters World News -->
+<!-- Processing: ABC News Breaking -->
+<!-- Processing: TechCrunch -->
 <!-- Processing: The Verge -->
-<!-- Processing: Ars Technica -->
+<!-- Processing: O'Reilly Radar -->
+<!-- Processing: WIRED -->
 <!-- Processing: Slashdot -->
+<!-- Processing: Lobsters Python -->
+<!-- Processing: Hacker News -->
 <!-- Processing: StackOverflow Blog -->
-<!-- Processing: Phoronix Linux News -->
-<!-- Processing: DistroWatch -->
-<!-- Processing: Red Hat Blog -->
+<!-- Processing: Ubuntu Blog -->
 <!-- Processing: GitHub Blog -->
+<!-- Processing: InfoQ -->
 <!-- Processing: DZone -->
+<!-- Processing: The Pragmatic Engineer -->
 <!-- Processing: Lifehacker -->
+<!-- Processing: Gizmodo -->
 <!-- Processing: Boing Boing -->
-<!-- Processing: Krebs on Security -->
 <!-- Processing: Schneier on Security -->
 <!-- Generated 16 new posts out of 27 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">📰 The Info Gazette</h1>
-    <div class="newspaper-date">Friday, December 04, 2026 - 15:29 UTC</div>
+    <h1 class="newspaper-title">📰 The RSS Reporter</h1>
+    <div class="newspaper-date">Friday, December 04, 2026 - 22:51 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -45,6 +45,15 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">🚨 Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://s.abcnews.com/images/US/ft-hood-1-rt-gmh-261204_1796413615059_hpMain_4x3t_384.jpg" alt="Supreme Court declines to halt execution of Fort Hood shooter Nidal Hasan" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-tv"></span>
+                <span class="title"><a href="https://abcnews.com/Politics/appeals-court-clears-nidal-hasan-execution/story?id=138615379" target="_blank">Supreme Court declines to halt execution of Fort Hood shooter Nidal Hasan</a></span>
+                <span class="feed">ABC News: Top Stories</span>
+                <span class="time">2026-12-04 21:09</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -90,20 +99,38 @@
                 <span class="time">2026-12-04 06:23</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/news/2026/12/4/why-is-burnham-pushing-a-call-on-uks-rosebank-oil-field-back-to-2027?traffic_source=rss" target="_blank">Why is the UK delaying a decision on Rosebank oil until 2027?</a></span>
-                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-12-04 05:24</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">💻 Technology</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-microchip"></span>
+                <span class="title"><a href="https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/" target="_blank">Yo is back to remind us of a time when the internet was fun</a></span>
+                <span class="feed">TechCrunch</span>
+                <span class="time">2026-12-04 22:22</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-laptop"></span>
+                <span class="title"><a href="https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook" target="_blank">Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook</a></span>
+                <span class="feed">The Verge</span>
+                <span class="time">2026-12-04 21:42</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://media.wired.com/photos/6b11ead77e9470a00ed37db4/master/pass/Backchannel-Jensen-Testifies-2307466435-Business.jpg" alt="Jensen Huang’s Testimony Was an Embarrassment" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-bolt"></span>
+                <span class="title"><a href="https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/" target="_blank">Jensen Huang’s Testimony Was an Embarrassment</a></span>
+                <span class="feed">WIRED</span>
+                <span class="time">2026-12-04 16:00</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -123,37 +150,10 @@
             </div>
         </div>
 <div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Amazon Breaks Its Own Record With Largest Launch Contract In History" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Chinese-Linked Hackers Said to Have Used Artex AI Tool To Breach US Agencies" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://tech.slashdot.org/story/26/12/03/2310255/amazon-breaks-its-own-record-with-largest-launch-contract-in-history?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Amazon Breaks Its Own Record With Largest Launch Contract In History</a></span>
-                <span class="feed">Slashdot</span>
-                
-            </div>
-        </div>
-<div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="With the New Apple Watch, Everyone Will Record What Everyone Says, All of the Time" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://yro.slashdot.org/story/26/12/03/2254258/with-the-new-apple-watch-everyone-will-record-what-everyone-says-all-of-the-time?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">With the New Apple Watch, Everyone Will Record What Everyone Says, All of the Time</a></span>
-                <span class="feed">Slashdot</span>
-                
-            </div>
-        </div>
-<div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="OpenAI&#x27;s Nonprofit Becomes Largest US Charity, With $167 Billion" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://news.slashdot.org/story/26/12/02/2355215/openais-nonprofit-becomes-largest-us-charity-with-167-billion?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">OpenAI&#x27;s Nonprofit Becomes Largest US Charity, With $167 Billion</a></span>
-                <span class="feed">Slashdot</span>
-                
-            </div>
-        </div>
-<div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="US Population Expected To Shrink For First Time In History" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://news.slashdot.org/story/26/12/01/233222/us-population-expected-to-shrink-for-first-time-in-history?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">US Population Expected To Shrink For First Time In History</a></span>
+                <span class="title"><a href="https://it.slashdot.org/story/26/12/04/2157220/chinese-linked-hackers-said-to-have-used-artex-ai-tool-to-breach-us-agencies?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Chinese-Linked Hackers Said to Have Used Artex AI Tool To Breach US Agencies</a></span>
                 <span class="feed">Slashdot</span>
                 
             </div>
@@ -163,6 +163,24 @@
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">🛠️ Development</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-y"></span>
+                <span class="title"><a href="https://an.dywa.ng/ecc.html" target="_blank">Did AI rediscover a cryptographic attack NSA had known since 2015?</a></span>
+                <span class="feed">Hacker News</span>
+                <span class="time">2026-12-04 16:00</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://res.infoq.com/news/2026/12/firefox-159-scroll-animations/en/headerimage/generatedHeaderImage-1796381098592.jpg" alt="Firefox 159 Enables CSS Scroll-Driven Animations, Completing Baseline Support Across Major Browsers" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-info-circle"></span>
+                <span class="title"><a href="https://www.infoq.com/news/2026/12/firefox-159-scroll-animations/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">Firefox 159 Enables CSS Scroll-Driven Animations, Completing Baseline Support Across Major Browsers</a></span>
+                <span class="feed">InfoQ</span>
+                <span class="time">2026-12-04 15:41</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -199,29 +217,20 @@
                 <span class="time">2026-12-04 01:29</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-hat-cowboy"></span>
-                <span class="title"><a href="https://www.redhat.com/en/blog/prove-it-region-run-it-enclave-4-questions-sovereign-ai" target="_blank">Prove it in the region, run it in the enclave: 4 questions for sovereign AI</a></span>
-                <span class="feed">Red Hat Blog</span>
-                <span class="time">2026-12-04 00:00</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-server"></span>
-                <span class="title"><a href="https://distrowatch.com/13059" target="_blank">Development Release: SliTaz 5.1 RC1</a></span>
-                <span class="feed">DistroWatch.com: News</span>
-                
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section security-news" id="security">
 <h2 class="section-header">🔒 Security</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-lock"></span>
+                <span class="title"><a href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html" target="_blank">Friday Squid Blogging: Giant Squid in Newfoundland</a></span>
+                <span class="feed">Schneier on Security</span>
+                <span class="time">2026-12-04 22:03</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -236,6 +245,33 @@
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">🎮 Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://gizmodo.com/app/uploads/2026/12/avatar-seven-havens-the-legend-of-korra-1280x853.jpg" alt="Janet Varney Opens Up About Korra and ‘Avatar: Seven Havens’" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/janet-varney-legend-of-korra-korrasami-seven-havens-interview-2000849194" target="_blank">Janet Varney Opens Up About Korra and ‘Avatar: Seven Havens’</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2026-12-04 22:30</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/The-Microsoft-Office-Professional-Plus-2024-for-Windows.jpg?fit=2250%2C1500&amp;quality=89&amp;ssl=1" alt="Go on, buy software like it&#x27;s 2004. Office 2024 + Windows 11 Pro are $45." class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-arrow-right"></span>
+                <span class="title"><a href="https://boingboing.net/2026/12/04/go-on-buy-software-like-its-2004-office-2024-windows-11-pro-are-45.html" target="_blank">Go on, buy software like it&#x27;s 2004. Office 2024 + Windows 11 Pro are $45.</a></span>
+                <span class="feed">Boing Boing</span>
+                <span class="time">2026-12-04 22:00</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://lifehacker.com/imagery/articles/01M91EGSFT9ZM4PZJW8C6PGCC2/hero-image.png" alt="Change These 10 Controller Settings to up Your Game in GTA 6" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-life-ring"></span>
+                <span class="title"><a href="https://lifehacker.com/entertainment/best-controller-settings-to-change-in-gta-6?utm_medium=RSS" target="_blank">Change These 10 Controller Settings to up Your Game in GTA 6</a></span>
+                <span class="feed">Lifehacker</span>
+                <span class="time">2026-12-04 21:43</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://lifehacker.com/imagery/articles/01M8Z19376GT8JXDX9PHKN2HG4/hero-image.png" alt="The Top 10 Movies This Month, According to Streaming Data" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -263,20 +299,29 @@
                 <span class="time">2026-12-03 23:30</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/Hostdeal-Unlimited-Plan.jpg?fit=2250%2C1500&amp;quality=89&amp;ssl=1" alt="Stop paying monthly to host your websites and set them all up for life for $130" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-arrow-right"></span>
-                <span class="title"><a href="https://boingboing.net/2026/12/03/stop-paying-monthly-to-host-your-websites-and-set-them-all-up-for-life-for-130.html" target="_blank">Stop paying monthly to host your websites and set them all up for life for $130</a></span>
-                <span class="feed">Boing Boing</span>
-                <span class="time">2026-12-03 22:00</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
 <h2 class="section-header">🎨 Daily Comics</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://www.penny-arcade.com/news/post/2026/12/04/joltron" target="_blank">Joltron</a></span>
+                <span class="feed">Penny Arcade</span>
+                <span class="time">2026-12-04 19:12</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://www.smbc-comics.com/comics/1796349656-20261204.webp" alt="Saturday Morning Breakfast Cereal - Mona" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-smile"></span>
+                <span class="title"><a href="https://www.smbc-comics.com/comic/mona" target="_blank">Saturday Morning Breakfast Cereal - Mona</a></span>
+                <span class="feed">Saturday Morning Breakfast Cereal</span>
+                <span class="time">2026-12-04 16:40</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -295,22 +340,13 @@
                 <span class="time">2026-12-04 01:58</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://www.smbc-comics.com/comics/1796260986-20261203.webp" alt="Saturday Morning Breakfast Cereal - Clip" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-smile"></span>
-                <span class="title"><a href="https://www.smbc-comics.com/comic/clip" target="_blank">Saturday Morning Breakfast Cereal - Clip</a></span>
-                <span class="feed">Saturday Morning Breakfast Cereal</span>
-                <span class="time">2026-12-03 16:20</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        📊 Displayed: 26 | 📅 Last 24h: 25 | 📡 Total Sources: 41 | 📸 With Images: 265 |
-        🔄 Last Updated: 15:29 UTC
+        📊 Displayed: 30 | 📅 Last 24h: 33 | 📡 Total Sources: 41 | 📸 With Images: 264 |
+        🔄 Last Updated: 22:51 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
