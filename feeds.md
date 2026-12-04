@@ -1,38 +1,35 @@
-<!-- Processing 54 RSS feeds at 2026-12-03 05:48:50 UTC -->
+<!-- Processing 54 RSS feeds at 2026-12-04 06:30:26 UTC -->
 <!-- Processing: XKCD -->
 <!-- Processing: Saturday Morning Breakfast Cereal -->
 <!-- Processing: Penny Arcade -->
-<!-- Processing: Dinosaur Comics -->
-<!-- Processing: CNN Top Stories -->
-<!-- Processing: CNN Breaking News -->
+<!-- Processing: Poorly Drawn Lines -->
+<!-- Processing: Garfield -->
+<!-- Processing: Dilbert -->
+<!-- Processing: Questionable Content -->
+<!-- Processing: Girl Genius -->
 <!-- Processing: BBC Breaking News -->
 <!-- Processing: Al Jazeera Breaking News -->
 <!-- Processing: NPR News -->
-<!-- Processing: CBC News -->
-<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
-<!-- Processing: Reuters Top News -->
 <!-- Processing: Reuters World News -->
+<!-- Processing: Associated Press Breaking -->
 <!-- Processing: ABC News Breaking -->
-<!-- Processing: Ars Technica -->
-<!-- Processing: O'Reilly Radar -->
+<!-- Processing: NBC News Breaking -->
 <!-- Processing: Slashdot -->
+<!-- Processing: Dev.to -->
+<!-- Processing: StackOverflow Blog -->
 <!-- Processing: Phoronix Linux News -->
 <!-- Processing: It's FOSS -->
 <!-- Processing: DistroWatch -->
-<!-- Processing: Linux.com -->
-<!-- Processing: Red Hat Blog -->
-<!-- Processing: Ubuntu Blog -->
-<!-- Processing: InfoQ -->
 <!-- Processing: DZone -->
-<!-- Processing: Martin Fowler -->
-<!-- Processing: Coding Horror -->
-<!-- Processing: The Pragmatic Engineer -->
+<!-- Processing: Lifehacker -->
+<!-- Processing: Gizmodo -->
 <!-- Processing: Kotaku -->
-<!-- Processing: Boing Boing -->
-<!-- Generated 17 new posts out of 29 feeds processed -->
+<!-- Processing: Krebs on Security -->
+<!-- Processing: Schneier on Security -->
+<!-- Generated 18 new posts out of 27 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">📰 The Info Gazette</h1>
-    <div class="newspaper-date">Thursday, December 03, 2026 - 05:49 UTC</div>
+    <h1 class="newspaper-title">📰 The Content Chronicle</h1>
+    <div class="newspaper-date">Friday, December 04, 2026 - 06:30 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -52,36 +49,45 @@
             
             <div class="story-content">
                 <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/news/2026/12/3/trump-wants-the-icc-to-change-rome-statute-rules-why-thats-controversial?traffic_source=rss" target="_blank">Trump wants the ICC to change Rome Statute rules: Why that’s controversial</a></span>
+                <span class="title"><a href="https://www.aljazeera.com/news/2026/12/4/why-is-burnham-pushing-a-call-on-uks-rosebank-oil-field-back-to-2027?traffic_source=rss" target="_blank">Why is the UK delaying a decision on Rosebank oil until 2027?</a></span>
                 <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-12-03 05:06</span>
+                <span class="time">2026-12-04 05:24</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/nn_cln_rno_nvidia_261203-damxj3.jpg" alt="Democrats and Republicans grill Nvidia CEO Jensen Huang in Senate hearing" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-broadcast-tower"></span>
+                <span class="title"><a href="https://www.nbcnews.com/nightly-news/video/democrats-and-republicans-grill-nvidia-ceo-jensen-huang-in-senate-hearing-274636357751" target="_blank">Democrats and Republicans grill Nvidia CEO Jensen Huang in Senate hearing</a></span>
+                <span class="feed">NBC News Top Stories</span>
+                <span class="time">2026-12-04 04:58</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://s.abcnews.com/images/US/jensen-huang-2-gty-gmh-261112_1794493681980_hpMain_4x3t_384.jpg" alt="Trump says he could &#x27;very easily&#x27; change his mind on Jensen Huang" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-tv"></span>
+                <span class="title"><a href="https://abcnews.com/Politics/trump-easily-change-mind-jensen-huang/story?id=138650085" target="_blank">Trump says he could &#x27;very easily&#x27; change his mind on Jensen Huang</a></span>
+                <span class="feed">ABC News: Top Stories</span>
+                <span class="time">2026-12-04 01:18</span>
             </div>
         </div>
 <div class="story">
             
             <div class="story-content">
                 <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food" target="_blank">Trump administration proposes new school lunch rules and a definition of ultraprocessed food</a></span>
+                <span class="title"><a href="https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs" target="_blank">Supreme Court rules against parent challenging state vaccine laws on religious grounds</a></span>
                 <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-12-03 04:32</span>
+                <span class="time">2026-12-03 21:55</span>
             </div>
         </div>
 <div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f560/live/b91a0420-ee8f-11f1-abd1-5701c4c00f42.jpg" alt="Duke and Duchess of Sussex denied extra police protection" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29e4/live/7c8a9520-ef38-11f1-8877-c55f6d31b950.jpg" alt="David Jason says online allegations of being sexual predator are &#x27;nasty and false&#x27;" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-flag"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/c63dg0793zyvo?at_medium=RSS&at_campaign=rss" target="_blank">Duke and Duchess of Sussex denied extra police protection</a></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/c6x28yxye5eno?at_medium=RSS&at_campaign=rss" target="_blank">David Jason says online allegations of being sexual predator are &#x27;nasty and false&#x27;</a></span>
                 <span class="feed">BBC News</span>
-                <span class="time">2026-12-02 21:58</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://s.abcnews.com/images/US/guns-3-ap-gmh-261202_1796235358476_hpMain_4x3t_384.jpg" alt="Supreme Court appears likely to strike bans on AR-15 assault-style guns" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-tv"></span>
-                <span class="title"><a href="https://abcnews.com/Politics/supreme-court-appears-strike-bans-ar-15-assault/story?id=138606992" target="_blank">Supreme Court appears likely to strike bans on AR-15 assault-style guns</a></span>
-                <span class="feed">ABC News: Top Stories</span>
-                <span class="time">2026-12-02 20:36</span>
+                <span class="time">2026-12-03 18:44</span>
             </div>
         </div>
 </div>
@@ -90,12 +96,12 @@
 <h2 class="section-header">💻 Technology</h2>
 <div class="stories-container">
 <div class="story">
-            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2268527287-500x500.jpg" alt="Here&#x27;s what we know about China&#x27;s recent test of a space weapon" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="With the New Apple Watch, Everyone Will Record What Everyone Says, All of the Time" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
-                <span class="fa fa-fw fa-cog"></span>
-                <span class="title"><a href="https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/" target="_blank">Here&#x27;s what we know about China&#x27;s recent test of a space weapon</a></span>
-                <span class="feed">Ars Technica</span>
-                <span class="time">2026-12-03 00:54</span>
+                <span class="fa fa-fw fa-comments"></span>
+                <span class="title"><a href="https://yro.slashdot.org/story/26/12/03/2254258/with-the-new-apple-watch-everyone-will-record-what-everyone-says-all-of-the-time?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">With the New Apple Watch, Everyone Will Record What Everyone Says, All of the Time</a></span>
+                <span class="feed">Slashdot</span>
+                
             </div>
         </div>
 <div class="story">
@@ -151,46 +157,46 @@
 <div class="story">
             
             <div class="story-content">
+                <span class="fa fa-fw fa-stack-overflow"></span>
+                <span class="title"><a href="https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/" target="_blank">Escaping the &quot;large language molasses&quot; of the agentic web</a></span>
+                <span class="feed">Stack Overflow Blog</span>
+                <span class="time">2026-12-04 08:40</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-code"></span>
+                <span class="title"><a href="https://dev.to/panchei/the-apps-that-grew-got-bigger-payments-not-just-more-of-them-5653" target="_blank">The apps that grew got bigger payments, not just more of them</a></span>
+                <span class="feed">DEV Community</span>
+                <span class="time">2026-12-04 06:27</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
                 <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/news/FreeBSD-Funding-Secure-Boot" target="_blank">FreeBSD Receives 464k EUR To Work On UEFI Secure Boot, Improve Bhyve &amp; More</a></span>
+                <span class="title"><a href="https://www.phoronix.com/news/AWS-Core-Scheduling-Beyond-SMT" target="_blank">Amazon Looks To Expand Linux&#x27;s Core Scheduling To Fend Off More Side Channel Attacks</a></span>
                 <span class="feed">Phoronix</span>
-                <span class="time">2026-12-02 21:50</span>
+                <span class="time">2026-12-04 01:29</span>
             </div>
         </div>
 <div class="story">
             
             <div class="story-content">
                 <span class="fa fa-fw fa-ubuntu"></span>
-                <span class="title"><a href="https://ubuntu.com//blog/snap-your-robots-ros-2-lyrical-apps-on-core26" target="_blank">Snap your robot’s ROS 2 Lyrical apps on core26</a></span>
-                <span class="feed">Ubuntu blog</span>
-                <span class="time">2026-12-02 18:44</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://res.infoq.com/news/2026/12/aws-context-ga/en/headerimage/generatedHeaderImage-1796232010020.jpg" alt="AWS Context Goes Generally Available With Free Shared Graphs for Business Agents" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-info-circle"></span>
-                <span class="title"><a href="https://www.infoq.com/news/2026/12/aws-context-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">AWS Context Goes Generally Available With Free Shared Graphs for Business Agents</a></span>
-                <span class="feed">InfoQ</span>
-                <span class="time">2026-12-02 18:14</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-wrench"></span>
-                <span class="title"><a href="https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai" target="_blank">How Ramp builds with AI</a></span>
-                <span class="feed">The Pragmatic Engineer</span>
-                <span class="time">2026-12-02 16:56</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-ubuntu"></span>
-                <span class="title"><a href="https://feed.itsfoss.com/link/24361/17549316/local-ai-weekly-12" target="_blank">Local AI Weekly #12: Too Small to Think, Too Big to Run</a></span>
+                <span class="title"><a href="https://feed.itsfoss.com/link/24361/17555303/foss-weekly-26-49" target="_blank">FOSS Weekly #26.49: Mint KDE, Mint Dock, Mint 27 Features and Other Non-Mint Linux Stuff</a></span>
                 <span class="feed">It's FOSS</span>
-                <span class="time">2026-12-02 16:08</span>
+                <span class="time">2026-12-03 14:26</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-server"></span>
+                <span class="title"><a href="https://distrowatch.com/13058" target="_blank">Distribution Release: NixOS 26.11</a></span>
+                <span class="feed">DistroWatch.com: News</span>
+                
             </div>
         </div>
 <div class="story">
@@ -204,25 +210,39 @@
         </div>
 </div>
 </div>
+<div class="news-section security-news" id="security">
+<h2 class="section-header">🔒 Security</h2>
+<div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-lock"></span>
+                <span class="title"><a href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html" target="_blank">NSA Urging Rapid Transition to Post-Quantum Cryptography</a></span>
+                <span class="feed">Schneier on Security</span>
+                <span class="time">2026-12-03 12:25</span>
+            </div>
+        </div>
+</div>
+</div>
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">🎮 Lifestyle & Culture</h2>
 <div class="stories-container">
 <div class="story">
-            <img src="https://kotaku.com/app/uploads/2026/12/kirby-1280x722.jpg" alt="Oh, Nintendo" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://gizmodo.com/app/uploads/2026/12/Huang-1280x853.jpeg" alt="That Security Clearance Jensen Huang Wasn’t Sure He Had Was a Q Clearance, Likely for Simulated Nuclear Tests" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://kotaku.com/oh-nintendo-2001002733" target="_blank">Oh, Nintendo</a></span>
-                <span class="feed">Kotaku</span>
-                <span class="time">2026-12-02 23:30</span>
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/the-security-clearance-jensen-huang-wasnt-sure-he-had-was-a-q-clearance-likely-for-simulated-nuclear-tests-2000848974" target="_blank">That Security Clearance Jensen Huang Wasn’t Sure He Had Was a Q Clearance, Likely for Simulated Nuclear Tests</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2026-12-04 03:48</span>
             </div>
         </div>
 <div class="story">
-            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/11/1min.AI-Advanced-Business-Plan-Lifetime-Subscription-2.jpg?fit=2250%2C1500&amp;quality=89&amp;ssl=1" alt="Cyber Monday pricing is extended — just $64.97 puts GPT, Claude, and Gemini under one roof for life" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://kotaku.com/app/uploads/2026/12/HYpRPpmWQAAIz3Y.jpeg" alt="Gamers Are Already Culture-Warring Over New Twitch CEO’s Chat History" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
-                <span class="fa fa-fw fa-arrow-right"></span>
-                <span class="title"><a href="https://boingboing.net/2026/12/02/cyber-monday-pricing-is-extended-just-64-97-puts-gpt-claude-and-gemini-under-one-roof-for-life.html" target="_blank">Cyber Monday pricing is extended — just $64.97 puts GPT, Claude, and Gemini under one roof for life</a></span>
-                <span class="feed">Boing Boing</span>
-                <span class="time">2026-12-02 22:00</span>
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://kotaku.com/gamers-are-already-culture-warring-over-new-twitch-ceos-chat-history-2001003417" target="_blank">Gamers Are Already Culture-Warring Over New Twitch CEO’s Chat History</a></span>
+                <span class="feed">Kotaku</span>
+                <span class="time">2026-12-03 23:30</span>
             </div>
         </div>
 </div>
@@ -231,21 +251,21 @@
 <h2 class="section-header">🎨 Daily Comics</h2>
 <div class="stories-container">
 <div class="story">
-            
+            <img src="https://www.questionablecontent.net/comics/5975.png" alt="DIRECTEMBER: oh no they&#x27;re cute" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://www.penny-arcade.com/news/post/2026/12/02/the-sacred-timeline" target="_blank">The Sacred Timeline</a></span>
-                <span class="feed">Penny Arcade</span>
-                <span class="time">2026-12-02 21:31</span>
+                <span class="fa fa-fw fa-music"></span>
+                <span class="title"><a href="https://questionablecontent.net/view.php?comic=5975" target="_blank">DIRECTEMBER: oh no they&#x27;re cute</a></span>
+                <span class="feed">QC RSS v2</span>
+                <span class="time">2026-12-04 01:58</span>
             </div>
         </div>
 <div class="story">
-            <img src="https://www.smbc-comics.com/comics/1796083134-20261202.webp" alt="Saturday Morning Breakfast Cereal - Hem" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://www.smbc-comics.com/comics/1796260986-20261203.webp" alt="Saturday Morning Breakfast Cereal - Clip" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-smile"></span>
-                <span class="title"><a href="https://www.smbc-comics.com/comic/hem" target="_blank">Saturday Morning Breakfast Cereal - Hem</a></span>
+                <span class="title"><a href="https://www.smbc-comics.com/comic/clip" target="_blank">Saturday Morning Breakfast Cereal - Clip</a></span>
                 <span class="feed">Saturday Morning Breakfast Cereal</span>
-                <span class="time">2026-12-02 16:20</span>
+                <span class="time">2026-12-03 16:20</span>
             </div>
         </div>
 </div>
@@ -253,8 +273,8 @@
 
 <div class="newspaper-footer">
     <div class="stats">
-        📊 Displayed: 20 | 📅 Last 24h: 14 | 📡 Total Sources: 41 | 📸 With Images: 266 |
-        🔄 Last Updated: 05:49 UTC
+        📊 Displayed: 22 | 📅 Last 24h: 14 | 📡 Total Sources: 41 | 📸 With Images: 265 |
+        🔄 Last Updated: 06:30 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
