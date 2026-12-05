@@ -1,37 +1,36 @@
-<!-- Processing 54 RSS feeds at 2026-12-05 03:56:21 UTC -->
-<!-- Processing: Saturday Morning Breakfast Cereal -->
-<!-- Processing: Cyanide & Happiness -->
-<!-- Processing: Questionable Content -->
-<!-- Processing: CNN Top Stories -->
-<!-- Processing: BBC World News -->
-<!-- Processing: BBC Breaking News -->
+<!-- Processing 54 RSS feeds at 2026-12-05 12:48:42 UTC -->
+<!-- Processing: Poorly Drawn Lines -->
+<!-- Processing: Garfield -->
+<!-- Processing: Dinosaur Comics -->
+<!-- Processing: CNN Breaking News -->
 <!-- Processing: Al Jazeera Breaking News -->
+<!-- Processing: NPR News -->
 <!-- Processing: CBC News -->
 <!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
-<!-- Processing: Reuters Top News -->
 <!-- Processing: Reuters World News -->
-<!-- Processing: ABC News Breaking -->
+<!-- Processing: NBC News Breaking -->
 <!-- Processing: Ars Technica -->
 <!-- Processing: WIRED -->
-<!-- Processing: Slashdot -->
-<!-- Processing: Hacker News -->
+<!-- Processing: Lobsters Python -->
 <!-- Processing: Dev.to -->
-<!-- Processing: Phoronix Linux News -->
-<!-- Processing: It's FOSS -->
-<!-- Processing: DistroWatch -->
-<!-- Processing: Linux.com -->
-<!-- Processing: Ubuntu Blog -->
+<!-- Processing: StackOverflow Blog -->
+<!-- Processing: OMG! Ubuntu -->
+<!-- Processing: Red Hat Blog -->
 <!-- Processing: GitHub Blog -->
 <!-- Processing: GitLab Blog -->
 <!-- Processing: InfoQ -->
+<!-- Processing: DZone -->
 <!-- Processing: Martin Fowler -->
-<!-- Processing: Coding Horror -->
+<!-- Processing: Lifehacker -->
+<!-- Processing: Gizmodo -->
+<!-- Processing: Kotaku -->
 <!-- Processing: Boing Boing -->
+<!-- Processing: Krebs on Security -->
 <!-- Processing: Schneier on Security -->
-<!-- Generated 12 new posts out of 28 feeds processed -->
+<!-- Generated 11 new posts out of 27 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">🗞️ Digital Dispatch</h1>
-    <div class="newspaper-date">Saturday, December 05, 2026 - 03:56 UTC</div>
+    <h1 class="newspaper-title">🗞️ Morning Brew News</h1>
+    <div class="newspaper-date">Saturday, December 05, 2026 - 12:48 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -51,6 +50,24 @@
             
             <div class="story-content">
                 <span class="fa fa-fw fa-globe"></span>
+                <span class="title"><a href="https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss" target="_blank">Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa</a></span>
+                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
+                <span class="time">2026-12-05 12:31</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-radio"></span>
+                <span class="title"><a href="https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic" target="_blank">A Zimbabwean writer won a prestigious literary award, then came the AI allegations</a></span>
+                <span class="feed">NPR Topics: News</span>
+                <span class="time">2026-12-05 12:00</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-globe"></span>
                 <span class="title"><a href="https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss" target="_blank">Nvidia CEO accused of ‘willful blindness’ after transcript released</a></span>
                 <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
                 <span class="time">2026-12-05 03:48</span>
@@ -66,6 +83,15 @@
             </div>
         </div>
 <div class="story">
+            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/nn_cln_cku_execution_261204-wvxbuj.jpg" alt="Fort Hood mass shooter&#x27;s execution set for Saturday" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-broadcast-tower"></span>
+                <span class="title"><a href="https://www.nbcnews.com/nightly-news/video/fort-hood-mass-shooter-s-execution-set-for-saturday-274697797756" target="_blank">Fort Hood mass shooter&#x27;s execution set for Saturday</a></span>
+                <span class="feed">NBC News Top Stories</span>
+                <span class="time">2026-12-05 02:45</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://s.abcnews.com/images/US/ft-hood-1-rt-gmh-261204_1796413615059_hpMain_4x3t_384.jpg" alt="Supreme Court declines to halt execution of Fort Hood shooter Nidal Hasan" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-tv"></span>
@@ -74,38 +100,29 @@
                 <span class="time">2026-12-04 21:09</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg" alt="Five killed in explosion at Russian nuclear centre, officials say" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-earth-americas"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss" target="_blank">Five killed in explosion at Russian nuclear centre, officials say</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-04 18:19</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe4e/live/7759fea0-c243-11f1-b2a8-994b2a5598cb.jpg" alt="Man jailed for murdering woman, 24, in attack copying Dexter TV show" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-flag"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss" target="_blank">Man jailed for murdering woman, 24, in attack copying Dexter TV show</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-04 15:32</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/12/04/nx-s1-6062477/east-potomac-golfers-lawsuit-planning-commission" target="_blank">East Potomac&#x27;s future is unclear. Golfers keep showing up, with tees and trash bags</a></span>
-                <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-12-04 14:25</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">💻 Technology</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/vanity-500x500.jpg" alt="TikTok pushed looksmaxxing, self-harm videos to fake teen accounts" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-cog"></span>
+                <span class="title"><a href="https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/" target="_blank">TikTok pushed looksmaxxing, self-harm videos to fake teen accounts</a></span>
+                <span class="feed">Ars Technica</span>
+                <span class="time">2026-12-05 12:00</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://media.wired.com/photos/6b11ee8d4b3d750af2b3abb7/master/pass/potm2505a%20(1).jpg" alt="Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-bolt"></span>
+                <span class="title"><a href="https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/" target="_blank">Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is</a></span>
+                <span class="feed">WIRED</span>
+                <span class="time">2026-12-05 12:00</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-500x500.jpg" alt="California to chatbot-weary customers: Starting in 2027, you can demand a human agent" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -142,29 +159,29 @@
                 <span class="time">2026-12-04 16:00</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-laptop"></span>
-                <span class="title"><a href="https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute" target="_blank">Jensen Huang’s testimony does not compute</a></span>
-                <span class="feed">The Verge</span>
-                <span class="time">2026-12-04 15:03</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://cdn.arstechnica.net/wp-content/uploads/2017/10/12308593123_9123082aa1_k-500x500.jpg" alt="An unprecedented El Niño is making a bad climate situation worse" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-cog"></span>
-                <span class="title"><a href="https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/" target="_blank">An unprecedented El Niño is making a bad climate situation worse</a></span>
-                <span class="feed">Ars Technica</span>
-                <span class="time">2026-12-04 14:59</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">🛠️ Development</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-code"></span>
+                <span class="title"><a href="https://dev.to/cesaredavidepace/8-free-tier-limits-that-bite-right-after-launch-with-the-numbers-2b" target="_blank">8 free-tier limits that bite right after launch (with the numbers)</a></span>
+                <span class="feed">DEV Community</span>
+                <span class="time">2026-12-05 12:41</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://res.infoq.com/news/2026/12/google-abfs-large-git-repos/en/headerimage/google-adk-java-1-0-1796468730920.jpeg" alt="Google Open-Sources ABFS to Accelerate Development in Large Git Repositories" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-info-circle"></span>
+                <span class="title"><a href="https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">Google Open-Sources ABFS to Accelerate Development in Large Git Repositories</a></span>
+                <span class="feed">InfoQ</span>
+                <span class="time">2026-12-05 12:00</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -193,30 +210,12 @@
             </div>
         </div>
 <div class="story">
-            
+            <img src="https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2026/12/tidemail-email-terminal-client.webp?resize=406%2C232&amp;ssl=1" alt="TideMail is a terminal email client that doesn’t feel like one" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
-                <span class="fa fa-fw fa-y"></span>
-                <span class="title"><a href="https://an.dywa.ng/ecc.html" target="_blank">Did AI rediscover a cryptographic attack NSA had known since 2015?</a></span>
-                <span class="feed">Hacker News</span>
-                <span class="time">2026-12-04 16:00</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://res.infoq.com/news/2026/12/firefox-159-scroll-animations/en/headerimage/generatedHeaderImage-1796381098592.jpg" alt="Firefox 159 Enables CSS Scroll-Driven Animations, Completing Baseline Support Across Major Browsers" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-info-circle"></span>
-                <span class="title"><a href="https://www.infoq.com/news/2026/12/firefox-159-scroll-animations/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">Firefox 159 Enables CSS Scroll-Driven Animations, Completing Baseline Support Across Major Browsers</a></span>
-                <span class="feed">InfoQ</span>
-                <span class="time">2026-12-04 15:41</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/news/AMDGPU-PF-SR-IOV-Host-Driver" target="_blank">AMD Posts Big Linux Patch Series For AMDGPU PF SR-IOV Host Driver</a></span>
-                <span class="feed">Phoronix</span>
-                <span class="time">2026-12-04 14:49</span>
+                <span class="fa fa-fw fa-ubuntu"></span>
+                <span class="title"><a href="https://www.omgubuntu.co.uk/2026/12/tidemail-terminal-email-client" target="_blank">TideMail is a terminal email client that doesn’t feel like one</a></span>
+                <span class="feed">OMG! Ubuntu</span>
+                <span class="time">2026-12-04 18:13</span>
             </div>
         </div>
 </div>
@@ -233,26 +232,44 @@
                 <span class="time">2026-12-04 22:03</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-lock"></span>
-                <span class="title"><a href="https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html" target="_blank">Detecting Police Cars Using Wi-Fi and Bluetooth</a></span>
-                <span class="feed">Schneier on Security</span>
-                <span class="time">2026-12-04 12:02</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">🎮 Lifestyle & Culture</h2>
 <div class="stories-container">
 <div class="story">
+            <img src="https://gizmodo.com/app/uploads/2026/12/jensen-huang-testimony-1280x853.jpg" alt="If You Took a Shot Every Time Jensen Huang Said ‘I Do Not Recall’ to Congress, You’d Be Dead Before Lunch" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/if-you-took-a-shot-every-time-jensen-huang-said-i-do-not-recall-to-congress-youd-be-dead-before-lunch-2000849447" target="_blank">If You Took a Shot Every Time Jensen Huang Said ‘I Do Not Recall’ to Congress, You’d Be Dead Before Lunch</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2026-12-05 04:39</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://kotaku.com/app/uploads/2026/12/wow-forever-raid-4-1280x720.jpg" alt="World Of Warcraft: Forever Is Teasing A Brand New, Pirate-Themed Raid" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://kotaku.com/world-of-warcraft-forever-is-teasing-a-brand-new-pirate-themed-raid-2001004259" target="_blank">World Of Warcraft: Forever Is Teasing A Brand New, Pirate-Themed Raid</a></span>
+                <span class="feed">Kotaku</span>
+                <span class="time">2026-12-04 23:02</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://gizmodo.com/app/uploads/2026/12/avatar-seven-havens-the-legend-of-korra-1280x853.jpg" alt="Janet Varney Opens Up About Korra and ‘Avatar: Seven Havens’" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-computer"></span>
                 <span class="title"><a href="https://gizmodo.com/janet-varney-legend-of-korra-korrasami-seven-havens-interview-2000849194" target="_blank">Janet Varney Opens Up About Korra and ‘Avatar: Seven Havens’</a></span>
                 <span class="feed">Gizmodo</span>
+                <span class="time">2026-12-04 22:30</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://lifehacker.com/imagery/articles/01JVZABKMFK8VHA1KJ8C41P3B1/hero-image.jpg" alt="I’m a Deals Writer, and These Are My Top 10 Tech Deals This Week" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-life-ring"></span>
+                <span class="title"><a href="https://lifehacker.com/tech/best-tech-deals-this-week?utm_medium=RSS" target="_blank">I’m a Deals Writer, and These Are My Top 10 Tech Deals This Week</a></span>
+                <span class="feed">Lifehacker</span>
                 <span class="time">2026-12-04 22:30</span>
             </div>
         </div>
@@ -272,15 +289,6 @@
                 <span class="title"><a href="https://lifehacker.com/entertainment/best-controller-settings-to-change-in-gta-6?utm_medium=RSS" target="_blank">Change These 10 Controller Settings to up Your Game in GTA 6</a></span>
                 <span class="feed">Lifehacker</span>
                 <span class="time">2026-12-04 21:43</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://lifehacker.com/imagery/articles/01M8Z19376GT8JXDX9PHKN2HG4/hero-image.png" alt="The Top 10 Movies This Month, According to Streaming Data" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-life-ring"></span>
-                <span class="title"><a href="https://lifehacker.com/entertainment/top-movies-right-now-november-2026?utm_medium=RSS" target="_blank">The Top 10 Movies This Month, According to Streaming Data</a></span>
-                <span class="feed">Lifehacker</span>
-                <span class="time">2026-12-04 15:04</span>
             </div>
         </div>
 </div>
@@ -306,22 +314,13 @@
                 <span class="time">2026-12-04 16:40</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://www.penny-arcade.com/comic/2026/12/04/joltron" target="_blank">Joltron</a></span>
-                <span class="feed">Penny Arcade</span>
-                <span class="time">2026-12-04 08:01</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        📊 Displayed: 27 | 📅 Last 24h: 36 | 📡 Total Sources: 41 | 📸 With Images: 265 |
-        🔄 Last Updated: 03:56 UTC
+        📊 Displayed: 27 | 📅 Last 24h: 39 | 📡 Total Sources: 41 | 📸 With Images: 267 |
+        🔄 Last Updated: 12:48 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
