@@ -1,36 +1,29 @@
-<!-- Processing 54 RSS feeds at 2026-12-05 12:48:42 UTC -->
-<!-- Processing: Poorly Drawn Lines -->
+<!-- Processing 54 RSS feeds at 2026-12-05 20:59:28 UTC -->
 <!-- Processing: Garfield -->
+<!-- Processing: Dilbert -->
+<!-- Processing: Cyanide & Happiness -->
+<!-- Processing: Questionable Content -->
 <!-- Processing: Dinosaur Comics -->
-<!-- Processing: CNN Breaking News -->
-<!-- Processing: Al Jazeera Breaking News -->
-<!-- Processing: NPR News -->
+<!-- Processing: BBC World News -->
 <!-- Processing: CBC News -->
 <!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
-<!-- Processing: Reuters World News -->
+<!-- Processing: Associated Press Breaking -->
 <!-- Processing: NBC News Breaking -->
-<!-- Processing: Ars Technica -->
+<!-- Processing: TechCrunch -->
 <!-- Processing: WIRED -->
-<!-- Processing: Lobsters Python -->
 <!-- Processing: Dev.to -->
-<!-- Processing: StackOverflow Blog -->
 <!-- Processing: OMG! Ubuntu -->
 <!-- Processing: Red Hat Blog -->
-<!-- Processing: GitHub Blog -->
-<!-- Processing: GitLab Blog -->
+<!-- Processing: Ubuntu Blog -->
 <!-- Processing: InfoQ -->
-<!-- Processing: DZone -->
 <!-- Processing: Martin Fowler -->
-<!-- Processing: Lifehacker -->
-<!-- Processing: Gizmodo -->
+<!-- Processing: The Pragmatic Engineer -->
 <!-- Processing: Kotaku -->
-<!-- Processing: Boing Boing -->
 <!-- Processing: Krebs on Security -->
-<!-- Processing: Schneier on Security -->
-<!-- Generated 11 new posts out of 27 feeds processed -->
+<!-- Generated 7 new posts out of 20 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">🗞️ Morning Brew News</h1>
-    <div class="newspaper-date">Saturday, December 05, 2026 - 12:48 UTC</div>
+    <h1 class="newspaper-title">📰 The Tech Tribune</h1>
+    <div class="newspaper-date">Saturday, December 05, 2026 - 20:59 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -46,6 +39,24 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">🚨 Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg" alt="US military executes Fort Hood attacker by firing squad" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-earth-americas"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss" target="_blank">US military executes Fort Hood attacker by firing squad</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-05 20:56</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796502812995_now_brk_nidal_hasan_witnesses_261205_S3_1920x1080-hnmqm9.jpg" alt="Journalists describe the execution of Fort Hood gunman Nidal Hasan" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-broadcast-tower"></span>
+                <span class="title"><a href="https://www.nbcnews.com/now/video/journalists-describe-the-execution-of-fort-hood-gunman-nidal-hasan-274719813612" target="_blank">Journalists describe the execution of Fort Hood gunman Nidal Hasan</a></span>
+                <span class="feed">NBC News Top Stories</span>
+                <span class="time">2026-12-05 20:33</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -82,29 +93,29 @@
                 <span class="time">2026-12-05 03:31</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/nn_cln_cku_execution_261204-wvxbuj.jpg" alt="Fort Hood mass shooter&#x27;s execution set for Saturday" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-broadcast-tower"></span>
-                <span class="title"><a href="https://www.nbcnews.com/nightly-news/video/fort-hood-mass-shooter-s-execution-set-for-saturday-274697797756" target="_blank">Fort Hood mass shooter&#x27;s execution set for Saturday</a></span>
-                <span class="feed">NBC News Top Stories</span>
-                <span class="time">2026-12-05 02:45</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://s.abcnews.com/images/US/ft-hood-1-rt-gmh-261204_1796413615059_hpMain_4x3t_384.jpg" alt="Supreme Court declines to halt execution of Fort Hood shooter Nidal Hasan" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-tv"></span>
-                <span class="title"><a href="https://abcnews.com/Politics/appeals-court-clears-nidal-hasan-execution/story?id=138615379" target="_blank">Supreme Court declines to halt execution of Fort Hood shooter Nidal Hasan</a></span>
-                <span class="feed">ABC News: Top Stories</span>
-                <span class="time">2026-12-04 21:09</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">💻 Technology</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-microchip"></span>
+                <span class="title"><a href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" target="_blank">OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’</a></span>
+                <span class="feed">TechCrunch</span>
+                <span class="time">2026-12-05 20:22</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://media.wired.com/photos/6b13160fca0103b386d88fa8/master/pass/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg" alt="Vagueposting Is Fueling AI-Related Encryption Panic" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-bolt"></span>
+                <span class="title"><a href="https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/" target="_blank">Vagueposting Is Fueling AI-Related Encryption Panic</a></span>
+                <span class="feed">WIRED</span>
+                <span class="time">2026-12-05 13:00</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/vanity-500x500.jpg" alt="TikTok pushed looksmaxxing, self-harm videos to fake teen accounts" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -141,29 +152,20 @@
                 <span class="time">2026-12-04 22:22</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-laptop"></span>
-                <span class="title"><a href="https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook" target="_blank">Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook</a></span>
-                <span class="feed">The Verge</span>
-                <span class="time">2026-12-04 21:42</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://media.wired.com/photos/6b11ead77e9470a00ed37db4/master/pass/Backchannel-Jensen-Testifies-2307466435-Business.jpg" alt="Jensen Huang’s Testimony Was an Embarrassment" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-bolt"></span>
-                <span class="title"><a href="https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/" target="_blank">Jensen Huang’s Testimony Was an Embarrassment</a></span>
-                <span class="feed">WIRED</span>
-                <span class="time">2026-12-04 16:00</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">🛠️ Development</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnuo932qv5od9u35claqc.png" alt="Building a Lightweight Circuit Breaker in Python with Pydantic and Orjson" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-code"></span>
+                <span class="title"><a href="https://dev.to/toai/building-a-lightweight-circuit-breaker-in-python-with-pydantic-and-orjson-23d3" target="_blank">Building a Lightweight Circuit Breaker in Python with Pydantic and Orjson</a></span>
+                <span class="feed">DEV Community</span>
+                <span class="time">2026-12-05 20:49</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -209,15 +211,6 @@
                 <span class="time">2026-12-05 00:32</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2026/12/tidemail-email-terminal-client.webp?resize=406%2C232&amp;ssl=1" alt="TideMail is a terminal email client that doesn’t feel like one" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-ubuntu"></span>
-                <span class="title"><a href="https://www.omgubuntu.co.uk/2026/12/tidemail-terminal-email-client" target="_blank">TideMail is a terminal email client that doesn’t feel like one</a></span>
-                <span class="feed">OMG! Ubuntu</span>
-                <span class="time">2026-12-04 18:13</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section security-news" id="security">
@@ -237,6 +230,15 @@
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">🎮 Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://kotaku.com/app/uploads/2026/12/bjorkrobot-1280x795.jpg" alt="YouTube Reportedly Planning To Demonetize AI-Generated Music" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://kotaku.com/youtube-reportedly-planning-to-demonetize-ai-generated-music-2001005247" target="_blank">YouTube Reportedly Planning To Demonetize AI-Generated Music</a></span>
+                <span class="feed">Kotaku</span>
+                <span class="time">2026-12-05 20:18</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://gizmodo.com/app/uploads/2026/12/jensen-huang-testimony-1280x853.jpg" alt="If You Took a Shot Every Time Jensen Huang Said ‘I Do Not Recall’ to Congress, You’d Be Dead Before Lunch" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -282,45 +284,13 @@
                 <span class="time">2026-12-04 22:00</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://lifehacker.com/imagery/articles/01M91EGSFT9ZM4PZJW8C6PGCC2/hero-image.png" alt="Change These 10 Controller Settings to up Your Game in GTA 6" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-life-ring"></span>
-                <span class="title"><a href="https://lifehacker.com/entertainment/best-controller-settings-to-change-in-gta-6?utm_medium=RSS" target="_blank">Change These 10 Controller Settings to up Your Game in GTA 6</a></span>
-                <span class="feed">Lifehacker</span>
-                <span class="time">2026-12-04 21:43</span>
-            </div>
-        </div>
-</div>
-</div>
-<div class="news-section webcomics-section" id="webcomics">
-<h2 class="section-header">🎨 Daily Comics</h2>
-<div class="stories-container">
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://www.penny-arcade.com/news/post/2026/12/04/joltron" target="_blank">Joltron</a></span>
-                <span class="feed">Penny Arcade</span>
-                <span class="time">2026-12-04 19:12</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://www.smbc-comics.com/comics/1796349656-20261204.webp" alt="Saturday Morning Breakfast Cereal - Mona" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-smile"></span>
-                <span class="title"><a href="https://www.smbc-comics.com/comic/mona" target="_blank">Saturday Morning Breakfast Cereal - Mona</a></span>
-                <span class="feed">Saturday Morning Breakfast Cereal</span>
-                <span class="time">2026-12-04 16:40</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        📊 Displayed: 27 | 📅 Last 24h: 39 | 📡 Total Sources: 41 | 📸 With Images: 267 |
-        🔄 Last Updated: 12:48 UTC
+        📊 Displayed: 25 | 📅 Last 24h: 29 | 📡 Total Sources: 41 | 📸 With Images: 267 |
+        🔄 Last Updated: 20:59 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
