@@ -1,35 +1,37 @@
-<!-- Processing 54 RSS feeds at 2026-12-04 22:51:05 UTC -->
-<!-- Processing: XKCD -->
+<!-- Processing 54 RSS feeds at 2026-12-05 03:56:21 UTC -->
 <!-- Processing: Saturday Morning Breakfast Cereal -->
-<!-- Processing: Penny Arcade -->
+<!-- Processing: Cyanide & Happiness -->
 <!-- Processing: Questionable Content -->
-<!-- Processing: Girl Genius -->
-<!-- Processing: Dinosaur Comics -->
 <!-- Processing: CNN Top Stories -->
+<!-- Processing: BBC World News -->
+<!-- Processing: BBC Breaking News -->
+<!-- Processing: Al Jazeera Breaking News -->
+<!-- Processing: CBC News -->
+<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
 <!-- Processing: Reuters Top News -->
 <!-- Processing: Reuters World News -->
 <!-- Processing: ABC News Breaking -->
-<!-- Processing: TechCrunch -->
-<!-- Processing: The Verge -->
-<!-- Processing: O'Reilly Radar -->
+<!-- Processing: Ars Technica -->
 <!-- Processing: WIRED -->
 <!-- Processing: Slashdot -->
-<!-- Processing: Lobsters Python -->
 <!-- Processing: Hacker News -->
-<!-- Processing: StackOverflow Blog -->
+<!-- Processing: Dev.to -->
+<!-- Processing: Phoronix Linux News -->
+<!-- Processing: It's FOSS -->
+<!-- Processing: DistroWatch -->
+<!-- Processing: Linux.com -->
 <!-- Processing: Ubuntu Blog -->
 <!-- Processing: GitHub Blog -->
+<!-- Processing: GitLab Blog -->
 <!-- Processing: InfoQ -->
-<!-- Processing: DZone -->
-<!-- Processing: The Pragmatic Engineer -->
-<!-- Processing: Lifehacker -->
-<!-- Processing: Gizmodo -->
+<!-- Processing: Martin Fowler -->
+<!-- Processing: Coding Horror -->
 <!-- Processing: Boing Boing -->
 <!-- Processing: Schneier on Security -->
-<!-- Generated 16 new posts out of 27 feeds processed -->
+<!-- Generated 12 new posts out of 28 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">📰 The RSS Reporter</h1>
-    <div class="newspaper-date">Friday, December 04, 2026 - 22:51 UTC</div>
+    <h1 class="newspaper-title">🗞️ Digital Dispatch</h1>
+    <div class="newspaper-date">Saturday, December 05, 2026 - 03:56 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -46,12 +48,48 @@
 <h2 class="section-header">🚨 Breaking News</h2>
 <div class="stories-container">
 <div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-globe"></span>
+                <span class="title"><a href="https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss" target="_blank">Nvidia CEO accused of ‘willful blindness’ after transcript released</a></span>
+                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
+                <span class="time">2026-12-05 03:48</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://s.abcnews.com/images/Politics/2307261499_1796430851537_hpMain_4x3t_384.jpg" alt="&#x27;Do you have a memory disorder?&#x27;: Inside Jensen Huang&#x27;s closed-door testimony" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-tv"></span>
+                <span class="title"><a href="https://abcnews.com/Politics/transcript-nvidia-ceo-jensen-huangs-closed-door-testimony/story?id=138681086" target="_blank">&#x27;Do you have a memory disorder?&#x27;: Inside Jensen Huang&#x27;s closed-door testimony</a></span>
+                <span class="feed">ABC News: Top Stories</span>
+                <span class="time">2026-12-05 03:31</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://s.abcnews.com/images/US/ft-hood-1-rt-gmh-261204_1796413615059_hpMain_4x3t_384.jpg" alt="Supreme Court declines to halt execution of Fort Hood shooter Nidal Hasan" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-tv"></span>
                 <span class="title"><a href="https://abcnews.com/Politics/appeals-court-clears-nidal-hasan-execution/story?id=138615379" target="_blank">Supreme Court declines to halt execution of Fort Hood shooter Nidal Hasan</a></span>
                 <span class="feed">ABC News: Top Stories</span>
                 <span class="time">2026-12-04 21:09</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg" alt="Five killed in explosion at Russian nuclear centre, officials say" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-earth-americas"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss" target="_blank">Five killed in explosion at Russian nuclear centre, officials say</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-04 18:19</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe4e/live/7759fea0-c243-11f1-b2a8-994b2a5598cb.jpg" alt="Man jailed for murdering woman, 24, in attack copying Dexter TV show" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-flag"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss" target="_blank">Man jailed for murdering woman, 24, in attack copying Dexter TV show</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-04 15:32</span>
             </div>
         </div>
 <div class="story">
@@ -63,47 +101,20 @@
                 <span class="time">2026-12-04 14:25</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/news/2026/12/4/us-backed-peacekeeping-force-to-enter-gaza-what-are-the-risks?traffic_source=rss" target="_blank">US-backed ‘peacekeeping force’ to enter Gaza: What are the risks?</a></span>
-                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-12-04 14:06</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2484/live/e56c56a0-efce-11f1-99a1-253766e7ad8b.jpg" alt="Parcel-theft victims tackle the crimes police can&#x27;t stop" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-flag"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cm98xj189ly3o?at_medium=RSS&at_campaign=rss" target="_blank">Parcel-theft victims tackle the crimes police can&#x27;t stop</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-04 13:30</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c33a/live/3f4229a0-efd1-11f1-a094-5fdc692f3e33.jpg" alt="Five killed in explosives accident at Russian nuclear centre, officials say" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-earth-americas"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss" target="_blank">Five killed in explosives accident at Russian nuclear centre, officials say</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-04 13:27</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://e3.365dm.com/26/12/1920x1080/skynews-scientific-research_7424027.jpg?20261204104331" alt="Five die after gunpowder spontaneously ignites at Russian nuclear arms centre" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-satellite"></span>
-                <span class="title"><a href="https://news.sky.com/story/five-die-in-fire-at-russias-main-nuclear-research-centre-13618708" target="_blank">Five die after gunpowder spontaneously ignites at Russian nuclear arms centre</a></span>
-                <span class="feed">World News - Breaking international news and headlines | Sky News</span>
-                <span class="time">2026-12-04 06:23</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">💻 Technology</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-500x500.jpg" alt="California to chatbot-weary customers: Starting in 2027, you can demand a human agent" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-cog"></span>
+                <span class="title"><a href="https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/" target="_blank">California to chatbot-weary customers: Starting in 2027, you can demand a human agent</a></span>
+                <span class="feed">Ars Technica</span>
+                <span class="time">2026-12-04 22:52</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -149,20 +160,38 @@
                 <span class="time">2026-12-04 14:59</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Chinese-Linked Hackers Said to Have Used Artex AI Tool To Breach US Agencies" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://it.slashdot.org/story/26/12/04/2157220/chinese-linked-hackers-said-to-have-used-artex-ai-tool-to-breach-us-agencies?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Chinese-Linked Hackers Said to Have Used Artex AI Tool To Breach US Agencies</a></span>
-                <span class="feed">Slashdot</span>
-                
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">🛠️ Development</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-code"></span>
+                <span class="title"><a href="https://dev.to/_danny_cat/lakeflow-pipelines-shen-ru-pou-xi-30fe" target="_blank">Lakeflow Pipelines 深入剖析</a></span>
+                <span class="feed">DEV Community</span>
+                <span class="time">2026-12-05 03:50</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-linux"></span>
+                <span class="title"><a href="https://www.phoronix.com/news/NVIDIA-621.73.03-Linux-Driver" target="_blank">NVIDIA 621.73.03 Linux Driver Released For Testing Latest Vulkan Capabilities</a></span>
+                <span class="feed">Phoronix</span>
+                <span class="time">2026-12-05 01:38</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-y"></span>
+                <span class="title"><a href="https://echo.ls/dots-cwc/" target="_blank">My OpenAI Dot made a discovery without me asking</a></span>
+                <span class="feed">Hacker News</span>
+                <span class="time">2026-12-05 00:32</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -188,33 +217,6 @@
                 <span class="title"><a href="https://www.phoronix.com/news/AMDGPU-PF-SR-IOV-Host-Driver" target="_blank">AMD Posts Big Linux Patch Series For AMDGPU PF SR-IOV Host Driver</a></span>
                 <span class="feed">Phoronix</span>
                 <span class="time">2026-12-04 14:49</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-stack-overflow"></span>
-                <span class="title"><a href="https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/" target="_blank">Escaping the &quot;large language molasses&quot; of the agentic web</a></span>
-                <span class="feed">Stack Overflow Blog</span>
-                <span class="time">2026-12-04 08:40</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-code"></span>
-                <span class="title"><a href="https://dev.to/panchei/the-apps-that-grew-got-bigger-payments-not-just-more-of-them-5653" target="_blank">The apps that grew got bigger payments, not just more of them</a></span>
-                <span class="feed">DEV Community</span>
-                <span class="time">2026-12-04 06:27</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/news/AWS-Core-Scheduling-Beyond-SMT" target="_blank">Amazon Looks To Expand Linux&#x27;s Core Scheduling To Fend Off More Side Channel Attacks</a></span>
-                <span class="feed">Phoronix</span>
-                <span class="time">2026-12-04 01:29</span>
             </div>
         </div>
 </div>
@@ -281,24 +283,6 @@
                 <span class="time">2026-12-04 15:04</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://gizmodo.com/app/uploads/2026/12/Huang-1280x853.jpeg" alt="That Security Clearance Jensen Huang Wasn’t Sure He Had Was a Q Clearance, Likely for Simulated Nuclear Tests" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-computer"></span>
-                <span class="title"><a href="https://gizmodo.com/the-security-clearance-jensen-huang-wasnt-sure-he-had-was-a-q-clearance-likely-for-simulated-nuclear-tests-2000848974" target="_blank">That Security Clearance Jensen Huang Wasn’t Sure He Had Was a Q Clearance, Likely for Simulated Nuclear Tests</a></span>
-                <span class="feed">Gizmodo</span>
-                <span class="time">2026-12-04 03:48</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://kotaku.com/app/uploads/2026/12/HYpRPpmWQAAIz3Y.jpeg" alt="Gamers Are Already Culture-Warring Over New Twitch CEO’s Chat History" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://kotaku.com/gamers-are-already-culture-warring-over-new-twitch-ceos-chat-history-2001003417" target="_blank">Gamers Are Already Culture-Warring Over New Twitch CEO’s Chat History</a></span>
-                <span class="feed">Kotaku</span>
-                <span class="time">2026-12-03 23:30</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
@@ -331,22 +315,13 @@
                 <span class="time">2026-12-04 08:01</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://www.questionablecontent.net/comics/5975.png" alt="DIRECTEMBER: oh no they&#x27;re cute" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-music"></span>
-                <span class="title"><a href="https://questionablecontent.net/view.php?comic=5975" target="_blank">DIRECTEMBER: oh no they&#x27;re cute</a></span>
-                <span class="feed">QC RSS v2</span>
-                <span class="time">2026-12-04 01:58</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        📊 Displayed: 30 | 📅 Last 24h: 33 | 📡 Total Sources: 41 | 📸 With Images: 264 |
-        🔄 Last Updated: 22:51 UTC
+        📊 Displayed: 27 | 📅 Last 24h: 36 | 📡 Total Sources: 41 | 📸 With Images: 265 |
+        🔄 Last Updated: 03:56 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
