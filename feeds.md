@@ -1,34 +1,39 @@
-<!-- Processing 54 RSS feeds at 2026-12-06 02:05:15 UTC -->
-<!-- Processing: Penny Arcade -->
-<!-- Processing: Dilbert -->
+<!-- Processing 54 RSS feeds at 2026-12-06 11:04:32 UTC -->
+<!-- Processing: XKCD -->
+<!-- Processing: Saturday Morning Breakfast Cereal -->
+<!-- Processing: Garfield -->
 <!-- Processing: Cyanide & Happiness -->
-<!-- Processing: Questionable Content -->
-<!-- Processing: CNN Top Stories -->
-<!-- Processing: CNN Breaking News -->
+<!-- Processing: Girl Genius -->
+<!-- Processing: Dinosaur Comics -->
+<!-- Processing: BBC World News -->
+<!-- Processing: BBC Breaking News -->
+<!-- Processing: Al Jazeera Breaking News -->
 <!-- Processing: CBC News -->
 <!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
-<!-- Processing: Reuters Top News -->
 <!-- Processing: Reuters World News -->
 <!-- Processing: Associated Press Breaking -->
+<!-- Processing: ABC News Breaking -->
+<!-- Processing: Guardian World News -->
+<!-- Processing: TechCrunch -->
 <!-- Processing: Ars Technica -->
-<!-- Processing: WIRED -->
-<!-- Processing: Slashdot -->
+<!-- Processing: O'Reilly Radar -->
+<!-- Processing: Lobsters Python -->
+<!-- Processing: Dev.to -->
 <!-- Processing: StackOverflow Blog -->
-<!-- Processing: OMG! Ubuntu -->
-<!-- Processing: DistroWatch -->
+<!-- Processing: It's FOSS -->
+<!-- Processing: Linux.com -->
 <!-- Processing: Red Hat Blog -->
-<!-- Processing: Ubuntu Blog -->
 <!-- Processing: GitHub Blog -->
-<!-- Processing: GitLab Blog -->
-<!-- Processing: Coding Horror -->
+<!-- Processing: Martin Fowler -->
 <!-- Processing: The Pragmatic Engineer -->
 <!-- Processing: Lifehacker -->
 <!-- Processing: Kotaku -->
-<!-- Processing: Schneier on Security -->
-<!-- Generated 4 new posts out of 25 feeds processed -->
+<!-- Processing: Boing Boing -->
+<!-- Processing: Krebs on Security -->
+<!-- Generated 9 new posts out of 30 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">🗞️ Digital Daily</h1>
-    <div class="newspaper-date">Sunday, December 06, 2026 - 02:05 UTC</div>
+    <h1 class="newspaper-title">📰 The Link Ledger</h1>
+    <div class="newspaper-date">Sunday, December 06, 2026 - 11:04 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -45,6 +50,42 @@
 <h2 class="section-header">🚨 Breaking News</h2>
 <div class="stories-container">
 <div class="story">
+            <img src="https://s.abcnews.com/images/Politics/schumer-main_1796551677267_hpMain_4x3t_384.jpg" alt="Sen. Chuck Schumer won&#x27;t stand for reelection in 2028, his office says" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-tv"></span>
+                <span class="title"><a href="https://abcnews.com/Politics/sen-chuck-schumer-stand-reelection-2028-office/story?id=138700307" target="_blank">Sen. Chuck Schumer won&#x27;t stand for reelection in 2028, his office says</a></span>
+                <span class="feed">ABC News: Top Stories</span>
+                <span class="time">2026-12-06 10:54</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/faf1/live/bcfd03b0-f14d-11f1-9170-c12af563799c.jpg" alt="Crowds gather on Bondi Beach to mark anniversary of mass shooting" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-earth-americas"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss" target="_blank">Crowds gather on Bondi Beach to mark anniversary of mass shooting</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-06 10:51</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f86/live/ee710250-f14f-11f1-9413-83d9eae685ec.jpg" alt="Criticism grows of BBC licence fee proposal as decision due within weeks" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-flag"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss" target="_blank">Criticism grows of BBC licence fee proposal as decision due within weeks</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-06 10:32</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-globe"></span>
+                <span class="title"><a href="https://www.aljazeera.com/news/2026/12/6/premature-births-deformities-the-newborn-victims-of-new-delhis-toxic-air?traffic_source=rss" target="_blank">Premature births, deformities: The newborn victims of New Delhi’s toxic air</a></span>
+                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
+                <span class="time">2026-12-06 10:30</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg" alt="US military executes Fort Hood attacker by firing squad" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-earth-americas"></span>
@@ -60,42 +101,6 @@
                 <span class="title"><a href="https://www.nbcnews.com/now/video/journalists-describe-the-execution-of-fort-hood-gunman-nidal-hasan-274719813612" target="_blank">Journalists describe the execution of Fort Hood gunman Nidal Hasan</a></span>
                 <span class="feed">NBC News Top Stories</span>
                 <span class="time">2026-12-05 20:33</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss" target="_blank">Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa</a></span>
-                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-12-05 12:31</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic" target="_blank">A Zimbabwean writer won a prestigious literary award, then came the AI allegations</a></span>
-                <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-12-05 12:00</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss" target="_blank">Nvidia CEO accused of ‘willful blindness’ after transcript released</a></span>
-                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-12-05 03:48</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://s.abcnews.com/images/Politics/2307261499_1796430851537_hpMain_4x3t_384.jpg" alt="&#x27;Do you have a memory disorder?&#x27;: Inside Jensen Huang&#x27;s closed-door testimony" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-tv"></span>
-                <span class="title"><a href="https://abcnews.com/Politics/transcript-nvidia-ceo-jensen-huangs-closed-door-testimony/story?id=138681086" target="_blank">&#x27;Do you have a memory disorder?&#x27;: Inside Jensen Huang&#x27;s closed-door testimony</a></span>
-                <span class="feed">ABC News: Top Stories</span>
-                <span class="time">2026-12-05 03:31</span>
             </div>
         </div>
 </div>
@@ -163,6 +168,15 @@
 <h2 class="section-header">🛠️ Development</h2>
 <div class="stories-container">
 <div class="story">
+            <img src="https://dev.to/article-media/db8d546c237c8e85dbe163514332174fc59852b28809bd643adc88d82a12f310.png" alt="Why the smoothed bootstrap adds noise when resampling" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-code"></span>
+                <span class="title"><a href="https://dev.to/landisaac1/why-the-smoothed-bootstrap-adds-noise-when-resampling-411n" target="_blank">Why the smoothed bootstrap adds noise when resampling</a></span>
+                <span class="feed">DEV Community</span>
+                <span class="time">2026-12-06 11:00</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnuo932qv5od9u35claqc.png" alt="Building a Lightweight Circuit Breaker in Python with Pydantic and Orjson" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-code"></span>
@@ -187,15 +201,6 @@
                 <span class="title"><a href="https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">Google Open-Sources ABFS to Accelerate Development in Large Git Repositories</a></span>
                 <span class="feed">InfoQ</span>
                 <span class="time">2026-12-05 12:00</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-code"></span>
-                <span class="title"><a href="https://dev.to/_danny_cat/lakeflow-pipelines-shen-ru-pou-xi-30fe" target="_blank">Lakeflow Pipelines 深入剖析</a></span>
-                <span class="feed">DEV Community</span>
-                <span class="time">2026-12-05 03:50</span>
             </div>
         </div>
 <div class="story">
@@ -231,6 +236,15 @@
             </div>
         </div>
 <div class="story">
+            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/DVDneXtCOPY-DVD-Ripper.jpg?fit=2250%2C1500&amp;quality=89&amp;ssl=1" alt="Back up your DVD shelf by turning them into MP4s with this $25 download" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-arrow-right"></span>
+                <span class="title"><a href="https://boingboing.net/2026/12/05/back-up-your-dvd-shelf-by-turning-them-into-mp4s-with-this-25-download.html" target="_blank">Back up your DVD shelf by turning them into MP4s with this $25 download</a></span>
+                <span class="feed">Boing Boing</span>
+                <span class="time">2026-12-05 22:00</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://kotaku.com/app/uploads/2026/12/bjorkrobot-1280x795.jpg" alt="YouTube Reportedly Planning To Demonetize AI-Generated Music" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-gamepad"></span>
@@ -239,13 +253,18 @@
                 <span class="time">2026-12-05 20:18</span>
             </div>
         </div>
+</div>
+</div>
+<div class="news-section webcomics-section" id="webcomics">
+<h2 class="section-header">🎨 Daily Comics</h2>
+<div class="stories-container">
 <div class="story">
-            <img src="https://gizmodo.com/app/uploads/2026/12/jensen-huang-testimony-1280x853.jpg" alt="If You Took a Shot Every Time Jensen Huang Said ‘I Do Not Recall’ to Congress, You’d Be Dead Before Lunch" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://www.smbc-comics.com/comics/1796427610-20261205.webp" alt="Saturday Morning Breakfast Cereal - Fate" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
-                <span class="fa fa-fw fa-computer"></span>
-                <span class="title"><a href="https://gizmodo.com/if-you-took-a-shot-every-time-jensen-huang-said-i-do-not-recall-to-congress-youd-be-dead-before-lunch-2000849447" target="_blank">If You Took a Shot Every Time Jensen Huang Said ‘I Do Not Recall’ to Congress, You’d Be Dead Before Lunch</a></span>
-                <span class="feed">Gizmodo</span>
-                <span class="time">2026-12-05 04:39</span>
+                <span class="fa fa-fw fa-smile"></span>
+                <span class="title"><a href="https://www.smbc-comics.com/comic/fate" target="_blank">Saturday Morning Breakfast Cereal - Fate</a></span>
+                <span class="feed">Saturday Morning Breakfast Cereal</span>
+                <span class="time">2026-12-05 16:20</span>
             </div>
         </div>
 </div>
@@ -253,8 +272,8 @@
 
 <div class="newspaper-footer">
     <div class="stats">
-        📊 Displayed: 21 | 📅 Last 24h: 19 | 📡 Total Sources: 41 | 📸 With Images: 268 |
-        🔄 Last Updated: 02:05 UTC
+        📊 Displayed: 22 | 📅 Last 24h: 21 | 📡 Total Sources: 41 | 📸 With Images: 270 |
+        🔄 Last Updated: 11:04 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
