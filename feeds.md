@@ -1,29 +1,34 @@
-<!-- Processing 54 RSS feeds at 2026-12-05 20:59:28 UTC -->
-<!-- Processing: Garfield -->
+<!-- Processing 54 RSS feeds at 2026-12-06 02:05:15 UTC -->
+<!-- Processing: Penny Arcade -->
 <!-- Processing: Dilbert -->
 <!-- Processing: Cyanide & Happiness -->
 <!-- Processing: Questionable Content -->
-<!-- Processing: Dinosaur Comics -->
-<!-- Processing: BBC World News -->
+<!-- Processing: CNN Top Stories -->
+<!-- Processing: CNN Breaking News -->
 <!-- Processing: CBC News -->
 <!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
+<!-- Processing: Reuters Top News -->
+<!-- Processing: Reuters World News -->
 <!-- Processing: Associated Press Breaking -->
-<!-- Processing: NBC News Breaking -->
-<!-- Processing: TechCrunch -->
+<!-- Processing: Ars Technica -->
 <!-- Processing: WIRED -->
-<!-- Processing: Dev.to -->
+<!-- Processing: Slashdot -->
+<!-- Processing: StackOverflow Blog -->
 <!-- Processing: OMG! Ubuntu -->
+<!-- Processing: DistroWatch -->
 <!-- Processing: Red Hat Blog -->
 <!-- Processing: Ubuntu Blog -->
-<!-- Processing: InfoQ -->
-<!-- Processing: Martin Fowler -->
+<!-- Processing: GitHub Blog -->
+<!-- Processing: GitLab Blog -->
+<!-- Processing: Coding Horror -->
 <!-- Processing: The Pragmatic Engineer -->
+<!-- Processing: Lifehacker -->
 <!-- Processing: Kotaku -->
-<!-- Processing: Krebs on Security -->
-<!-- Generated 7 new posts out of 20 feeds processed -->
+<!-- Processing: Schneier on Security -->
+<!-- Generated 4 new posts out of 25 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">📰 The Tech Tribune</h1>
-    <div class="newspaper-date">Saturday, December 05, 2026 - 20:59 UTC</div>
+    <h1 class="newspaper-title">🗞️ Digital Daily</h1>
+    <div class="newspaper-date">Sunday, December 06, 2026 - 02:05 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -99,6 +104,15 @@
 <h2 class="section-header">💻 Technology</h2>
 <div class="stories-container">
 <div class="story">
+            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/sy-33_vantor-500x500.jpg" alt="US official: China tested a new kind of space weapon nobody else has" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-cog"></span>
+                <span class="title"><a href="https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/" target="_blank">US official: China tested a new kind of space weapon nobody else has</a></span>
+                <span class="feed">Ars Technica</span>
+                <span class="time">2026-12-05 20:24</span>
+            </div>
+        </div>
+<div class="story">
             
             <div class="story-content">
                 <span class="fa fa-fw fa-microchip"></span>
@@ -135,21 +149,12 @@
             </div>
         </div>
 <div class="story">
-            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-500x500.jpg" alt="California to chatbot-weary customers: Starting in 2027, you can demand a human agent" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Code.org: &quot;Learning To Code Was Never the End Goal&quot;" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
-                <span class="fa fa-fw fa-cog"></span>
-                <span class="title"><a href="https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/" target="_blank">California to chatbot-weary customers: Starting in 2027, you can demand a human agent</a></span>
-                <span class="feed">Ars Technica</span>
-                <span class="time">2026-12-04 22:52</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-microchip"></span>
-                <span class="title"><a href="https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/" target="_blank">Yo is back to remind us of a time when the internet was fun</a></span>
-                <span class="feed">TechCrunch</span>
-                <span class="time">2026-12-04 22:22</span>
+                <span class="fa fa-fw fa-comments"></span>
+                <span class="title"><a href="https://news.slashdot.org/story/26/12/06/0144233/codeorg-learning-to-code-was-never-the-end-goal?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Code.org: &quot;Learning To Code Was Never the End Goal&quot;</a></span>
+                <span class="feed">Slashdot</span>
+                
             </div>
         </div>
 </div>
@@ -196,33 +201,19 @@
 <div class="story">
             
             <div class="story-content">
-                <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/news/NVIDIA-621.73.03-Linux-Driver" target="_blank">NVIDIA 621.73.03 Linux Driver Released For Testing Latest Vulkan Capabilities</a></span>
-                <span class="feed">Phoronix</span>
-                <span class="time">2026-12-05 01:38</span>
+                <span class="fa fa-fw fa-server"></span>
+                <span class="title"><a href="https://distrowatch.com/13063" target="_blank">Distribution Release: MiniOS 6.0.0</a></span>
+                <span class="feed">DistroWatch.com: News</span>
+                
             </div>
         </div>
 <div class="story">
             
             <div class="story-content">
-                <span class="fa fa-fw fa-y"></span>
-                <span class="title"><a href="https://echo.ls/dots-cwc/" target="_blank">My OpenAI Dot made a discovery without me asking</a></span>
-                <span class="feed">Hacker News</span>
-                <span class="time">2026-12-05 00:32</span>
-            </div>
-        </div>
-</div>
-</div>
-<div class="news-section security-news" id="security">
-<h2 class="section-header">🔒 Security</h2>
-<div class="stories-container">
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-lock"></span>
-                <span class="title"><a href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html" target="_blank">Friday Squid Blogging: Giant Squid in Newfoundland</a></span>
-                <span class="feed">Schneier on Security</span>
-                <span class="time">2026-12-04 22:03</span>
+                <span class="fa fa-fw fa-feather"></span>
+                <span class="title"><a href="https://martinfowler.com/fragments/2026-12-05.html" target="_blank">Fragments: December  5</a></span>
+                <span class="feed">Martin Fowler</span>
+                
             </div>
         </div>
 </div>
@@ -230,6 +221,15 @@
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">🎮 Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://kotaku.com/app/uploads/2026/12/tobyfoxborat.jpg" alt="Deltarune Creator Toby Fox Issues Appropriate Response To Fans Upset About His Personal Life" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://kotaku.com/deltarune-creator-toby-fox-issues-appropriate-response-to-fans-upset-about-his-personal-life-2001005254" target="_blank">Deltarune Creator Toby Fox Issues Appropriate Response To Fans Upset About His Personal Life</a></span>
+                <span class="feed">Kotaku</span>
+                <span class="time">2026-12-05 22:11</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://kotaku.com/app/uploads/2026/12/bjorkrobot-1280x795.jpg" alt="YouTube Reportedly Planning To Demonetize AI-Generated Music" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -248,49 +248,13 @@
                 <span class="time">2026-12-05 04:39</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://kotaku.com/app/uploads/2026/12/wow-forever-raid-4-1280x720.jpg" alt="World Of Warcraft: Forever Is Teasing A Brand New, Pirate-Themed Raid" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://kotaku.com/world-of-warcraft-forever-is-teasing-a-brand-new-pirate-themed-raid-2001004259" target="_blank">World Of Warcraft: Forever Is Teasing A Brand New, Pirate-Themed Raid</a></span>
-                <span class="feed">Kotaku</span>
-                <span class="time">2026-12-04 23:02</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://gizmodo.com/app/uploads/2026/12/avatar-seven-havens-the-legend-of-korra-1280x853.jpg" alt="Janet Varney Opens Up About Korra and ‘Avatar: Seven Havens’" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-computer"></span>
-                <span class="title"><a href="https://gizmodo.com/janet-varney-legend-of-korra-korrasami-seven-havens-interview-2000849194" target="_blank">Janet Varney Opens Up About Korra and ‘Avatar: Seven Havens’</a></span>
-                <span class="feed">Gizmodo</span>
-                <span class="time">2026-12-04 22:30</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://lifehacker.com/imagery/articles/01JVZABKMFK8VHA1KJ8C41P3B1/hero-image.jpg" alt="I’m a Deals Writer, and These Are My Top 10 Tech Deals This Week" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-life-ring"></span>
-                <span class="title"><a href="https://lifehacker.com/tech/best-tech-deals-this-week?utm_medium=RSS" target="_blank">I’m a Deals Writer, and These Are My Top 10 Tech Deals This Week</a></span>
-                <span class="feed">Lifehacker</span>
-                <span class="time">2026-12-04 22:30</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/The-Microsoft-Office-Professional-Plus-2024-for-Windows.jpg?fit=2250%2C1500&amp;quality=89&amp;ssl=1" alt="Go on, buy software like it&#x27;s 2004. Office 2024 + Windows 11 Pro are $45." class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-arrow-right"></span>
-                <span class="title"><a href="https://boingboing.net/2026/12/04/go-on-buy-software-like-its-2004-office-2024-windows-11-pro-are-45.html" target="_blank">Go on, buy software like it&#x27;s 2004. Office 2024 + Windows 11 Pro are $45.</a></span>
-                <span class="feed">Boing Boing</span>
-                <span class="time">2026-12-04 22:00</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        📊 Displayed: 25 | 📅 Last 24h: 29 | 📡 Total Sources: 41 | 📸 With Images: 267 |
-        🔄 Last Updated: 20:59 UTC
+        📊 Displayed: 21 | 📅 Last 24h: 19 | 📡 Total Sources: 41 | 📸 With Images: 268 |
+        🔄 Last Updated: 02:05 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
