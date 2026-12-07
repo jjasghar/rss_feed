@@ -1,44 +1,35 @@
-<!-- Processing 54 RSS feeds at 2026-12-06 19:36:52 UTC -->
-<!-- Processing: XKCD -->
-<!-- Processing: Saturday Morning Breakfast Cereal -->
+<!-- Processing 54 RSS feeds at 2026-12-07 01:33:07 UTC -->
 <!-- Processing: Penny Arcade -->
 <!-- Processing: Poorly Drawn Lines -->
 <!-- Processing: Garfield -->
-<!-- Processing: Cyanide & Happiness -->
-<!-- Processing: Questionable Content -->
-<!-- Processing: Girl Genius -->
+<!-- Processing: Dinosaur Comics -->
+<!-- Processing: CNN Breaking News -->
 <!-- Processing: BBC World News -->
-<!-- Processing: BBC Breaking News -->
-<!-- Processing: Al Jazeera Breaking News -->
 <!-- Processing: NPR News -->
-<!-- Processing: CBC News -->
-<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
-<!-- Processing: Reuters Top News -->
 <!-- Processing: Reuters World News -->
 <!-- Processing: ABC News Breaking -->
 <!-- Processing: Sky News World -->
 <!-- Processing: TechCrunch -->
-<!-- Processing: The Verge -->
-<!-- Processing: O'Reilly Radar -->
-<!-- Processing: Slashdot -->
+<!-- Processing: Lobsters Python -->
 <!-- Processing: Hacker News -->
 <!-- Processing: Dev.to -->
+<!-- Processing: StackOverflow Blog -->
+<!-- Processing: Phoronix Linux News -->
 <!-- Processing: It's FOSS -->
 <!-- Processing: DistroWatch -->
 <!-- Processing: Red Hat Blog -->
 <!-- Processing: Ubuntu Blog -->
-<!-- Processing: GitLab Blog -->
-<!-- Processing: InfoQ -->
-<!-- Processing: DZone -->
+<!-- Processing: GitHub Blog -->
+<!-- Processing: Martin Fowler -->
 <!-- Processing: Coding Horror -->
 <!-- Processing: The Pragmatic Engineer -->
+<!-- Processing: Lifehacker -->
+<!-- Processing: Gizmodo -->
 <!-- Processing: Kotaku -->
-<!-- Processing: Boing Boing -->
-<!-- Processing: Krebs on Security -->
-<!-- Generated 15 new posts out of 35 feeds processed -->
+<!-- Generated 10 new posts out of 27 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">📰 The Tech Tribune</h1>
-    <div class="newspaper-date">Sunday, December 06, 2026 - 19:37 UTC</div>
+    <h1 class="newspaper-title">📰 The Content Chronicle</h1>
+    <div class="newspaper-date">Monday, December 07, 2026 - 01:33 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -54,6 +45,33 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">🚨 Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg" alt="Eisenkot says he&#x27;s ready to form Israeli government" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-earth-americas"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss" target="_blank">Eisenkot says he&#x27;s ready to form Israeli government</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-07 01:32</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://e3.365dm.com/26/12/1920x1080/skynews-f-16-fighter-jet-iran_7426635.jpg?20261206213550" alt="F-16 went down after &#x27;incorrect targeting&#x27; by another US aircraft" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-satellite"></span>
+                <span class="title"><a href="https://news.sky.com/story/f-16-went-down-near-strait-of-hormuz-after-incorrect-targeting-by-another-us-aircraft-13620992" target="_blank">F-16 went down after &#x27;incorrect targeting&#x27; by another US aircraft</a></span>
+                <span class="feed">World News - Breaking international news and headlines | Sky News</span>
+                <span class="time">2026-12-06 20:47</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-radio"></span>
+                <span class="title"><a href="https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot" target="_blank">Gadi Eisenkot set to become Israel&#x27;s next prime minister: Here&#x27;s what to know</a></span>
+                <span class="feed">NPR Topics: News</span>
+                <span class="time">2026-12-06 20:46</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -81,38 +99,20 @@
                 <span class="time">2026-12-06 17:13</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://s.abcnews.com/images/Politics/rep_moolenaar_abc_cw_20261206_1796574589184_hpMain_4x3t_384.jpg" alt="Jensen Huang &#x27;certainly didn&#x27;t tell us the whole truth,&#x27; GOP Rep. Moolenaar says" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-tv"></span>
-                <span class="title"><a href="https://abcnews.com/Politics/nvidia-ceo-jensen-huang-us-truth-gop-rep/story?id=138701448" target="_blank">Jensen Huang &#x27;certainly didn&#x27;t tell us the whole truth,&#x27; GOP Rep. Moolenaar says</a></span>
-                <span class="feed">ABC News: Top Stories</span>
-                <span class="time">2026-12-06 16:43</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://s.abcnews.com/images/Politics/schumer-main_1796551677267_hpMain_4x3t_384.jpg" alt="Sen. Chuck Schumer won&#x27;t stand for reelection in 2028, his office says" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-tv"></span>
-                <span class="title"><a href="https://abcnews.com/Politics/sen-chuck-schumer-stand-reelection-2028-office/story?id=138700307" target="_blank">Sen. Chuck Schumer won&#x27;t stand for reelection in 2028, his office says</a></span>
-                <span class="feed">ABC News: Top Stories</span>
-                <span class="time">2026-12-06 10:54</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/faf1/live/bcfd03b0-f14d-11f1-9170-c12af563799c.jpg" alt="Crowds gather on Bondi Beach to mark anniversary of mass shooting" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-earth-americas"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss" target="_blank">Crowds gather on Bondi Beach to mark anniversary of mass shooting</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-06 10:51</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">💻 Technology</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-microchip"></span>
+                <span class="title"><a href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/" target="_blank">Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation</a></span>
+                <span class="feed">TechCrunch</span>
+                <span class="time">2026-12-06 21:42</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -129,24 +129,6 @@
                 <span class="title"><a href="https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/" target="_blank">TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis</a></span>
                 <span class="feed">TechCrunch</span>
                 <span class="time">2026-12-06 17:05</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/sy-33_vantor-500x500.jpg" alt="US official: China tested a new kind of space weapon nobody else has" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-cog"></span>
-                <span class="title"><a href="https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/" target="_blank">US official: China tested a new kind of space weapon nobody else has</a></span>
-                <span class="feed">Ars Technica</span>
-                <span class="time">2026-12-05 20:24</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-microchip"></span>
-                <span class="title"><a href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" target="_blank">OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’</a></span>
-                <span class="feed">TechCrunch</span>
-                <span class="time">2026-12-05 20:22</span>
             </div>
         </div>
 <div class="story">
@@ -167,11 +149,38 @@
                 
             </div>
         </div>
+<div class="story">
+            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="California To Chatbot-Weary Customers: Starting In 2027, You Can Demand a Human Agent" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-comments"></span>
+                <span class="title"><a href="https://yro.slashdot.org/story/26/12/04/2340251/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">California To Chatbot-Weary Customers: Starting In 2027, You Can Demand a Human Agent</a></span>
+                <span class="feed">Slashdot</span>
+                
+            </div>
+        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">🛠️ Development</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-code"></span>
+                <span class="title"><a href="https://dev.to/stackscale/automate-quote-follow-ups-with-make-and-gmail-no-code-4n1f" target="_blank">Automate Quote Follow Ups with Make and Gmail (No Code)</a></span>
+                <span class="feed">DEV Community</span>
+                <span class="time">2026-12-07 01:24</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-linux"></span>
+                <span class="title"><a href="https://www.phoronix.com/news/Linux-7.4-rc6" target="_blank">Linux 7.4-rc6 Released With Plenty More AI Bug Fixes</a></span>
+                <span class="feed">Phoronix</span>
+                <span class="time">2026-12-06 23:19</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -194,7 +203,7 @@
             
             <div class="story-content">
                 <span class="fa fa-fw fa-y"></span>
-                <span class="title"><a href="https://hy.tencent.ai/research/hymath?langVersion=en" target="_blank">Making Open-Source Models Reliable Research Assistants for Mathematicians</a></span>
+                <span class="title"><a href="https://hy.tencent.ai/research/hymath?langVersion=en" target="_blank">Making open-source models reliable research assistants for mathematicians</a></span>
                 <span class="feed">Hacker News</span>
                 <span class="time">2026-12-06 16:04</span>
             </div>
@@ -202,28 +211,10 @@
 <div class="story">
             
             <div class="story-content">
-                <span class="fa fa-fw fa-ubuntu"></span>
-                <span class="title"><a href="https://feed.itsfoss.com/link/24361/17559170/elecrow-pitower-gen-2-review" target="_blank">Elecrow PiTower Gen 2 Gives Your Raspberry Pi 5 a Mini PC Makeover</a></span>
-                <span class="feed">It's FOSS</span>
-                <span class="time">2026-12-06 13:52</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://dev.to/article-media/db8d546c237c8e85dbe163514332174fc59852b28809bd643adc88d82a12f310.png" alt="Why the smoothed bootstrap adds noise when resampling" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-code"></span>
-                <span class="title"><a href="https://dev.to/landisaac1/why-the-smoothed-bootstrap-adds-noise-when-resampling-411n" target="_blank">Why the smoothed bootstrap adds noise when resampling</a></span>
-                <span class="feed">DEV Community</span>
-                <span class="time">2026-12-06 11:00</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnuo932qv5od9u35claqc.png" alt="Building a Lightweight Circuit Breaker in Python with Pydantic and Orjson" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-code"></span>
-                <span class="title"><a href="https://dev.to/toai/building-a-lightweight-circuit-breaker-in-python-with-pydantic-and-orjson-23d3" target="_blank">Building a Lightweight Circuit Breaker in Python with Pydantic and Orjson</a></span>
-                <span class="feed">DEV Community</span>
-                <span class="time">2026-12-05 20:49</span>
+                <span class="fa fa-fw fa-y"></span>
+                <span class="title"><a href="https://hy.tencent.ai/research/hymath?langVersion=en" target="_blank">Making Open-Source Models Reliable Research Assistants for Mathematicians</a></span>
+                <span class="feed">Hacker News</span>
+                <span class="time">2026-12-06 16:04</span>
             </div>
         </div>
 </div>
@@ -231,6 +222,15 @@
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">🎮 Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://gizmodo.com/app/uploads/2026/12/marvels-avengers-hed-1280x853.jpg" alt="New ‘Marvel’s Avengers’ Art Shows Heroes That Could’ve Been" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/new-marvels-avengers-art-shows-heroes-that-couldve-been-2000849494" target="_blank">New ‘Marvel’s Avengers’ Art Shows Heroes That Could’ve Been</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2026-12-06 21:15</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://kotaku.com/app/uploads/2026/12/gtacocacola.jpg" alt="Branding Podcasters Lament That GTA VI Doesn’t Feature Real Brands: ‘They’re Not Following Fortnite’" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -247,33 +247,6 @@
                 <span class="title"><a href="https://boingboing.net/2026/12/06/stop-drafting-floor-plans-in-ms-paint-autocad-lt-is-on-sale-for-144-97.html" target="_blank">Stop drafting floor plans in MS Paint: AutoCAD LT is on sale for $144.97</a></span>
                 <span class="feed">Boing Boing</span>
                 <span class="time">2026-12-06 16:00</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://kotaku.com/app/uploads/2026/12/tobyfoxborat.jpg" alt="Deltarune Creator Toby Fox Issues Appropriate Response To Fans Upset About His Personal Life" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://kotaku.com/deltarune-creator-toby-fox-issues-appropriate-response-to-fans-upset-about-his-personal-life-2001005254" target="_blank">Deltarune Creator Toby Fox Issues Appropriate Response To Fans Upset About His Personal Life</a></span>
-                <span class="feed">Kotaku</span>
-                <span class="time">2026-12-05 22:11</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/DVDneXtCOPY-DVD-Ripper.jpg?fit=2250%2C1500&amp;quality=89&amp;ssl=1" alt="Back up your DVD shelf by turning them into MP4s with this $25 download" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-arrow-right"></span>
-                <span class="title"><a href="https://boingboing.net/2026/12/05/back-up-your-dvd-shelf-by-turning-them-into-mp4s-with-this-25-download.html" target="_blank">Back up your DVD shelf by turning them into MP4s with this $25 download</a></span>
-                <span class="feed">Boing Boing</span>
-                <span class="time">2026-12-05 22:00</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://kotaku.com/app/uploads/2026/12/bjorkrobot-1280x795.jpg" alt="YouTube Reportedly Planning To Demonetize AI-Generated Music" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://kotaku.com/youtube-reportedly-planning-to-demonetize-ai-generated-music-2001005247" target="_blank">YouTube Reportedly Planning To Demonetize AI-Generated Music</a></span>
-                <span class="feed">Kotaku</span>
-                <span class="time">2026-12-05 20:18</span>
             </div>
         </div>
 </div>
@@ -295,8 +268,8 @@
 
 <div class="newspaper-footer">
     <div class="stats">
-        📊 Displayed: 24 | 📅 Last 24h: 27 | 📡 Total Sources: 41 | 📸 With Images: 267 |
-        🔄 Last Updated: 19:37 UTC
+        📊 Displayed: 22 | 📅 Last 24h: 26 | 📡 Total Sources: 41 | 📸 With Images: 267 |
+        🔄 Last Updated: 01:33 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
