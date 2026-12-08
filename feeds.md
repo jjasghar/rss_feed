@@ -1,35 +1,32 @@
-<!-- Processing 54 RSS feeds at 2026-12-08 00:07:42 UTC -->
-<!-- Processing: XKCD -->
-<!-- Processing: Saturday Morning Breakfast Cereal -->
-<!-- Processing: Penny Arcade -->
-<!-- Processing: Cyanide & Happiness -->
-<!-- Processing: CNN Top Stories -->
+<!-- Processing 54 RSS feeds at 2026-12-08 11:26:44 UTC -->
+<!-- Processing: Dilbert -->
+<!-- Processing: Questionable Content -->
+<!-- Processing: Girl Genius -->
 <!-- Processing: CNN Breaking News -->
-<!-- Processing: BBC World News -->
-<!-- Processing: BBC Breaking News -->
-<!-- Processing: Al Jazeera Breaking News -->
 <!-- Processing: NPR News -->
-<!-- Processing: Reuters World News -->
+<!-- Processing: CBC News -->
+<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
+<!-- Processing: Reuters Top News -->
 <!-- Processing: Associated Press Breaking -->
 <!-- Processing: Guardian World News -->
 <!-- Processing: Sky News World -->
+<!-- Processing: TechCrunch -->
 <!-- Processing: Ars Technica -->
 <!-- Processing: WIRED -->
 <!-- Processing: Slashdot -->
-<!-- Processing: Dev.to -->
-<!-- Processing: OMG! Ubuntu -->
-<!-- Processing: Linux.com -->
-<!-- Processing: Red Hat Blog -->
+<!-- Processing: Hacker News -->
+<!-- Processing: Phoronix Linux News -->
 <!-- Processing: Ubuntu Blog -->
-<!-- Processing: InfoQ -->
+<!-- Processing: GitLab Blog -->
 <!-- Processing: DZone -->
-<!-- Processing: Martin Fowler -->
+<!-- Processing: Coding Horror -->
 <!-- Processing: The Pragmatic Engineer -->
-<!-- Processing: Lifehacker -->
-<!-- Generated 16 new posts out of 27 feeds processed -->
+<!-- Processing: Gizmodo -->
+<!-- Processing: Krebs on Security -->
+<!-- Generated 11 new posts out of 23 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">🗞️ Feed & Fortune</h1>
-    <div class="newspaper-date">Tuesday, December 08, 2026 - 00:07 UTC</div>
+    <h1 class="newspaper-title">🗞️ Morning Brew News</h1>
+    <div class="newspaper-date">Tuesday, December 08, 2026 - 11:26 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -45,6 +42,33 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">🚨 Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-radio"></span>
+                <span class="title"><a href="https://www.npr.org/2026/12/08/nx-s1-6065568/supreme-court-rnc-mi-familia-vota-republican" target="_blank">A Supreme Court case tests the limits of a state&#x27;s power over voter registration</a></span>
+                <span class="feed">NPR Topics: News</span>
+                <span class="time">2026-12-08 10:00</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-shield"></span>
+                <span class="title"><a href="https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen" target="_blank">‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen</a></span>
+                <span class="feed">World news | The Guardian</span>
+                <span class="time">2026-12-08 05:00</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://e3.365dm.com/26/12/1920x1080/skynews-belgium-jessica-lancini_7427487.jpg?20261208022319" alt="Murderer escapes after swapping clothes with daughter" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-satellite"></span>
+                <span class="title"><a href="https://news.sky.com/story/murderer-escapes-prison-in-belgium-after-swapping-clothes-with-daughter-13621378" target="_blank">Murderer escapes after swapping clothes with daughter</a></span>
+                <span class="feed">World News - Breaking international news and headlines | Sky News</span>
+                <span class="time">2026-12-08 00:42</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -72,38 +96,38 @@
                 <span class="time">2026-12-07 22:30</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b147/live/ee7d19f0-f244-11f1-99b6-a35a62fa4264.jpg" alt="Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-earth-americas"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss" target="_blank">Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-07 15:21</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/12/07/nx-s1-6027719/gulf-of-america-trump-alabama-public-radio-wbhm" target="_blank">A public radio station had to say &#x27;Gulf of America.&#x27; Its leader quit</a></span>
-                <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-12-07 10:01</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg" alt="Eisenkot says he has formed a government to replace Netanyahu as Israeli PM" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-earth-americas"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss" target="_blank">Eisenkot says he has formed a government to replace Netanyahu as Israeli PM</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-07 09:34</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">💻 Technology</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://media.wired.com/photos/6b176c39beef23d29880dde6/master/pass/Review--Yoto-Player-and-Yoto-Mini-(4th-Gen).jpg" alt="Yoto Player and Yoto Mini 4th Gen Review (2026): More Convenient Than Ever" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-bolt"></span>
+                <span class="title"><a href="https://www.wired.com/review/yoto-player-mini-4th-gen/" target="_blank">Yoto Player and Yoto Mini 4th Gen Review (2026): More Convenient Than Ever</a></span>
+                <span class="feed">WIRED</span>
+                <span class="time">2026-12-08 11:00</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-microchip"></span>
+                <span class="title"><a href="https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/" target="_blank">Inco AI wants to speed up AI inference using, you guessed it, AI agents</a></span>
+                <span class="feed">TechCrunch</span>
+                <span class="time">2026-12-08 11:00</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/2000x1244-500x500.jpg" alt="NASA&#x27;s Roman telescope opens its eyes to an infinitude of galactic wonders" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-cog"></span>
+                <span class="title"><a href="https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/" target="_blank">NASA&#x27;s Roman telescope opens its eyes to an infinitude of galactic wonders</a></span>
+                <span class="feed">Ars Technica</span>
+                <span class="time">2026-12-08 02:25</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-97702476-500x500-1796680764.jpg" alt="Recovered files expose years of bar exam tampering in Arkansas" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -123,37 +147,10 @@
             </div>
         </div>
 <div class="story">
-            <img src="https://media.wired.com/photos/6a6d33f7640d970a7cb35f75/master/pass/The-Best-Organic-Mattresses.jpg" alt="Best Organic Mattresses (2026): Certified Nontoxic, Natural Sleep" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-bolt"></span>
-                <span class="title"><a href="https://www.wired.com/story/the-best-organic-mattresses/" target="_blank">Best Organic Mattresses (2026): Certified Nontoxic, Natural Sleep</a></span>
-                <span class="feed">WIRED</span>
-                <span class="time">2026-12-07 10:38</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-laptop"></span>
-                <span class="title"><a href="https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero" target="_blank">Beyond the Spider-Verse’s first trailer asks what makes Miles a hero</a></span>
-                <span class="feed">The Verge</span>
-                <span class="time">2026-12-07 09:00</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Xbox Drops Microsoft-Only Sign-Ups" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Allstate CEO Says Widespread Tech Outage Was &#x27;Necessary&#x27; and Done &#x27;Intentionally&#x27;" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://games.slashdot.org/story/26/12/07/2154241/xbox-drops-microsoft-only-sign-ups?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Xbox Drops Microsoft-Only Sign-Ups</a></span>
-                <span class="feed">Slashdot</span>
-                
-            </div>
-        </div>
-<div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="LG Energy Shuts Down Global Production Following a Cyberattack" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://it.slashdot.org/story/26/12/07/0621225/lg-energy-shuts-down-global-production-following-a-cyberattack?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">LG Energy Shuts Down Global Production Following a Cyberattack</a></span>
+                <span class="title"><a href="https://yro.slashdot.org/story/26/12/08/0654258/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Allstate CEO Says Widespread Tech Outage Was &#x27;Necessary&#x27; and Done &#x27;Intentionally&#x27;</a></span>
                 <span class="feed">Slashdot</span>
                 
             </div>
@@ -163,6 +160,24 @@
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">🛠️ Development</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-linux"></span>
+                <span class="title"><a href="https://www.phoronix.com/news/Linux-500p-Security-Fixes" target="_blank">Linux Kernel Security Fixes Are Up 500% For The Year</a></span>
+                <span class="feed">Phoronix</span>
+                <span class="time">2026-12-08 11:24</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-y"></span>
+                <span class="title"><a href="https://news.ycombinator.com/item?id=50805617" target="_blank">Ten years ago I asked HN for help</a></span>
+                <span class="feed">Hacker News</span>
+                <span class="time">2026-12-08 08:17</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -193,28 +208,10 @@
 <div class="story">
             
             <div class="story-content">
-                <span class="fa fa-fw fa-code"></span>
-                <span class="title"><a href="https://dev.to/mubeenkhaaan/your-orcid-id-ends-in-x-and-that-is-not-a-typo-1e15" target="_blank">Your ORCID iD ends in X, and that is not a typo</a></span>
-                <span class="feed">DEV Community</span>
-                <span class="time">2026-12-07 10:33</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-ubuntu"></span>
-                <span class="title"><a href="https://ubuntu.com//blog/ubuntu-for-robotics-demo-part-1-installing-and-running-a-robot-with-ros-snaps" target="_blank">Ubuntu for robotics demo part 1: installing and running a robot with ROS &amp;#038; snaps</a></span>
-                <span class="feed">Ubuntu blog</span>
-                <span class="time">2026-12-07 09:00</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-ubuntu"></span>
-                <span class="title"><a href="https://feed.itsfoss.com/link/24361/17559560/vino-is-back-exclsuive" target="_blank">He Built an Open Source DisplayLink Driver. Synaptics Wants It Gone. He Says He&#x27;s Done Nothing Wrong</a></span>
-                <span class="feed">It's FOSS</span>
-                <span class="time">2026-12-07 07:01</span>
+                <span class="fa fa-fw fa-server"></span>
+                <span class="title"><a href="https://distrowatch.com/13064" target="_blank">DistroWatch Weekly, Issue 1202</a></span>
+                <span class="feed">DistroWatch.com: News</span>
+                
             </div>
         </div>
 </div>
@@ -222,6 +219,15 @@
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">🎮 Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://gizmodo.com/app/uploads/2024/11/GettyImages-1230935579-1024x683.jpg" alt="More People Thanked Their Drivers Than Amazon Expected, So More $5 Tips Are Coming" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/more-people-thanked-their-drivers-than-amazon-expected-so-more-5-tips-are-coming-2000850101" target="_blank">More People Thanked Their Drivers Than Amazon Expected, So More $5 Tips Are Coming</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2026-12-08 11:00</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://lifehacker.com/imagery/articles/01M8Y1CERB97WT09YV4DJ5XA5C/hero-image.jpg" alt="10 Hacks Every Google Calendar User Should Know" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -236,6 +242,15 @@
 <div class="news-section webcomics-section" id="webcomics">
 <h2 class="section-header">🎨 Daily Comics</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://www.questionablecontent.net/comics/5977.png" alt="DIRECTEMBER: Elder Scrolls Levels of Obliviousness" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-music"></span>
+                <span class="title"><a href="https://questionablecontent.net/view.php?comic=5977" target="_blank">DIRECTEMBER: Elder Scrolls Levels of Obliviousness</a></span>
+                <span class="feed">QC RSS v2</span>
+                <span class="time">2026-12-08 02:00</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -254,22 +269,13 @@
                 <span class="time">2026-12-07 16:20</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://www.penny-arcade.com/comic/2026/12/07/dice-dice-baby" target="_blank">Dice Dice Baby</a></span>
-                <span class="feed">Penny Arcade</span>
-                <span class="time">2026-12-07 08:01</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        📊 Displayed: 22 | 📅 Last 24h: 22 | 📡 Total Sources: 41 | 📸 With Images: 270 |
-        🔄 Last Updated: 00:07 UTC
+        📊 Displayed: 23 | 📅 Last 24h: 22 | 📡 Total Sources: 41 | 📸 With Images: 269 |
+        🔄 Last Updated: 11:26 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
