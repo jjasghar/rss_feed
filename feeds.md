@@ -1,40 +1,35 @@
-<!-- Processing 54 RSS feeds at 2026-12-07 10:40:30 UTC -->
+<!-- Processing 54 RSS feeds at 2026-12-08 00:07:42 UTC -->
 <!-- Processing: XKCD -->
 <!-- Processing: Saturday Morning Breakfast Cereal -->
 <!-- Processing: Penny Arcade -->
-<!-- Processing: Poorly Drawn Lines -->
-<!-- Processing: Dilbert -->
 <!-- Processing: Cyanide & Happiness -->
-<!-- Processing: Girl Genius -->
-<!-- Processing: Dinosaur Comics -->
 <!-- Processing: CNN Top Stories -->
+<!-- Processing: CNN Breaking News -->
 <!-- Processing: BBC World News -->
+<!-- Processing: BBC Breaking News -->
+<!-- Processing: Al Jazeera Breaking News -->
 <!-- Processing: NPR News -->
-<!-- Processing: CBC News -->
-<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
-<!-- Processing: Reuters Top News -->
-<!-- Processing: NBC News Breaking -->
+<!-- Processing: Reuters World News -->
+<!-- Processing: Associated Press Breaking -->
+<!-- Processing: Guardian World News -->
 <!-- Processing: Sky News World -->
-<!-- Processing: TechCrunch -->
-<!-- Processing: The Verge -->
-<!-- Processing: O'Reilly Radar -->
+<!-- Processing: Ars Technica -->
 <!-- Processing: WIRED -->
 <!-- Processing: Slashdot -->
-<!-- Processing: Hacker News -->
 <!-- Processing: Dev.to -->
-<!-- Processing: It's FOSS -->
-<!-- Processing: DistroWatch -->
+<!-- Processing: OMG! Ubuntu -->
 <!-- Processing: Linux.com -->
 <!-- Processing: Red Hat Blog -->
+<!-- Processing: Ubuntu Blog -->
+<!-- Processing: InfoQ -->
 <!-- Processing: DZone -->
 <!-- Processing: Martin Fowler -->
+<!-- Processing: The Pragmatic Engineer -->
 <!-- Processing: Lifehacker -->
-<!-- Processing: Kotaku -->
-<!-- Processing: Boing Boing -->
-<!-- Generated 13 new posts out of 31 feeds processed -->
+<!-- Generated 16 new posts out of 27 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">🗞️ News Nugget Herald</h1>
-    <div class="newspaper-date">Monday, December 07, 2026 - 10:40 UTC</div>
+    <h1 class="newspaper-title">🗞️ Feed & Fortune</h1>
+    <div class="newspaper-date">Tuesday, December 08, 2026 - 00:07 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -53,6 +48,42 @@
 <div class="story">
             
             <div class="story-content">
+                <span class="fa fa-fw fa-globe"></span>
+                <span class="title"><a href="https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss" target="_blank">More than 100 states pledge to uphold rules of war at Jordan conference</a></span>
+                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
+                <span class="time">2026-12-07 23:28</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-radio"></span>
+                <span class="title"><a href="https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid" target="_blank">Federal court blocks Trump administration&#x27;s posting of unredacted &#x27;USAID files&#x27;</a></span>
+                <span class="feed">NPR Topics: News</span>
+                <span class="time">2026-12-07 22:59</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7ad/live/a86bf040-f28e-11f1-99b6-a35a62fa4264.jpg" alt="UK social media ban for under-16s to start on 26 May" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-flag"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss" target="_blank">UK social media ban for under-16s to start on 26 May</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-07 22:30</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b147/live/ee7d19f0-f244-11f1-99b6-a35a62fa4264.jpg" alt="Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-earth-americas"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss" target="_blank">Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-07 15:21</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
                 <span class="fa fa-fw fa-radio"></span>
                 <span class="title"><a href="https://www.npr.org/2026/12/07/nx-s1-6027719/gulf-of-america-trump-alabama-public-radio-wbhm" target="_blank">A public radio station had to say &#x27;Gulf of America.&#x27; Its leader quit</a></span>
                 <span class="feed">NPR Topics: News</span>
@@ -68,47 +99,29 @@
                 <span class="time">2026-12-07 09:34</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg" alt="Eisenkot says he&#x27;s ready to form Israeli government" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-earth-americas"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss" target="_blank">Eisenkot says he&#x27;s ready to form Israeli government</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-07 01:32</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://e3.365dm.com/26/12/1920x1080/skynews-gadi-eisenkot-israel_7426704.jpg?20261207013605" alt="Eisenkot says he has reached deal to become Israel&#x27;s next prime minister" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-satellite"></span>
-                <span class="title"><a href="https://news.sky.com/story/netanyahus-rival-gadi-eisenkot-says-hes-ready-to-form-emergency-government-in-israel-13621025" target="_blank">Eisenkot says he has reached deal to become Israel&#x27;s next prime minister</a></span>
-                <span class="feed">World News - Breaking international news and headlines | Sky News</span>
-                <span class="time">2026-12-07 00:05</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://e3.365dm.com/26/12/1920x1080/skynews-f-16-fighter-jet-iran_7426635.jpg?20261206213550" alt="F-16 went down after &#x27;incorrect targeting&#x27; by another US aircraft" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-satellite"></span>
-                <span class="title"><a href="https://news.sky.com/story/f-16-went-down-near-strait-of-hormuz-after-incorrect-targeting-by-another-us-aircraft-13620992" target="_blank">F-16 went down after &#x27;incorrect targeting&#x27; by another US aircraft</a></span>
-                <span class="feed">World News - Breaking international news and headlines | Sky News</span>
-                <span class="time">2026-12-06 20:47</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot" target="_blank">Gadi Eisenkot set to become Israel&#x27;s next prime minister: Here&#x27;s what to know</a></span>
-                <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-12-06 20:46</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">💻 Technology</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-97702476-500x500-1796680764.jpg" alt="Recovered files expose years of bar exam tampering in Arkansas" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-cog"></span>
+                <span class="title"><a href="https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/" target="_blank">Recovered files expose years of bar exam tampering in Arkansas</a></span>
+                <span class="feed">Ars Technica</span>
+                <span class="time">2026-12-07 22:30</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://media.wired.com/photos/6b171b10a9841dfc07b9aac6/master/pass/First-Impressions--The-Farmer%E2%80%99s-Dog-Is-a-Ticket-to-Clean-Plate-Club.jpg" alt="The Farmer’s Dog First Impressions (2026): An Express Ticket to the Clean Plate Club" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-bolt"></span>
+                <span class="title"><a href="https://www.wired.com/story/farmers-dog-food-treats-review-impressions/" target="_blank">The Farmer’s Dog First Impressions (2026): An Express Ticket to the Clean Plate Club</a></span>
+                <span class="feed">WIRED</span>
+                <span class="time">2026-12-07 22:01</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://media.wired.com/photos/6a6d33f7640d970a7cb35f75/master/pass/The-Best-Organic-Mattresses.jpg" alt="Best Organic Mattresses (2026): Certified Nontoxic, Natural Sleep" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -128,30 +141,12 @@
             </div>
         </div>
 <div class="story">
-            
+            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Xbox Drops Microsoft-Only Sign-Ups" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
-                <span class="fa fa-fw fa-microchip"></span>
-                <span class="title"><a href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/" target="_blank">Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation</a></span>
-                <span class="feed">TechCrunch</span>
-                <span class="time">2026-12-06 21:42</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-laptop"></span>
-                <span class="title"><a href="https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store" target="_blank">Apple could build an App Store for AI agents</a></span>
-                <span class="feed">The Verge</span>
-                <span class="time">2026-12-06 19:11</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-microchip"></span>
-                <span class="title"><a href="https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/" target="_blank">TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis</a></span>
-                <span class="feed">TechCrunch</span>
-                <span class="time">2026-12-06 17:05</span>
+                <span class="fa fa-fw fa-comments"></span>
+                <span class="title"><a href="https://games.slashdot.org/story/26/12/07/2154241/xbox-drops-microsoft-only-sign-ups?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Xbox Drops Microsoft-Only Sign-Ups</a></span>
+                <span class="feed">Slashdot</span>
+                
             </div>
         </div>
 <div class="story">
@@ -172,9 +167,45 @@
             
             <div class="story-content">
                 <span class="fa fa-fw fa-code"></span>
+                <span class="title"><a href="https://dev.to/aplusgamesstudio/google-pillowfort-what-the-ai-game-tool-means-for-studios-58la" target="_blank">Google Pillowfort: What the AI Game Tool Means for Studios</a></span>
+                <span class="feed">DEV Community</span>
+                <span class="time">2026-12-08 00:00</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://res.infoq.com/news/2026/12/chrome-154-iframe/en/headerimage/generatedHeaderImage-1796657350516.jpg" alt="Chrome 154 Introduces frame-sizing CSS Property, Replacing postMessage Hacks for Responsive Iframes" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-info-circle"></span>
+                <span class="title"><a href="https://www.infoq.com/news/2026/12/chrome-154-iframe/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">Chrome 154 Introduces frame-sizing CSS Property, Replacing postMessage Hacks for Responsive Iframes</a></span>
+                <span class="feed">InfoQ</span>
+                <span class="time">2026-12-07 16:23</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-linux"></span>
+                <span class="title"><a href="https://www.linux.com/contributed/add-a-human-approval-step-to-node-red-automations/" target="_blank">Add a Human Approval Step to Node-RED Automations</a></span>
+                <span class="feed">Linux.com</span>
+                <span class="time">2026-12-07 12:57</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-code"></span>
                 <span class="title"><a href="https://dev.to/mubeenkhaaan/your-orcid-id-ends-in-x-and-that-is-not-a-typo-1e15" target="_blank">Your ORCID iD ends in X, and that is not a typo</a></span>
                 <span class="feed">DEV Community</span>
                 <span class="time">2026-12-07 10:33</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-ubuntu"></span>
+                <span class="title"><a href="https://ubuntu.com//blog/ubuntu-for-robotics-demo-part-1-installing-and-running-a-robot-with-ros-snaps" target="_blank">Ubuntu for robotics demo part 1: installing and running a robot with ROS &amp;#038; snaps</a></span>
+                <span class="feed">Ubuntu blog</span>
+                <span class="time">2026-12-07 09:00</span>
             </div>
         </div>
 <div class="story">
@@ -186,90 +217,18 @@
                 <span class="time">2026-12-07 07:01</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-code"></span>
-                <span class="title"><a href="https://dev.to/stackscale/automate-quote-follow-ups-with-make-and-gmail-no-code-4n1f" target="_blank">Automate Quote Follow Ups with Make and Gmail (No Code)</a></span>
-                <span class="feed">DEV Community</span>
-                <span class="time">2026-12-07 01:24</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/news/Linux-7.4-rc6" target="_blank">Linux 7.4-rc6 Released With Plenty More AI Bug Fixes</a></span>
-                <span class="feed">Phoronix</span>
-                <span class="time">2026-12-06 23:19</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-code"></span>
-                <span class="title"><a href="https://dev.to/syntaxbender/how-rootless-podman-maps-container-users-to-the-host-ih6" target="_blank">How Rootless Podman Maps Container Users to the Host</a></span>
-                <span class="feed">DEV Community</span>
-                <span class="time">2026-12-06 19:34</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://res.infoq.com/news/2026/12/datadog-pg-proxy/en/headerimage/generatedHeaderImage-1796577278394.jpg" alt="Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-info-circle"></span>
-                <span class="title"><a href="https://www.infoq.com/news/2026/12/datadog-pg-proxy/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing</a></span>
-                <span class="feed">InfoQ</span>
-                <span class="time">2026-12-06 18:10</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">🎮 Lifestyle & Culture</h2>
 <div class="stories-container">
 <div class="story">
-            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/Skoove-Premium-Piano-Lessons.jpg?fit=2250%2C1500&amp;quality=89&amp;ssl=1" alt="Spread the holiday cheer with this $100 Skoove Piano Lessons lifetime subscription" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://lifehacker.com/imagery/articles/01M8Y1CERB97WT09YV4DJ5XA5C/hero-image.jpg" alt="10 Hacks Every Google Calendar User Should Know" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
-                <span class="fa fa-fw fa-arrow-right"></span>
-                <span class="title"><a href="https://boingboing.net/2026/12/06/spread-the-holiday-cheer-with-this-100-skoove-piano-lessons-lifetime-subscription.html" target="_blank">Spread the holiday cheer with this $100 Skoove Piano Lessons lifetime subscription</a></span>
-                <span class="feed">Boing Boing</span>
-                <span class="time">2026-12-06 22:00</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://gizmodo.com/app/uploads/2026/12/marvels-avengers-hed-1280x853.jpg" alt="New ‘Marvel’s Avengers’ Art Shows Heroes That Could’ve Been" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-computer"></span>
-                <span class="title"><a href="https://gizmodo.com/new-marvels-avengers-art-shows-heroes-that-couldve-been-2000849494" target="_blank">New ‘Marvel’s Avengers’ Art Shows Heroes That Could’ve Been</a></span>
-                <span class="feed">Gizmodo</span>
-                <span class="time">2026-12-06 21:15</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://kotaku.com/app/uploads/2026/12/gtacocacola.jpg" alt="Branding Podcasters Can’t Believe GTA 6 Doesn’t Have More Ads: ‘They’re Not Following Fortnite’" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://kotaku.com/branding-podcasters-lament-that-gta-vi-doesnt-feature-real-brands-theyre-not-following-fortnite-2001005258" target="_blank">Branding Podcasters Can’t Believe GTA 6 Doesn’t Have More Ads: ‘They’re Not Following Fortnite’</a></span>
-                <span class="feed">Kotaku</span>
-                <span class="time">2026-12-06 16:30</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://kotaku.com/app/uploads/2026/12/gtacocacola.jpg" alt="Branding Podcasters Lament That GTA VI Doesn’t Feature Real Brands: ‘They’re Not Following Fortnite’" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://kotaku.com/branding-podcasters-lament-that-gta-vi-doesnt-feature-real-brands-theyre-not-following-fortnite-2001005258" target="_blank">Branding Podcasters Lament That GTA VI Doesn’t Feature Real Brands: ‘They’re Not Following Fortnite’</a></span>
-                <span class="feed">Kotaku</span>
-                <span class="time">2026-12-06 16:30</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/Autodesk-AutoCAD-LT.jpg?fit=2250%2C1500&amp;quality=89&amp;ssl=1" alt="Stop drafting floor plans in MS Paint: AutoCAD LT is on sale for $144.97" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-arrow-right"></span>
-                <span class="title"><a href="https://boingboing.net/2026/12/06/stop-drafting-floor-plans-in-ms-paint-autocad-lt-is-on-sale-for-144-97.html" target="_blank">Stop drafting floor plans in MS Paint: AutoCAD LT is on sale for $144.97</a></span>
-                <span class="feed">Boing Boing</span>
-                <span class="time">2026-12-06 16:00</span>
+                <span class="fa fa-fw fa-life-ring"></span>
+                <span class="title"><a href="https://lifehacker.com/tech/10-hacks-every-google-calendar-user-should-know?utm_medium=RSS" target="_blank">10 Hacks Every Google Calendar User Should Know</a></span>
+                <span class="feed">Lifehacker</span>
+                <span class="time">2026-12-07 23:00</span>
             </div>
         </div>
 </div>
@@ -281,18 +240,27 @@
             
             <div class="story-content">
                 <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://www.penny-arcade.com/comic/2026/12/07/dice-dice-baby" target="_blank">Dice Dice Baby</a></span>
+                <span class="title"><a href="https://www.penny-arcade.com/news/post/2026/12/07/dice-dice-baby" target="_blank">Dice Dice Baby</a></span>
                 <span class="feed">Penny Arcade</span>
-                <span class="time">2026-12-07 08:01</span>
+                <span class="time">2026-12-07 20:35</span>
             </div>
         </div>
 <div class="story">
-            <img src="https://www.smbc-comics.com/comics/1796428688-20261206.webp" alt="Saturday Morning Breakfast Cereal - Ego" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://www.smbc-comics.com/comics/1796616253-20261207.webp" alt="Saturday Morning Breakfast Cereal - Shared" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-smile"></span>
-                <span class="title"><a href="https://www.smbc-comics.com/comic/ego" target="_blank">Saturday Morning Breakfast Cereal - Ego</a></span>
+                <span class="title"><a href="https://www.smbc-comics.com/comic/shared" target="_blank">Saturday Morning Breakfast Cereal - Shared</a></span>
                 <span class="feed">Saturday Morning Breakfast Cereal</span>
-                <span class="time">2026-12-06 16:20</span>
+                <span class="time">2026-12-07 16:20</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://www.penny-arcade.com/comic/2026/12/07/dice-dice-baby" target="_blank">Dice Dice Baby</a></span>
+                <span class="feed">Penny Arcade</span>
+                <span class="time">2026-12-07 08:01</span>
             </div>
         </div>
 </div>
@@ -300,8 +268,8 @@
 
 <div class="newspaper-footer">
     <div class="stats">
-        📊 Displayed: 25 | 📅 Last 24h: 35 | 📡 Total Sources: 41 | 📸 With Images: 268 |
-        🔄 Last Updated: 10:40 UTC
+        📊 Displayed: 22 | 📅 Last 24h: 22 | 📡 Total Sources: 41 | 📸 With Images: 270 |
+        🔄 Last Updated: 00:07 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
