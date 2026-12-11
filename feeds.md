@@ -1,39 +1,31 @@
-<!-- Processing 54 RSS feeds at 2026-12-11 03:58:59 UTC -->
-<!-- Processing: Saturday Morning Breakfast Cereal -->
-<!-- Processing: Penny Arcade -->
-<!-- Processing: Dilbert -->
-<!-- Processing: Cyanide & Happiness -->
+<!-- Processing 54 RSS feeds at 2026-12-11 20:27:55 UTC -->
+<!-- Processing: XKCD -->
+<!-- Processing: Poorly Drawn Lines -->
 <!-- Processing: Questionable Content -->
 <!-- Processing: Girl Genius -->
 <!-- Processing: Dinosaur Comics -->
-<!-- Processing: BBC World News -->
-<!-- Processing: BBC Breaking News -->
-<!-- Processing: Al Jazeera Breaking News -->
-<!-- Processing: CBC News -->
-<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
-<!-- Processing: Reuters World News -->
+<!-- Processing: Associated Press Breaking -->
 <!-- Processing: NBC News Breaking -->
-<!-- Processing: Guardian World News -->
 <!-- Processing: Sky News World -->
-<!-- Processing: The Verge -->
-<!-- Processing: Ars Technica -->
+<!-- Processing: TechCrunch -->
+<!-- Processing: O'Reilly Radar -->
 <!-- Processing: WIRED -->
 <!-- Processing: Slashdot -->
-<!-- Processing: Hacker News -->
-<!-- Processing: Phoronix Linux News -->
-<!-- Processing: OMG! Ubuntu -->
-<!-- Processing: DistroWatch -->
+<!-- Processing: Dev.to -->
+<!-- Processing: StackOverflow Blog -->
 <!-- Processing: Linux.com -->
+<!-- Processing: Red Hat Blog -->
+<!-- Processing: Ubuntu Blog -->
 <!-- Processing: GitHub Blog -->
-<!-- Processing: DZone -->
+<!-- Processing: Martin Fowler -->
 <!-- Processing: The Pragmatic Engineer -->
+<!-- Processing: Lifehacker -->
 <!-- Processing: Boing Boing -->
 <!-- Processing: Krebs on Security -->
-<!-- Processing: Schneier on Security -->
-<!-- Generated 21 new posts out of 30 feeds processed -->
+<!-- Generated 13 new posts out of 23 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">📰 The Tech Tribune</h1>
-    <div class="newspaper-date">Friday, December 11, 2026 - 03:59 UTC</div>
+    <h1 class="newspaper-title">📰 The Byte Beacon</h1>
+    <div class="newspaper-date">Friday, December 11, 2026 - 20:28 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -49,6 +41,24 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">🚨 Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://e3.365dm.com/26/12/1920x1080/skynews-milwaukee-mass-shooting_7430777.jpg?20261211202110" alt="&#x27;Multiple victims&#x27; feared in mass shooting at mosque in Milwaukee" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-satellite"></span>
+                <span class="title"><a href="https://news.sky.com/story/multiple-victims-feared-in-mass-shooting-at-mosque-in-milwaukee-13622810" target="_blank">&#x27;Multiple victims&#x27; feared in mass shooting at mosque in Milwaukee</a></span>
+                <span class="feed">World News - Breaking international news and headlines | Sky News</span>
+                <span class="time">2026-12-11 20:10</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797007323862_now_current_kapur_snap_dealy_261211_S3_1920x1080-ly4nfr.jpg" alt="House passes farm bill that includes two-year delay to SNAP cuts" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-broadcast-tower"></span>
+                <span class="title"><a href="https://www.nbcnews.com/video/house-passes-farm-bill-that-includes-two-year-delay-to-snap-cuts-275111493897" target="_blank">House passes farm bill that includes two-year delay to SNAP cuts</a></span>
+                <span class="feed">NBC News Top Stories</span>
+                <span class="time">2026-12-11 16:42</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -85,29 +95,29 @@
                 <span class="time">2026-12-11 00:11</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-shield"></span>
-                <span class="title"><a href="https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits" target="_blank">Home Office bans all Eritreans from visiting UK in unprecedented move</a></span>
-                <span class="feed">World news | The Guardian</span>
-                <span class="time">2026-12-10 17:42</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by?traffic_source=rss" target="_blank">Nvidia cuts Jensen Huang’s salary to $1: How will he get by?</a></span>
-                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-12-10 10:35</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">💻 Technology</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://media.wired.com/photos/6b1c387a9bc60733f9990d5f/master/pass/1085291334" alt="Here’s How to Observe the Andromeda Galaxy This Weekend" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-bolt"></span>
+                <span class="title"><a href="https://www.wired.com/story/heres-how-to-observe-the-andromeda-galaxy-this-weekend/" target="_blank">Here’s How to Observe the Andromeda Galaxy This Weekend</a></span>
+                <span class="feed">WIRED</span>
+                <span class="time">2026-12-11 19:24</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-microchip"></span>
+                <span class="title"><a href="https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/" target="_blank">Anthropic co-founder Tom Brown is giving kids a piece of the AI boom</a></span>
+                <span class="feed">TechCrunch</span>
+                <span class="time">2026-12-11 18:35</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -136,28 +146,10 @@
             </div>
         </div>
 <div class="story">
-            <img src="https://media.wired.com/photos/6b12d97c159a0ea199a36b1c/master/pass/Gift%20guide%20Music%20Lover%20Main%20Art.jpg" alt="The 12 Best Gifts for Music Lovers" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-bolt"></span>
-                <span class="title"><a href="https://www.wired.com/story/the-12-best-gifts-for-music-lovers/" target="_blank">The 12 Best Gifts for Music Lovers</a></span>
-                <span class="feed">WIRED</span>
-                <span class="time">2026-12-10 10:30</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="NIH Director Says &#x27;Havana Syndrome&#x27; Research Was Manipulated" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="OpenAI Announces GPT-6.3 Astra After Lukewarm Reception To Previous Model" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://science.slashdot.org/story/26/12/10/2322243/nih-director-says-havana-syndrome-research-was-manipulated?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">NIH Director Says &#x27;Havana Syndrome&#x27; Research Was Manipulated</a></span>
-                <span class="feed">Slashdot</span>
-                
-            </div>
-        </div>
-<div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="NASA&#x27;s Mars Odyssey Orbiter Ends 25-Year Mission" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://science.slashdot.org/story/26/12/10/0449202/nasas-mars-odyssey-orbiter-ends-25-year-mission?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">NASA&#x27;s Mars Odyssey Orbiter Ends 25-Year Mission</a></span>
+                <span class="title"><a href="https://slashdot.org/story/26/12/11/1959239/openai-announces-gpt-63-astra-after-lukewarm-reception-to-previous-model?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">OpenAI Announces GPT-6.3 Astra After Lukewarm Reception To Previous Model</a></span>
                 <span class="feed">Slashdot</span>
                 
             </div>
@@ -167,6 +159,24 @@
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">🛠️ Development</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-code"></span>
+                <span class="title"><a href="https://dev.to/simonzhao/hybrid-search-didnt-beat-embeddings-on-my-mcp-server-1o88" target="_blank">Hybrid search didn&#x27;t beat embeddings on my MCP server</a></span>
+                <span class="feed">DEV Community</span>
+                <span class="time">2026-12-11 20:20</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-stack-overflow"></span>
+                <span class="title"><a href="https://stackoverflow.blog/2026/12/11/dispatches-from-o-reilly-the-interfaces-are-arriving/" target="_blank">Dispatches from O&#x27;Reilly: The interfaces are arriving</a></span>
+                <span class="feed">Stack Overflow Blog</span>
+                <span class="time">2026-12-11 16:26</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -188,37 +198,19 @@
 <div class="story">
             
             <div class="story-content">
+                <span class="fa fa-fw fa-hat-cowboy"></span>
+                <span class="title"><a href="https://www.redhat.com/en/blog/multi-tier-remediation-orchestration-moving-trusted-fixes-production" target="_blank">Multi-tier remediation orchestration for moving trusted fixes to production</a></span>
+                <span class="feed">Red Hat Blog</span>
+                <span class="time">2026-12-11 00:00</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
                 <span class="fa fa-fw fa-github"></span>
                 <span class="title"><a href="https://blog.github.com/security/update-on-the-may-2026-github-security-incident/" target="_blank">Update on the May 2026 GitHub security incident</a></span>
                 <span class="feed">The GitHub Blog</span>
                 <span class="time">2026-12-10 22:01</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://substackcdn.com/image/fetch/$s_!K2oW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5ee0f386-d5f4-493d-9a49-d7f440c09c27_1284x1036.png" alt="The Pulse: Anthropic &amp; Microsoft teaming up to stop capable open models?" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-wrench"></span>
-                <span class="title"><a href="https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft" target="_blank">The Pulse: Anthropic &amp; Microsoft teaming up to stop capable open models?</a></span>
-                <span class="feed">The Pragmatic Engineer</span>
-                <span class="time">2026-12-10 17:36</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/news/KDE-Gear-26.12" target="_blank">KDE Gear 26.12 Released For Shipping The Latest KDE Apps</a></span>
-                <span class="feed">Phoronix</span>
-                <span class="time">2026-12-10 10:39</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-y"></span>
-                <span class="title"><a href="https://blog.cloudflare.com/1111-withdrawal-from-belgium/" target="_blank">Cloudflare&#x27;s forced withdrawal of 1.1.1.1 from Belgium</a></span>
-                <span class="feed">Hacker News</span>
-                <span class="time">2026-12-10 10:10</span>
             </div>
         </div>
 </div>
@@ -229,10 +221,10 @@
 <div class="story">
             
             <div class="story-content">
-                <span class="fa fa-fw fa-lock"></span>
-                <span class="title"><a href="https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html" target="_blank">Character.ai Wants to Sell Its Personal Data</a></span>
-                <span class="feed">Schneier on Security</span>
-                <span class="time">2026-12-10 12:03</span>
+                <span class="fa fa-fw fa-shield-halved"></span>
+                <span class="title"><a href="https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/" target="_blank">Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model</a></span>
+                <span class="feed">Krebs on Security</span>
+                <span class="time">2026-12-11 13:07</span>
             </div>
         </div>
 </div>
@@ -241,39 +233,30 @@
 <h2 class="section-header">🎮 Lifestyle & Culture</h2>
 <div class="stories-container">
 <div class="story">
+            <img src="https://lifehacker.com/imagery/articles/01M9K72N0PE2CC3TC3M11WBV5R/hero-image.jpg" alt="Samsung&#x27;s Latest Premium Earbuds Are Already 42% Off" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-life-ring"></span>
+                <span class="title"><a href="https://lifehacker.com/tech/samsung-galaxy-buds-4-pro-sale-december-2026?utm_medium=RSS" target="_blank">Samsung&#x27;s Latest Premium Earbuds Are Already 42% Off</a></span>
+                <span class="feed">Lifehacker</span>
+                <span class="time">2026-12-11 20:00</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/fountain-pen-entrecrochet-etsy-patterns.jpg?fit=1280%2C1600&amp;quality=89&amp;ssl=1" alt="Crochet patterns for giant Pez dispensers, SD cards, and a supermarket receipt blanket" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-arrow-right"></span>
+                <span class="title"><a href="https://boingboing.net/2026/12/11/entrecrochet-etsy-patterns.html" target="_blank">Crochet patterns for giant Pez dispensers, SD cards, and a supermarket receipt blanket</a></span>
+                <span class="feed">Boing Boing</span>
+                <span class="time">2026-12-11 19:31</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/NanoPhone.jpg?fit=2250%2C1500&amp;quality=89&amp;ssl=1" alt="Get a NanoPhone for nights when your regular phone is a whole ordeal — just $84.97 right now" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-arrow-right"></span>
                 <span class="title"><a href="https://boingboing.net/2026/12/10/get-a-nanophone-for-nights-when-your-regular-phone-is-a-whole-ordeal-just-84-97-right-now.html" target="_blank">Get a NanoPhone for nights when your regular phone is a whole ordeal — just $84.97 right now</a></span>
                 <span class="feed">Boing Boing</span>
                 <span class="time">2026-12-10 22:00</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://kotaku.com/app/uploads/2026/12/black-flag-1280x720.jpg" alt="Ubisoft Takes Another Half-Billion Dollar Bailout From Tencent, Despite Mass Layoffs" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://kotaku.com/ubisoft-debt-bailout-tencent-vantage-studio-assassins-creed-far-cry-2001007015" target="_blank">Ubisoft Takes Another Half-Billion Dollar Bailout From Tencent, Despite Mass Layoffs</a></span>
-                <span class="feed">Kotaku</span>
-                <span class="time">2026-12-10 10:52</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://gizmodo.com/app/uploads/2026/12/China-Microdrama-Removal-AI-1280x854.jpg" alt="China Goes on a Microdrama Deleting Spree, Targeting ‘Vulgar’ Content With ‘Domineering CEOs’" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-computer"></span>
-                <span class="title"><a href="https://gizmodo.com/china-goes-on-a-microdrama-deleting-spree-targeting-vulgar-content-with-domineering-ceos-2000851148" target="_blank">China Goes on a Microdrama Deleting Spree, Targeting ‘Vulgar’ Content With ‘Domineering CEOs’</a></span>
-                <span class="feed">Gizmodo</span>
-                <span class="time">2026-12-10 10:00</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://lifehacker.com/imagery/articles/01M9DGHSE7TZR2S3Q24GX2MAGD/hero-image.jpg" alt="I Tried Nano Banana&#x27;s 3 AI Editing Tools to See If Gemini Can Really Replace Photoshop" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-life-ring"></span>
-                <span class="title"><a href="https://lifehacker.com/tech/nano-banana-3-vs-photoshop?utm_medium=RSS" target="_blank">I Tried Nano Banana&#x27;s 3 AI Editing Tools to See If Gemini Can Really Replace Photoshop</a></span>
-                <span class="feed">Lifehacker</span>
-                <span class="time">2026-12-10 04:30</span>
             </div>
         </div>
 </div>
@@ -290,31 +273,13 @@
                 <span class="time">2026-12-11 02:00</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://dash.penny-arcade.com/news/post/2026/12/10/from-my-bluesky" target="_blank">From my Bluesky!</a></span>
-                <span class="feed">Penny Arcade</span>
-                <span class="time">2026-12-10 19:53</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://www.smbc-comics.com/comics/1796865360-20261210.webp" alt="Saturday Morning Breakfast Cereal - Cleo" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-smile"></span>
-                <span class="title"><a href="https://www.smbc-comics.com/comic/cleo" target="_blank">Saturday Morning Breakfast Cereal - Cleo</a></span>
-                <span class="feed">Saturday Morning Breakfast Cereal</span>
-                <span class="time">2026-12-10 16:20</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        📊 Displayed: 26 | 📅 Last 24h: 26 | 📡 Total Sources: 41 | 📸 With Images: 268 |
-        🔄 Last Updated: 03:59 UTC
+        📊 Displayed: 23 | 📅 Last 24h: 22 | 📡 Total Sources: 41 | 📸 With Images: 271 |
+        🔄 Last Updated: 20:28 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
