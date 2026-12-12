@@ -1,31 +1,40 @@
-<!-- Processing 54 RSS feeds at 2026-12-11 20:27:55 UTC -->
-<!-- Processing: XKCD -->
-<!-- Processing: Poorly Drawn Lines -->
+<!-- Processing 54 RSS feeds at 2026-12-12 10:49:07 UTC -->
+<!-- Processing: Penny Arcade -->
+<!-- Processing: Dilbert -->
+<!-- Processing: Cyanide & Happiness -->
 <!-- Processing: Questionable Content -->
 <!-- Processing: Girl Genius -->
-<!-- Processing: Dinosaur Comics -->
-<!-- Processing: Associated Press Breaking -->
+<!-- Processing: BBC Breaking News -->
+<!-- Processing: Al Jazeera Breaking News -->
+<!-- Processing: NPR News -->
+<!-- Processing: CBC News -->
+<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
+<!-- Processing: Reuters Top News -->
+<!-- Processing: ABC News Breaking -->
 <!-- Processing: NBC News Breaking -->
+<!-- Processing: Guardian World News -->
 <!-- Processing: Sky News World -->
 <!-- Processing: TechCrunch -->
+<!-- Processing: Ars Technica -->
 <!-- Processing: O'Reilly Radar -->
 <!-- Processing: WIRED -->
 <!-- Processing: Slashdot -->
-<!-- Processing: Dev.to -->
 <!-- Processing: StackOverflow Blog -->
-<!-- Processing: Linux.com -->
-<!-- Processing: Red Hat Blog -->
+<!-- Processing: It's FOSS -->
+<!-- Processing: OMG! Ubuntu -->
+<!-- Processing: DistroWatch -->
 <!-- Processing: Ubuntu Blog -->
 <!-- Processing: GitHub Blog -->
+<!-- Processing: InfoQ -->
 <!-- Processing: Martin Fowler -->
-<!-- Processing: The Pragmatic Engineer -->
+<!-- Processing: Coding Horror -->
 <!-- Processing: Lifehacker -->
+<!-- Processing: Gizmodo -->
 <!-- Processing: Boing Boing -->
-<!-- Processing: Krebs on Security -->
-<!-- Generated 13 new posts out of 23 feeds processed -->
+<!-- Generated 19 new posts out of 31 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">📰 The Byte Beacon</h1>
-    <div class="newspaper-date">Friday, December 11, 2026 - 20:28 UTC</div>
+    <h1 class="newspaper-title">🗞️ Feed & Fortune</h1>
+    <div class="newspaper-date">Saturday, December 12, 2026 - 10:49 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -42,6 +51,51 @@
 <h2 class="section-header">🚨 Breaking News</h2>
 <div class="stories-container">
 <div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-globe"></span>
+                <span class="title"><a href="https://www.aljazeera.com/news/2026/12/12/david-alston-victim-in-uss-milwaukee-shooting-remembered-as-true-hero?traffic_source=rss" target="_blank">David Alston, victim in US’s Milwaukee shooting, remembered as ‘true hero’</a></span>
+                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
+                <span class="time">2026-12-12 10:42</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-radio"></span>
+                <span class="title"><a href="https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude" target="_blank">When people with eating disorders turn to AI chatbots, &#x27;sick choices&#x27; can happen</a></span>
+                <span class="feed">NPR Topics: News</span>
+                <span class="time">2026-12-12 10:00</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c25/live/31503250-f5ae-11f1-8195-9b194497d3ab.jpg" alt="Burnham insists 10-year-plan will show he can face up to decisions" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-flag"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss" target="_blank">Burnham insists 10-year-plan will show he can face up to decisions</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-12 06:00</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://s.abcnews.com/images/Politics/capitol-rt-jef-261211_1797003840093_hpMain_4x3t_384.jpg" alt="Senate passes funding bill to avert shutdown, sending measure to Trump" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-tv"></span>
+                <span class="title"><a href="https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823" target="_blank">Senate passes funding bill to avert shutdown, sending measure to Trump</a></span>
+                <span class="feed">ABC News: Top Stories</span>
+                <span class="time">2026-12-12 02:30</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/Milwaukee_Mosque_Shooting-26345821437999-AP-d47d41.jpg" alt="One killed, another injured in targeted attack on Milwaukee’s Islamic Da’wa Center" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-broadcast-tower"></span>
+                <span class="title"><a href="https://www.nbcnews.com/nightly-news/video/one-killed-another-injured-in-targeted-attack-on-milwaukee-s-islamic-da-wa-center-275143237858" target="_blank">One killed, another injured in targeted attack on Milwaukee’s Islamic Da’wa Center</a></span>
+                <span class="feed">NBC News Top Stories</span>
+                <span class="time">2026-12-11 23:58</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://e3.365dm.com/26/12/1920x1080/skynews-milwaukee-mass-shooting_7430777.jpg?20261211202110" alt="&#x27;Multiple victims&#x27; feared in mass shooting at mosque in Milwaukee" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-satellite"></span>
@@ -50,56 +104,38 @@
                 <span class="time">2026-12-11 20:10</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797007323862_now_current_kapur_snap_dealy_261211_S3_1920x1080-ly4nfr.jpg" alt="House passes farm bill that includes two-year delay to SNAP cuts" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-broadcast-tower"></span>
-                <span class="title"><a href="https://www.nbcnews.com/video/house-passes-farm-bill-that-includes-two-year-delay-to-snap-cuts-275111493897" target="_blank">House passes farm bill that includes two-year delay to SNAP cuts</a></span>
-                <span class="feed">NBC News Top Stories</span>
-                <span class="time">2026-12-11 16:42</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss" target="_blank">Thai prime minister survives no-confidence vote</a></span>
-                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-12-11 03:25</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5102/live/ed295970-f2f7-11f1-9563-dd8fe5256796.png" alt="More than £9bn lost to Covid fraud still to be recovered, MPs warn" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-flag"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss" target="_blank">More than £9bn lost to Covid fraud still to be recovered, MPs warn</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-11 01:34</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796948357297_nn_mbr_new_israel_govt_261210_S3_1920x1080-diwkdh.jpg" alt="Netanyahu voted out as Israel’s Prime Minister" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-broadcast-tower"></span>
-                <span class="title"><a href="https://www.nbcnews.com/nightly-news/video/netanyahu-voted-out-as-israel-s-prime-minister-275072069704" target="_blank">Netanyahu voted out as Israel’s Prime Minister</a></span>
-                <span class="feed">NBC News Top Stories</span>
-                <span class="time">2026-12-11 00:19</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/82058aa0-f4e7-11f1-a11e-7d1d67700488.jpg" alt="Netanyahu ousted as Israel&#x27;s PM after Gadi Eisenkot wins confidence vote" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-earth-americas"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss" target="_blank">Netanyahu ousted as Israel&#x27;s PM after Gadi Eisenkot wins confidence vote</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-11 00:11</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">💻 Technology</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://media.wired.com/photos/6b19aade10ed784e464d09ef/master/pass/WhatsApp%20estafa%20alerta%202306019851.jpg" alt="WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-bolt"></span>
+                <span class="title"><a href="https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/" target="_blank">WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works</a></span>
+                <span class="feed">WIRED</span>
+                <span class="time">2026-12-12 10:30</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-microchip"></span>
+                <span class="title"><a href="https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/" target="_blank">Zoox co-founder’s newest project is a shape-shifting delivery robot</a></span>
+                <span class="feed">TechCrunch</span>
+                <span class="time">2026-12-12 00:11</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://cdn.arstechnica.net/wp-content/uploads/2018/09/GettyImages-148302547-500x500.jpg" alt="As medical bills crush Americans, healthcare CEOs take home $4.3B: Report" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-cog"></span>
+                <span class="title"><a href="https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/" target="_blank">As medical bills crush Americans, healthcare CEOs take home $4.3B: Report</a></span>
+                <span class="feed">Ars Technica</span>
+                <span class="time">2026-12-11 22:44</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://media.wired.com/photos/6b1c387a9bc60733f9990d5f/master/pass/1085291334" alt="Here’s How to Observe the Andromeda Galaxy This Weekend" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -119,37 +155,10 @@
             </div>
         </div>
 <div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-laptop"></span>
-                <span class="title"><a href="https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards" target="_blank">Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards</a></span>
-                <span class="feed">The Verge</span>
-                <span class="time">2026-12-11 02:57</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://media.wired.com/photos/6b1afbc68bedcbea2e92c96b/master/pass/Model-Behavior-What-People-Get-Wrong-About-Jensen-Scandal-Business.jpg" alt="The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-bolt"></span>
-                <span class="title"><a href="https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/" target="_blank">The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle</a></span>
-                <span class="feed">WIRED</span>
-                <span class="time">2026-12-11 00:00</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://cdn.arstechnica.net/wp-content/uploads/2018/03/GettyImages-855580870-500x500.jpg" alt="NIH director says &quot;Havana syndrome&quot; research was manipulated, unethical" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-cog"></span>
-                <span class="title"><a href="https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/" target="_blank">NIH director says &quot;Havana syndrome&quot; research was manipulated, unethical</a></span>
-                <span class="feed">Ars Technica</span>
-                <span class="time">2026-12-10 22:31</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="OpenAI Announces GPT-6.3 Astra After Lukewarm Reception To Previous Model" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Voyager 1 Is Sending Data Back to Earth Again" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://slashdot.org/story/26/12/11/1959239/openai-announces-gpt-63-astra-after-lukewarm-reception-to-previous-model?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">OpenAI Announces GPT-6.3 Astra After Lukewarm Reception To Previous Model</a></span>
+                <span class="title"><a href="https://science.slashdot.org/story/26/12/11/1729249/voyager-1-is-sending-data-back-to-earth-again?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Voyager 1 Is Sending Data Back to Earth Again</a></span>
                 <span class="feed">Slashdot</span>
                 
             </div>
@@ -160,12 +169,30 @@
 <h2 class="section-header">🛠️ Development</h2>
 <div class="stories-container">
 <div class="story">
+            <img src="https://res.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/en/headerimage/generatedHeaderImage-1796980949011.jpg" alt="Cloudsmith Launches AI Skills Registry for Agent Skills Governance" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-info-circle"></span>
+                <span class="title"><a href="https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">Cloudsmith Launches AI Skills Registry for Agent Skills Governance</a></span>
+                <span class="feed">InfoQ</span>
+                <span class="time">2026-12-12 09:30</span>
+            </div>
+        </div>
+<div class="story">
             
             <div class="story-content">
                 <span class="fa fa-fw fa-code"></span>
                 <span class="title"><a href="https://dev.to/simonzhao/hybrid-search-didnt-beat-embeddings-on-my-mcp-server-1o88" target="_blank">Hybrid search didn&#x27;t beat embeddings on my MCP server</a></span>
                 <span class="feed">DEV Community</span>
                 <span class="time">2026-12-11 20:20</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2026/12/libreoffice-logos.webp?resize=406%2C232&amp;ssl=1" alt="LibreOffice keeps breaking download and donation records" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-ubuntu"></span>
+                <span class="title"><a href="https://www.omgubuntu.co.uk/2026/12/libreoffice-download-and-donation-records" target="_blank">LibreOffice keeps breaking download and donation records</a></span>
+                <span class="feed">OMG! Ubuntu</span>
+                <span class="time">2026-12-11 17:27</span>
             </div>
         </div>
 <div class="story">
@@ -180,37 +207,19 @@
 <div class="story">
             
             <div class="story-content">
-                <span class="fa fa-fw fa-y"></span>
-                <span class="title"><a href="https://alignment.anthropic.com/2026/pretraining-misalignment/" target="_blank">Pretraining Data Can Play a Large Role in Misalignment</a></span>
-                <span class="feed">Hacker News</span>
-                <span class="time">2026-12-11 01:42</span>
+                <span class="fa fa-fw fa-ubuntu"></span>
+                <span class="title"><a href="https://feed.itsfoss.com/link/24361/17567934/google-engineer-quits-over-ai-weapons" target="_blank">Senior Engineer Quits Google Because It &quot;Broke its Promise Not to Develop AI for Autonomous Weapons&quot;</a></span>
+                <span class="feed">It's FOSS</span>
+                <span class="time">2026-12-11 12:42</span>
             </div>
         </div>
 <div class="story">
             
             <div class="story-content">
-                <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/news/Godot-4.8-Released" target="_blank">Godot 4.8 Continues Advancing This Leading Open-Source Game Engine</a></span>
-                <span class="feed">Phoronix</span>
-                <span class="time">2026-12-11 00:11</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-hat-cowboy"></span>
-                <span class="title"><a href="https://www.redhat.com/en/blog/multi-tier-remediation-orchestration-moving-trusted-fixes-production" target="_blank">Multi-tier remediation orchestration for moving trusted fixes to production</a></span>
-                <span class="feed">Red Hat Blog</span>
-                <span class="time">2026-12-11 00:00</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-github"></span>
-                <span class="title"><a href="https://blog.github.com/security/update-on-the-may-2026-github-security-incident/" target="_blank">Update on the May 2026 GitHub security incident</a></span>
-                <span class="feed">The GitHub Blog</span>
-                <span class="time">2026-12-10 22:01</span>
+                <span class="fa fa-fw fa-server"></span>
+                <span class="title"><a href="https://distrowatch.com/13069" target="_blank">Distribution Release: Grml 2026.12</a></span>
+                <span class="feed">DistroWatch.com: News</span>
+                
             </div>
         </div>
 </div>
@@ -233,6 +242,33 @@
 <h2 class="section-header">🎮 Lifestyle & Culture</h2>
 <div class="stories-container">
 <div class="story">
+            <img src="https://gizmodo.com/app/uploads/2024/12/GettyImages-1754907256-1024x683.jpg" alt="Congress Votes to Let Trump Try to Trample the U.S. Copyright Office" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/congress-votes-to-let-trump-try-to-trample-the-u-s-copyright-office-2000852049" target="_blank">Congress Votes to Let Trump Try to Trample the U.S. Copyright Office</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2026-12-12 02:59</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/jackojacket.jpg?fit=1600%2C1000&amp;quality=89&amp;ssl=1" alt="Michael Jackson&#x27;s &quot;Thriller&quot; jacket fetches $13.3m at auction" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-arrow-right"></span>
+                <span class="title"><a href="https://boingboing.net/2026/12/11/michael-jacksons-thriller-jacket-fetches-13-3m-at-auction.html" target="_blank">Michael Jackson&#x27;s &quot;Thriller&quot; jacket fetches $13.3m at auction</a></span>
+                <span class="feed">Boing Boing</span>
+                <span class="time">2026-12-11 23:35</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://lifehacker.com/imagery/articles/01M9FDFEADS782VY1D4E9X0M61/hero-image.jpg" alt="10 Hacks Every Google Tasks User Should Know" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-life-ring"></span>
+                <span class="title"><a href="https://lifehacker.com/tech/10-hacks-every-google-tasks-user-should-know?utm_medium=RSS" target="_blank">10 Hacks Every Google Tasks User Should Know</a></span>
+                <span class="feed">Lifehacker</span>
+                <span class="time">2026-12-11 21:00</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://lifehacker.com/imagery/articles/01M9K72N0PE2CC3TC3M11WBV5R/hero-image.jpg" alt="Samsung&#x27;s Latest Premium Earbuds Are Already 42% Off" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-life-ring"></span>
@@ -250,27 +286,18 @@
                 <span class="time">2026-12-11 19:31</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/NanoPhone.jpg?fit=2250%2C1500&amp;quality=89&amp;ssl=1" alt="Get a NanoPhone for nights when your regular phone is a whole ordeal — just $84.97 right now" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-arrow-right"></span>
-                <span class="title"><a href="https://boingboing.net/2026/12/10/get-a-nanophone-for-nights-when-your-regular-phone-is-a-whole-ordeal-just-84-97-right-now.html" target="_blank">Get a NanoPhone for nights when your regular phone is a whole ordeal — just $84.97 right now</a></span>
-                <span class="feed">Boing Boing</span>
-                <span class="time">2026-12-10 22:00</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
 <h2 class="section-header">🎨 Daily Comics</h2>
 <div class="stories-container">
 <div class="story">
-            <img src="https://www.questionablecontent.net/comics/5980.png" alt="DIRECTEMBER: and so and so" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            
             <div class="story-content">
-                <span class="fa fa-fw fa-music"></span>
-                <span class="title"><a href="https://questionablecontent.net/view.php?comic=5980" target="_blank">DIRECTEMBER: and so and so</a></span>
-                <span class="feed">QC RSS v2</span>
-                <span class="time">2026-12-11 02:00</span>
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://www.penny-arcade.com/news/post/2026/12/11/with-extreme-prejudice" target="_blank">With Extreme Prejudice</a></span>
+                <span class="feed">Penny Arcade</span>
+                <span class="time">2026-12-11 22:13</span>
             </div>
         </div>
 </div>
@@ -278,8 +305,8 @@
 
 <div class="newspaper-footer">
     <div class="stats">
-        📊 Displayed: 23 | 📅 Last 24h: 22 | 📡 Total Sources: 41 | 📸 With Images: 271 |
-        🔄 Last Updated: 20:28 UTC
+        📊 Displayed: 25 | 📅 Last 24h: 26 | 📡 Total Sources: 41 | 📸 With Images: 275 |
+        🔄 Last Updated: 10:49 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
