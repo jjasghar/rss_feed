@@ -1,35 +1,39 @@
-<!-- Processing 54 RSS feeds at 2026-12-13 02:27:05 UTC -->
+<!-- Processing 54 RSS feeds at 2026-12-13 16:47:56 UTC -->
 <!-- Processing: XKCD -->
-<!-- Processing: Poorly Drawn Lines -->
-<!-- Processing: Cyanide & Happiness -->
+<!-- Processing: Saturday Morning Breakfast Cereal -->
+<!-- Processing: Penny Arcade -->
+<!-- Processing: Garfield -->
+<!-- Processing: Questionable Content -->
+<!-- Processing: Girl Genius -->
 <!-- Processing: CNN Top Stories -->
-<!-- Processing: CNN Breaking News -->
+<!-- Processing: BBC World News -->
 <!-- Processing: BBC Breaking News -->
-<!-- Processing: NPR News -->
-<!-- Processing: Reuters Top News -->
 <!-- Processing: Reuters World News -->
+<!-- Processing: Associated Press Breaking -->
 <!-- Processing: NBC News Breaking -->
-<!-- Processing: Ars Technica -->
+<!-- Processing: TechCrunch -->
+<!-- Processing: The Verge -->
 <!-- Processing: O'Reilly Radar -->
-<!-- Processing: Lobsters Python -->
+<!-- Processing: WIRED -->
+<!-- Processing: Slashdot -->
 <!-- Processing: Hacker News -->
 <!-- Processing: StackOverflow Blog -->
-<!-- Processing: Phoronix Linux News -->
+<!-- Processing: It's FOSS -->
+<!-- Processing: OMG! Ubuntu -->
 <!-- Processing: DistroWatch -->
 <!-- Processing: Linux.com -->
-<!-- Processing: Red Hat Blog -->
-<!-- Processing: GitHub Blog -->
 <!-- Processing: InfoQ -->
-<!-- Processing: DZone -->
-<!-- Processing: Coding Horror -->
-<!-- Processing: Lifehacker -->
+<!-- Processing: Martin Fowler -->
+<!-- Processing: The Pragmatic Engineer -->
+<!-- Processing: Gizmodo -->
 <!-- Processing: Kotaku -->
 <!-- Processing: Boing Boing -->
+<!-- Processing: Krebs on Security -->
 <!-- Processing: Schneier on Security -->
-<!-- Generated 11 new posts out of 27 feeds processed -->
+<!-- Generated 15 new posts out of 31 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">📰 The RSS Reporter</h1>
-    <div class="newspaper-date">Sunday, December 13, 2026 - 02:27 UTC</div>
+    <h1 class="newspaper-title">🗞️ Byte-Sized Bulletin</h1>
+    <div class="newspaper-date">Sunday, December 13, 2026 - 16:48 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -45,6 +49,33 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">🚨 Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2617/live/cad3a8e0-f6f7-11f1-8356-f92457f632dc.jpg" alt="Merit in BBC being funded by everyone, director general says" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-flag"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss" target="_blank">Merit in BBC being funded by everyone, director general says</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-13 15:13</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797170400692_mtp_full_kornacki_261213_S3_1920x1080-wxfswm.jpg" alt="Kornacki: Vance and Rubio tied in early 2028 poll among both MAGA and traditional Republicans" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-broadcast-tower"></span>
+                <span class="title"><a href="https://www.nbcnews.com/meet-the-press/video/kornacki-vance-and-rubio-tied-in-early-2028-poll-among-both-maga-and-traditional-republicans-275189317767" target="_blank">Kornacki: Vance and Rubio tied in early 2028 poll among both MAGA and traditional Republicans</a></span>
+                <span class="feed">NBC News Top Stories</span>
+                <span class="time">2026-12-13 14:00</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b22c/live/d0377320-f6e3-11f1-a177-cdd300155b36.jpg" alt="Smoke rises from site of Serbia blast as cause remains unclear" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-earth-americas"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss" target="_blank">Smoke rises from site of Serbia blast as cause remains unclear</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-13 10:38</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -63,63 +94,45 @@
                 <span class="time">2026-12-12 18:40</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/news/2026/12/12/david-alston-victim-in-uss-milwaukee-shooting-remembered-as-true-hero?traffic_source=rss" target="_blank">David Alston, victim in US’s Milwaukee shooting, remembered as ‘true hero’</a></span>
-                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-12-12 10:42</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude" target="_blank">When people with eating disorders turn to AI chatbots, &#x27;sick choices&#x27; can happen</a></span>
-                <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-12-12 10:00</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c25/live/31503250-f5ae-11f1-8195-9b194497d3ab.jpg" alt="Burnham insists 10-year-plan will show he can face up to decisions" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-flag"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss" target="_blank">Burnham insists 10-year-plan will show he can face up to decisions</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-12 06:00</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://s.abcnews.com/images/Politics/capitol-rt-jef-261211_1797003840093_hpMain_4x3t_384.jpg" alt="Senate passes funding bill to avert shutdown, sending measure to Trump" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-tv"></span>
-                <span class="title"><a href="https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823" target="_blank">Senate passes funding bill to avert shutdown, sending measure to Trump</a></span>
-                <span class="feed">ABC News: Top Stories</span>
-                <span class="time">2026-12-12 02:30</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">💻 Technology</h2>
 <div class="stories-container">
 <div class="story">
-            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/10/hst_vantor-500x500.jpg" alt="For sale: Custom space program, ready to launch" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            
             <div class="story-content">
-                <span class="fa fa-fw fa-cog"></span>
-                <span class="title"><a href="https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/" target="_blank">For sale: Custom space program, ready to launch</a></span>
-                <span class="feed">Ars Technica</span>
-                <span class="time">2026-12-12 12:11</span>
+                <span class="fa fa-fw fa-microchip"></span>
+                <span class="title"><a href="https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/" target="_blank">There’s more to the AI viking slop that’s circulating the internet</a></span>
+                <span class="feed">TechCrunch</span>
+                <span class="time">2026-12-13 16:00</span>
             </div>
         </div>
 <div class="story">
-            <img src="https://media.wired.com/photos/6b19aade10ed784e464d09ef/master/pass/WhatsApp%20estafa%20alerta%202306019851.jpg" alt="WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-laptop"></span>
+                <span class="title"><a href="https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026" target="_blank">Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays</a></span>
+                <span class="feed">The Verge</span>
+                <span class="time">2026-12-13 15:34</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://media.wired.com/photos/6b1c7c578b9c6b8f1b91ea78/master/pass/Review--Rocco-Essential-Fridge.jpg" alt="Rocco Essential Fridge Review: Is the New Model Worth It?" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-bolt"></span>
-                <span class="title"><a href="https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/" target="_blank">WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works</a></span>
+                <span class="title"><a href="https://www.wired.com/review/rocco-essential-fridge/" target="_blank">Rocco Essential Fridge Review: Is the New Model Worth It?</a></span>
                 <span class="feed">WIRED</span>
-                <span class="time">2026-12-12 10:30</span>
+                <span class="time">2026-12-13 12:04</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="France Plans to Build 14 New Nuclear Reactors" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-comments"></span>
+                <span class="title"><a href="https://hardware.slashdot.org/story/26/12/13/0340205/france-plans-to-build-14-new-nuclear-reactors?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">France Plans to Build 14 New Nuclear Reactors</a></span>
+                <span class="feed">Slashdot</span>
+                
             </div>
         </div>
 <div class="story">
@@ -140,29 +153,47 @@
                 
             </div>
         </div>
-<div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="NIH Director Says &#x27;Havana Syndrome&#x27; Research Was Manipulated" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://science.slashdot.org/story/26/12/10/2322243/nih-director-says-havana-syndrome-research-was-manipulated?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">NIH Director Says &#x27;Havana Syndrome&#x27; Research Was Manipulated</a></span>
-                <span class="feed">Slashdot</span>
-                
-            </div>
-        </div>
-<div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="NASA&#x27;s Mars Odyssey Orbiter Ends 25-Year Mission" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://science.slashdot.org/story/26/12/10/0449202/nasas-mars-odyssey-orbiter-ends-25-year-mission?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">NASA&#x27;s Mars Odyssey Orbiter Ends 25-Year Mission</a></span>
-                <span class="feed">Slashdot</span>
-                
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">🛠️ Development</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://res.infoq.com/news/2026/12/ducklabs-db-scales/en/headerimage/generatedHeaderImage-1797176400447.jpg" alt="DuckLabs Extends DuckDB Across Many Nodes with DuckDB Scales" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-info-circle"></span>
+                <span class="title"><a href="https://www.infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">DuckLabs Extends DuckDB Across Many Nodes with DuckDB Scales</a></span>
+                <span class="feed">InfoQ</span>
+                <span class="time">2026-12-13 15:59</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-ubuntu"></span>
+                <span class="title"><a href="https://feed.itsfoss.com/link/24361/17569448/cursor-themes-linux" target="_blank">The Most Overlooked Part of Linux Customization? Your Cursor</a></span>
+                <span class="feed">It's FOSS</span>
+                <span class="time">2026-12-13 13:25</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-y"></span>
+                <span class="title"><a href="https://iforgot.apple.com/" target="_blank">Apple&#x27;s password reset is offline with error 503</a></span>
+                <span class="feed">Hacker News</span>
+                <span class="time">2026-12-13 12:37</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2026/12/gtasks-google-tasks-app-linux.webp?resize=406%2C232&amp;ssl=1" alt="A Linux to-do app that syncs with Google Tasks (if you want to)" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-ubuntu"></span>
+                <span class="title"><a href="https://www.omgubuntu.co.uk/2026/12/gtasks-linux-google-tasks" target="_blank">A Linux to-do app that syncs with Google Tasks (if you want to)</a></span>
+                <span class="feed">OMG! Ubuntu</span>
+                <span class="time">2026-12-13 02:08</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -181,47 +212,38 @@
                 <span class="time">2026-12-12 21:44</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://res.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/en/headerimage/generatedHeaderImage-1796980949011.jpg" alt="Cloudsmith Launches AI Skills Registry for Agent Skills Governance" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-info-circle"></span>
-                <span class="title"><a href="https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">Cloudsmith Launches AI Skills Registry for Agent Skills Governance</a></span>
-                <span class="feed">InfoQ</span>
-                <span class="time">2026-12-12 09:30</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-server"></span>
-                <span class="title"><a href="https://distrowatch.com/13071" target="_blank">Distribution Release: Lightwhale 3.1.0</a></span>
-                <span class="feed">DistroWatch.com: News</span>
-                
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-server"></span>
-                <span class="title"><a href="https://distrowatch.com/13069" target="_blank">Distribution Release: Grml 2026.12</a></span>
-                <span class="feed">DistroWatch.com: News</span>
-                
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-server"></span>
-                <span class="title"><a href="https://distrowatch.com/13067" target="_blank">Mobile OS Release: Murena 4.5.1</a></span>
-                <span class="feed">DistroWatch.com: News</span>
-                
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">🎮 Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://kotaku.com/app/uploads/2026/12/tetriseffectconnected-1280x762.jpg" alt="Study Suggests AI Cyber Attacks Can Be Slowed Down By Tetris" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://kotaku.com/study-suggests-ai-cyber-attacks-can-be-slowed-down-by-tetris-2001008318" target="_blank">Study Suggests AI Cyber Attacks Can Be Slowed Down By Tetris</a></span>
+                <span class="feed">Kotaku</span>
+                <span class="time">2026-12-13 16:44</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/Wishbar-Widget-Family-Plan-for-Mac.jpg?fit=2250%2C1500&amp;quality=89&amp;ssl=1" alt="Put custom AI-built menu bar widgets on your Black Friday Mac with Wishbar for $40" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-arrow-right"></span>
+                <span class="title"><a href="https://boingboing.net/2026/12/13/put-custom-ai-built-menu-bar-widgets-on-your-black-friday-mac-with-wishbar-for-40.html" target="_blank">Put custom AI-built menu bar widgets on your Black Friday Mac with Wishbar for $40</a></span>
+                <span class="feed">Boing Boing</span>
+                <span class="time">2026-12-13 16:00</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://gizmodo.com/app/uploads/2026/01/daredevil-bornagain2-1280x853.jpg" alt="Charlie Cox is Ready For His ‘Daredevil’ Successor" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/charlie-cox-is-ready-for-his-daredevil-successor-2000852116" target="_blank">Charlie Cox is Ready For His ‘Daredevil’ Successor</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2026-12-13 15:30</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://kotaku.com/app/uploads/2026/12/sleepydoomsday.jpg" alt="Doomsday Cast Caps Off Kai Cenat’s Avengers Marathon Despite The Streamer Dozing Off Halfway Through" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -240,13 +262,18 @@
                 <span class="time">2026-12-12 22:00</span>
             </div>
         </div>
+</div>
+</div>
+<div class="news-section webcomics-section" id="webcomics">
+<h2 class="section-header">🎨 Daily Comics</h2>
+<div class="stories-container">
 <div class="story">
-            <img src="https://gizmodo.com/app/uploads/2024/12/GettyImages-1754907256-1024x683.jpg" alt="Congress Votes to Let Trump Try to Trample the U.S. Copyright Office" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://www.smbc-comics.com/comics/1797132099-20261213.webp" alt="Saturday Morning Breakfast Cereal - Clearing" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
-                <span class="fa fa-fw fa-computer"></span>
-                <span class="title"><a href="https://gizmodo.com/congress-votes-to-let-trump-try-to-trample-the-u-s-copyright-office-2000852049" target="_blank">Congress Votes to Let Trump Try to Trample the U.S. Copyright Office</a></span>
-                <span class="feed">Gizmodo</span>
-                <span class="time">2026-12-12 02:59</span>
+                <span class="fa fa-fw fa-smile"></span>
+                <span class="title"><a href="https://www.smbc-comics.com/comic/clearing" target="_blank">Saturday Morning Breakfast Cereal - Clearing</a></span>
+                <span class="feed">Saturday Morning Breakfast Cereal</span>
+                <span class="time">2026-12-13 16:20</span>
             </div>
         </div>
 </div>
@@ -254,8 +281,8 @@
 
 <div class="newspaper-footer">
     <div class="stats">
-        📊 Displayed: 21 | 📅 Last 24h: 14 | 📡 Total Sources: 41 | 📸 With Images: 276 |
-        🔄 Last Updated: 02:27 UTC
+        📊 Displayed: 23 | 📅 Last 24h: 20 | 📡 Total Sources: 41 | 📸 With Images: 282 |
+        🔄 Last Updated: 16:48 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
