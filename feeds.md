@@ -1,39 +1,36 @@
-<!-- Processing 54 RSS feeds at 2026-12-13 16:47:56 UTC -->
-<!-- Processing: XKCD -->
-<!-- Processing: Saturday Morning Breakfast Cereal -->
+<!-- Processing 54 RSS feeds at 2026-12-14 06:50:32 UTC -->
 <!-- Processing: Penny Arcade -->
-<!-- Processing: Garfield -->
+<!-- Processing: Poorly Drawn Lines -->
+<!-- Processing: Dilbert -->
+<!-- Processing: Cyanide & Happiness -->
 <!-- Processing: Questionable Content -->
-<!-- Processing: Girl Genius -->
+<!-- Processing: Dinosaur Comics -->
 <!-- Processing: CNN Top Stories -->
-<!-- Processing: BBC World News -->
-<!-- Processing: BBC Breaking News -->
+<!-- Processing: NPR News -->
 <!-- Processing: Reuters World News -->
 <!-- Processing: Associated Press Breaking -->
-<!-- Processing: NBC News Breaking -->
-<!-- Processing: TechCrunch -->
-<!-- Processing: The Verge -->
-<!-- Processing: O'Reilly Radar -->
-<!-- Processing: WIRED -->
-<!-- Processing: Slashdot -->
+<!-- Processing: ABC News Breaking -->
+<!-- Processing: Guardian World News -->
+<!-- Processing: Ars Technica -->
 <!-- Processing: Hacker News -->
 <!-- Processing: StackOverflow Blog -->
 <!-- Processing: It's FOSS -->
 <!-- Processing: OMG! Ubuntu -->
-<!-- Processing: DistroWatch -->
 <!-- Processing: Linux.com -->
+<!-- Processing: Red Hat Blog -->
+<!-- Processing: Ubuntu Blog -->
 <!-- Processing: InfoQ -->
+<!-- Processing: DZone -->
 <!-- Processing: Martin Fowler -->
+<!-- Processing: Coding Horror -->
 <!-- Processing: The Pragmatic Engineer -->
 <!-- Processing: Gizmodo -->
 <!-- Processing: Kotaku -->
-<!-- Processing: Boing Boing -->
-<!-- Processing: Krebs on Security -->
 <!-- Processing: Schneier on Security -->
-<!-- Generated 15 new posts out of 31 feeds processed -->
+<!-- Generated 10 new posts out of 28 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">🗞️ Byte-Sized Bulletin</h1>
-    <div class="newspaper-date">Sunday, December 13, 2026 - 16:48 UTC</div>
+    <h1 class="newspaper-title">📰 The Info Gazette</h1>
+    <div class="newspaper-date">Monday, December 14, 2026 - 06:50 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -49,6 +46,33 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">🚨 Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://s.abcnews.com/images/International/AP26348146042603_1797221239215_hpMain_4x3t_384.jpg" alt="Strong earthquake in China kills dozens, injures more than 100, state media reports" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-tv"></span>
+                <span class="title"><a href="https://abcnews.com/International/54-magnitude-earthquake-china-leaves-37-dead-88/story?id=138896237" target="_blank">Strong earthquake in China kills dozens, injures more than 100, state media reports</a></span>
+                <span class="feed">ABC News: Top Stories</span>
+                <span class="time">2026-12-14 06:28</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-shield"></span>
+                <span class="title"><a href="https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services" target="_blank">Violent political gangs in Kenya use TikTok to advertise their services</a></span>
+                <span class="feed">World news | The Guardian</span>
+                <span class="time">2026-12-14 06:00</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-radio"></span>
+                <span class="title"><a href="https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india" target="_blank">After 8 days on the lam in an Indian forest, an escaped tiger has been captured</a></span>
+                <span class="feed">NPR Topics: News</span>
+                <span class="time">2026-12-13 22:28</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2617/live/cad3a8e0-f6f7-11f1-8356-f92457f632dc.jpg" alt="Merit in BBC being funded by everyone, director general says" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -76,24 +100,6 @@
                 <span class="time">2026-12-13 10:38</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency" target="_blank">How poetry can help you when you have a beauty emergency</a></span>
-                <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-12-12 22:35</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cab8/live/0c873150-f64c-11f1-998e-cbcd9eefb829.jpg" alt="BBC&#x27;s enemies &#x27;very strong&#x27;, says former boss as he urges &#x27;reasoned debate&#x27; on funding" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-flag"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&at_campaign=rss" target="_blank">BBC&#x27;s enemies &#x27;very strong&#x27;, says former boss as he urges &#x27;reasoned debate&#x27; on funding</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-12 18:40</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
@@ -115,6 +121,15 @@
                 <span class="title"><a href="https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026" target="_blank">Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays</a></span>
                 <span class="feed">The Verge</span>
                 <span class="time">2026-12-13 15:34</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308813126-500x500.jpg" alt="El Niños can trigger disease outbreaks. Can surveillance get ahead of it?" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-cog"></span>
+                <span class="title"><a href="https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/" target="_blank">El Niños can trigger disease outbreaks. Can surveillance get ahead of it?</a></span>
+                <span class="feed">Ars Technica</span>
+                <span class="time">2026-12-13 12:05</span>
             </div>
         </div>
 <div class="story">
@@ -144,20 +159,38 @@
                 
             </div>
         </div>
-<div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="OpenAI Announces GPT-6.3 Astra After Lukewarm Reception To Previous Model" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://slashdot.org/story/26/12/11/1959239/openai-announces-gpt-63-astra-after-lukewarm-reception-to-previous-model?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">OpenAI Announces GPT-6.3 Astra After Lukewarm Reception To Previous Model</a></span>
-                <span class="feed">Slashdot</span>
-                
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">🛠️ Development</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-y"></span>
+                <span class="title"><a href="https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/" target="_blank">Young viewers are losing interest in AI-made content</a></span>
+                <span class="feed">Hacker News</span>
+                <span class="time">2026-12-14 01:37</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2020/03/ubuntu-studio-wallpaper-content.jpeg?resize=406%2C232&amp;ssl=1" alt="Ubuntu Studio’s lead quit – and took the website offline" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-ubuntu"></span>
+                <span class="title"><a href="https://www.omgubuntu.co.uk/2026/12/ubuntu-studio-edubuntu-lead-dev-quits" target="_blank">Ubuntu Studio’s lead quit – and took the website offline</a></span>
+                <span class="feed">OMG! Ubuntu</span>
+                <span class="time">2026-12-13 17:30</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://res.infoq.com/news/2026/12/ducklabs-db-scales/en/headerimage/generatedHeaderImage-1797176400447.jpg" alt="DuckLabs Extends DuckDB across Many Nodes with DuckDB Scales" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-info-circle"></span>
+                <span class="title"><a href="https://www.infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">DuckLabs Extends DuckDB across Many Nodes with DuckDB Scales</a></span>
+                <span class="feed">InfoQ</span>
+                <span class="time">2026-12-13 15:59</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://res.infoq.com/news/2026/12/ducklabs-db-scales/en/headerimage/generatedHeaderImage-1797176400447.jpg" alt="DuckLabs Extends DuckDB Across Many Nodes with DuckDB Scales" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -185,38 +218,29 @@
                 <span class="time">2026-12-13 12:37</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2026/12/gtasks-google-tasks-app-linux.webp?resize=406%2C232&amp;ssl=1" alt="A Linux to-do app that syncs with Google Tasks (if you want to)" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-ubuntu"></span>
-                <span class="title"><a href="https://www.omgubuntu.co.uk/2026/12/gtasks-linux-google-tasks" target="_blank">A Linux to-do app that syncs with Google Tasks (if you want to)</a></span>
-                <span class="feed">OMG! Ubuntu</span>
-                <span class="time">2026-12-13 02:08</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/news/Nouveau-Linux-7.5-GV11B" target="_blank">Open-Source Nouveau Driver Seeing NVIDIA GV11B Support With Linux 7.5</a></span>
-                <span class="feed">Phoronix</span>
-                <span class="time">2026-12-13 02:02</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-y"></span>
-                <span class="title"><a href="https://science.caseyhandmer.com/alzheimers/" target="_blank">I found re-used images in Alzheimer&#x27;s papers</a></span>
-                <span class="feed">Hacker News</span>
-                <span class="time">2026-12-12 21:44</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">🎮 Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://kotaku.com/app/uploads/2026/12/microsoftsolitaire.jpg" alt="Microsoft Solitaire, Formerly Free Card Game, Has Doubled Annual Subscription Price To $20" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://kotaku.com/microsoft-solitaire-formerly-free-card-game-has-doubled-annual-subscription-price-to-20-2001008328" target="_blank">Microsoft Solitaire, Formerly Free Card Game, Has Doubled Annual Subscription Price To $20</a></span>
+                <span class="feed">Kotaku</span>
+                <span class="time">2026-12-13 23:27</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://gizmodo.com/app/uploads/2026/12/doritos-cool-ranch-1280x884.jpg" alt="Lawsuit Filed Over 2025 Cool Ranch Doritos AI Incident" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/lawsuit-filed-over-2025-cool-ranch-doritos-ai-incident-2000852199" target="_blank">Lawsuit Filed Over 2025 Cool Ranch Doritos AI Incident</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2026-12-13 22:29</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://kotaku.com/app/uploads/2026/12/tetriseffectconnected-1280x762.jpg" alt="Study Suggests AI Cyber Attacks Can Be Slowed Down By Tetris" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -244,29 +268,20 @@
                 <span class="time">2026-12-13 15:30</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://kotaku.com/app/uploads/2026/12/sleepydoomsday.jpg" alt="Doomsday Cast Caps Off Kai Cenat’s Avengers Marathon Despite The Streamer Dozing Off Halfway Through" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://kotaku.com/doomsday-cast-caps-off-kai-cenats-avengers-marathon-despite-the-streamer-dozing-off-halfway-through-2001008171" target="_blank">Doomsday Cast Caps Off Kai Cenat’s Avengers Marathon Despite The Streamer Dozing Off Halfway Through</a></span>
-                <span class="feed">Kotaku</span>
-                <span class="time">2026-12-12 22:18</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/Surfshark-VPN-Starter-Plan.jpg?fit=2250%2C1500&amp;quality=89&amp;ssl=1" alt="Surfshark VPN&#x27;s $430 3-year subscription is only $84 today" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-arrow-right"></span>
-                <span class="title"><a href="https://boingboing.net/2026/12/12/surfshark-vpns-430-3-year-subscription-is-only-84-today.html" target="_blank">Surfshark VPN&#x27;s $430 3-year subscription is only $84 today</a></span>
-                <span class="feed">Boing Boing</span>
-                <span class="time">2026-12-12 22:00</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
 <h2 class="section-header">🎨 Daily Comics</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://www.questionablecontent.net/comics/5981.png" alt="DIRECTEMBER: Roko is helping" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-music"></span>
+                <span class="title"><a href="https://questionablecontent.net/view.php?comic=5981" target="_blank">DIRECTEMBER: Roko is helping</a></span>
+                <span class="feed">QC RSS v2</span>
+                <span class="time">2026-12-14 01:57</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://www.smbc-comics.com/comics/1797132099-20261213.webp" alt="Saturday Morning Breakfast Cereal - Clearing" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -281,8 +296,8 @@
 
 <div class="newspaper-footer">
     <div class="stats">
-        📊 Displayed: 23 | 📅 Last 24h: 20 | 📡 Total Sources: 41 | 📸 With Images: 282 |
-        🔄 Last Updated: 16:48 UTC
+        📊 Displayed: 25 | 📅 Last 24h: 23 | 📡 Total Sources: 41 | 📸 With Images: 284 |
+        🔄 Last Updated: 06:50 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
