@@ -16,26 +16,26 @@ socket.setdefaulttimeout(10)
 
 # Cute newspaper names - randomly selected each run
 NEWSPAPER_NAMES = [
-    "📰 The Daily Digest",
-    "🗞️ Morning Brew News",
-    "📰 The Tech Tribune",
-    "🗞️ Digital Daily",
-    "📰 The News Nest",
-    "🗞️ Fresh Feed Times",
-    "📰 The Info Gazette",
-    "🗞️ Byte-Sized Bulletin",
-    "📰 The Link Ledger",
-    "🗞️ Feed & Fortune",
-    "📰 The Daily Scoop",
-    "🗞️ News Nugget Herald",
-    "📰 The Update Universe",
-    "🗞️ Digital Dispatch",
-    "📰 The RSS Reporter",
-    "🗞️ Feed Forward Times",
-    "📰 The Content Chronicle",
-    "🗞️ Info Ink Daily",
-    "📰 The Byte Beacon",
-    "🗞️ News Nest Network"
+    "The Daily Digest",
+    "Morning Brew News",
+    "The Tech Tribune",
+    "Digital Daily",
+    "The News Nest",
+    "Fresh Feed Times",
+    "The Info Gazette",
+    "Byte-Sized Bulletin",
+    "The Link Ledger",
+    "Feed & Fortune",
+    "The Daily Scoop",
+    "News Nugget Herald",
+    "The Update Universe",
+    "Digital Dispatch",
+    "The RSS Reporter",
+    "Feed Forward Times",
+    "The Content Chronicle",
+    "Info Ink Daily",
+    "The Byte Beacon",
+    "News Nest Network"
 ]
 
 @dataclass
@@ -198,11 +198,11 @@ def generate_newspaper_header():
 </div>
 
 <div class="newspaper-nav">
-    <a href="#breaking">Breaking News</a> |
-    <a href="#tech">Technology</a> |
-    <a href="#dev">Development</a> |
-    <a href="#security">Security</a> |
-    <a href="#lifestyle">Lifestyle</a> |
+    <a href="#breaking">Breaking News</a>
+    <a href="#tech">Technology</a>
+    <a href="#dev">Development</a>
+    <a href="#security">Security</a>
+    <a href="#lifestyle">Lifestyle</a>
     <a href="#webcomics">Comics</a>
 </div>
 '''
@@ -219,13 +219,13 @@ def write_page(state):
     
     # Category display order and titles - webcomics moved to the end!
     category_info = {
-        'breaking': ('🚨 Breaking News', 'breaking-news'),
-        'tech': ('💻 Technology', 'tech-news'),
-        'dev': ('🛠️ Development', 'dev-news'),
-        'security': ('🔒 Security', 'security-news'),
-        'lifestyle': ('🎮 Lifestyle & Culture', 'lifestyle-news'),
-        'general': ('📰 General News', 'general-news'),
-        'webcomics': ('🎨 Daily Comics', 'webcomics-section')
+        'breaking': ('Breaking News', 'breaking-news'),
+        'tech': ('Technology', 'tech-news'),
+        'dev': ('Development', 'dev-news'),
+        'security': ('Security', 'security-news'),
+        'lifestyle': ('Lifestyle & Culture', 'lifestyle-news'),
+        'general': ('General News', 'general-news'),
+        'webcomics': ('Daily Comics', 'webcomics-section')
     }
     
     total_displayed = 0
@@ -259,8 +259,8 @@ def write_page(state):
     print(f'''
 <div class="newspaper-footer">
     <div class="stats">
-        📊 Displayed: {total_displayed} | 📅 Last 24h: {recent_count} | 📡 Total Sources: {total_sources} | 📸 With Images: {images_count} |
-        🔄 Last Updated: {datetime.now(timezone.utc).strftime('%H:%M UTC')}
+        Displayed: {total_displayed} | Last 24h: {recent_count} | Total Sources: {total_sources} | With Images: {images_count} |
+        Last Updated: {datetime.now(timezone.utc).strftime('%H:%M UTC')}
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds

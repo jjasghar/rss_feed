@@ -2,7 +2,11 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#111111">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="apple-mobile-web-app-title" content="News Digest">
     <meta name="description" content="RSS News Digest - Your personal news aggregator with breaking news, technology, and lifestyle updates">
     <meta name="keywords" content="RSS, news, technology, breaking news, aggregator">
     <meta name="author" content="RSS Feed Aggregator">
@@ -11,9 +15,6 @@
     
     <link rel="stylesheet" type="text/css" href="feeds.css"/>
     <link rel="icon" href="favicon.ico" type="image/x-icon"/>
-    
-    <!-- Font Awesome for icons -->
-    <script src="https://kit.fontawesome.com/274c12ed2b.js" crossorigin="anonymous"></script>
     
     <!-- Showdown for Markdown rendering -->
     <script src="showdown.min.js"></script>
@@ -62,10 +63,7 @@
 </head>
 <body onload="render()">
     <div id="targetDiv">
-        <div style="text-align: center; padding: 50px; color: #666;">
-            <i class="fa fa-spinner fa-spin" style="font-size: 2em; margin-bottom: 20px;"></i>
-            <p>Loading latest news...</p>
-        </div>
+        <p style="text-align: center; padding: 50px 0; color: #666; font-style: italic;">Loading latest news...</p>
     </div>
 </body>
 </html>

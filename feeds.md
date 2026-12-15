@@ -34,22 +34,22 @@
 <!-- Processing: Schneier on Security -->
 <!-- Generated 17 new posts out of 32 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">📰 The Byte Beacon</h1>
+    <h1 class="newspaper-title">The Byte Beacon</h1>
     <div class="newspaper-date">Tuesday, December 15, 2026 - 02:57 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
 <div class="newspaper-nav">
-    <a href="#breaking">Breaking News</a> |
-    <a href="#tech">Technology</a> |
-    <a href="#dev">Development</a> |
-    <a href="#security">Security</a> |
-    <a href="#lifestyle">Lifestyle</a> |
+    <a href="#breaking">Breaking News</a>
+    <a href="#tech">Technology</a>
+    <a href="#dev">Development</a>
+    <a href="#security">Security</a>
+    <a href="#lifestyle">Lifestyle</a>
     <a href="#webcomics">Comics</a>
 </div>
 
 <div class="news-section breaking-news" id="breaking">
-<h2 class="section-header">🚨 Breaking News</h2>
+<h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
 <div class="story">
             <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg" alt="Putin tells G20 Ukraine war is not an invasion as Burnham urges him to &#x27;end killing now&#x27;" class="story-image" loading="lazy" onerror="this.style.display='none'">
@@ -99,7 +99,7 @@
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
-<h2 class="section-header">💻 Technology</h2>
+<h2 class="section-header">Technology</h2>
 <div class="stories-container">
 <div class="story">
             
@@ -158,7 +158,7 @@
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
-<h2 class="section-header">🛠️ Development</h2>
+<h2 class="section-header">Development</h2>
 <div class="stories-container">
 <div class="story">
             
@@ -217,7 +217,7 @@
 </div>
 </div>
 <div class="news-section security-news" id="security">
-<h2 class="section-header">🔒 Security</h2>
+<h2 class="section-header">Security</h2>
 <div class="stories-container">
 <div class="story">
             
@@ -231,7 +231,7 @@
 </div>
 </div>
 <div class="news-section lifestyle-news" id="lifestyle">
-<h2 class="section-header">🎮 Lifestyle & Culture</h2>
+<h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
 <div class="story">
             <img src="https://gizmodo.com/app/uploads/2026/12/elon-doge-black-eye-1280x889.jpg" alt="Organized Labor Just Gave the Legacy of Elon Musk’s DOGE a Black Eye" class="story-image" loading="lazy" onerror="this.style.display='none'">
@@ -254,7 +254,7 @@
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
-<h2 class="section-header">🎨 Daily Comics</h2>
+<h2 class="section-header">Daily Comics</h2>
 <div class="stories-container">
 <div class="story">
             <img src="https://www.questionablecontent.net/comics/5982.png" alt="DIRECTEMBER: foraging for sustenance" class="story-image" loading="lazy" onerror="this.style.display='none'">
@@ -279,8 +279,8 @@
 
 <div class="newspaper-footer">
     <div class="stats">
-        📊 Displayed: 22 | 📅 Last 24h: 15 | 📡 Total Sources: 40 | 📸 With Images: 279 |
-        🔄 Last Updated: 02:57 UTC
+        Displayed: 22 | Last 24h: 15 | Total Sources: 40 | With Images: 279 |
+        Last Updated: 02:57 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
