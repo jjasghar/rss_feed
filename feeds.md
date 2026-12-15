@@ -1,31 +1,34 @@
-<!-- Processing 54 RSS feeds at 2026-12-15 21:22:45 UTC -->
-<!-- Processing: Saturday Morning Breakfast Cereal -->
-<!-- Processing: Garfield -->
-<!-- Processing: Cyanide & Happiness -->
+<!-- Processing 54 RSS feeds at 2026-12-15 22:31:08 UTC -->
+<!-- Processing: Penny Arcade -->
+<!-- Processing: Poorly Drawn Lines -->
+<!-- Processing: Dilbert -->
+<!-- Processing: Questionable Content -->
 <!-- Processing: Girl Genius -->
+<!-- Processing: Dinosaur Comics -->
+<!-- Processing: CNN Top Stories -->
 <!-- Processing: CNN Breaking News -->
-<!-- Processing: BBC World News -->
+<!-- Processing: BBC Breaking News -->
+<!-- Processing: CBC News -->
+<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
 <!-- Processing: Reuters Top News -->
-<!-- Processing: Reuters World News -->
-<!-- Processing: NBC News Breaking -->
-<!-- Processing: Guardian World News -->
+<!-- Processing: ABC News Breaking -->
+<!-- Processing: Sky News World -->
+<!-- Processing: TechCrunch -->
 <!-- Processing: The Verge -->
-<!-- Processing: Ars Technica -->
-<!-- Processing: O'Reilly Radar -->
-<!-- Processing: Slashdot -->
-<!-- Processing: StackOverflow Blog -->
+<!-- Processing: WIRED -->
+<!-- Processing: Hacker News -->
+<!-- Processing: Dev.to -->
 <!-- Processing: Phoronix Linux News -->
+<!-- Processing: OMG! Ubuntu -->
 <!-- Processing: DistroWatch -->
+<!-- Processing: Red Hat Blog -->
 <!-- Processing: GitHub Blog -->
-<!-- Processing: GitLab Blog -->
-<!-- Processing: InfoQ -->
-<!-- Processing: Martin Fowler -->
-<!-- Processing: Krebs on Security -->
-<!-- Processing: Schneier on Security -->
-<!-- Generated 15 new posts out of 23 feeds processed -->
+<!-- Processing: Coding Horror -->
+<!-- Processing: Gizmodo -->
+<!-- Generated 12 new posts out of 25 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">The Byte Beacon</h1>
-    <div class="newspaper-date">Tuesday, December 15, 2026 - 21:22 UTC</div>
+    <h1 class="newspaper-title">News Nest Network</h1>
+    <div class="newspaper-date">Tuesday, December 15, 2026 - 22:31 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -41,6 +44,24 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e22f/live/9d26c050-f7e5-11f1-a11e-7d1d67700488.jpg" alt="West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-flag"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss" target="_blank">West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-15 22:00</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://s.abcnews.com/images/US/abcnewsl-abc-ml-250107_1736267930625_hpMain_4x3t_384.jpg" alt="LIVE:  President Trump speaks after 2nd day of G20: ABC News Live" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-tv"></span>
+                <span class="title"><a href="https://abcnews.com/video/41463246/" target="_blank">LIVE:  President Trump speaks after 2nd day of G20: ABC News Live</a></span>
+                <span class="feed">ABC News: Top Stories</span>
+                <span class="time">2026-12-15 21:51</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg" alt="Russia and Ukraine begin largest prisoner exchange of the war" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -60,39 +81,21 @@
             </div>
         </div>
 <div class="story">
+            <img src="https://e3.365dm.com/26/12/1920x1080/skynews-european-space-agency_7434082.jpg?20261215212851" alt="Europe agrees funds to kickstart its own human spaceflight programme" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-satellite"></span>
+                <span class="title"><a href="https://news.sky.com/story/europe-agrees-funds-to-kickstart-human-spaceflight-programme-13624052" target="_blank">Europe agrees funds to kickstart its own human spaceflight programme</a></span>
+                <span class="feed">World News - Breaking international news and headlines | Sky News</span>
+                <span class="time">2026-12-15 11:12</span>
+            </div>
+        </div>
+<div class="story">
             
             <div class="story-content">
                 <span class="fa fa-fw fa-shield"></span>
                 <span class="title"><a href="https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report" target="_blank">Survivors struggle to find help as sexual violence surges in DRC, doctors report</a></span>
                 <span class="feed">World news | The Guardian</span>
                 <span class="time">2026-12-15 05:00</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg" alt="Putin tells G20 Ukraine war is not an invasion as Burnham urges him to &#x27;end killing now&#x27;" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-earth-americas"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss" target="_blank">Putin tells G20 Ukraine war is not an invasion as Burnham urges him to &#x27;end killing now&#x27;</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-15 00:57</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad33/live/8126dfa0-f7f6-11f1-955c-975520b26ff2.jpg" alt="Social care failings enough to make blood boil, says government review" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-flag"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss" target="_blank">Social care failings enough to make blood boil, says government review</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-15 00:41</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-shield"></span>
-                <span class="title"><a href="https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador" target="_blank">Morocco appoints first ambassador to Israel to deepen ties</a></span>
-                <span class="feed">World news | The Guardian</span>
-                <span class="time">2026-12-14 22:54</span>
             </div>
         </div>
 </div>
@@ -104,9 +107,36 @@
             
             <div class="story-content">
                 <span class="fa fa-fw fa-laptop"></span>
+                <span class="title"><a href="https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free" target="_blank">Gemini’s computer use is now free on Mac</a></span>
+                <span class="feed">The Verge</span>
+                <span class="time">2026-12-15 21:45</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-microchip"></span>
+                <span class="title"><a href="https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/" target="_blank">Nvidia is latest to challenge Jev with its first open weight decision model</a></span>
+                <span class="feed">TechCrunch</span>
+                <span class="time">2026-12-15 21:34</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-laptop"></span>
                 <span class="title"><a href="https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal" target="_blank">The New York Times reaches AI licensing deal with Google</a></span>
                 <span class="feed">The Verge</span>
                 <span class="time">2026-12-15 21:09</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://media.wired.com/photos/6b2164286a2ca0fdd70b4c2f/master/pass/GettyImages-2263567035.jpg" alt="Border Patrol Agent Charged With Murder in Alex Pretti’s Killing" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-bolt"></span>
+                <span class="title"><a href="https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/" target="_blank">Border Patrol Agent Charged With Murder in Alex Pretti’s Killing</a></span>
+                <span class="feed">WIRED</span>
+                <span class="time">2026-12-15 20:01</span>
             </div>
         </div>
 <div class="story">
@@ -127,33 +157,6 @@
                 <span class="time">2026-12-15 01:06</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Apple Starts Shipping First US-Made Mac Minis From Houston" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://news.slashdot.org/story/26/12/15/1937254/apple-starts-shipping-first-us-made-mac-minis-from-houston?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Apple Starts Shipping First US-Made Mac Minis From Houston</a></span>
-                <span class="feed">Slashdot</span>
-                
-            </div>
-        </div>
-<div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Wikimedia&#x27;s Hardware Costs Have Tripled Since December 2025" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://news.slashdot.org/story/26/12/14/2249229/wikimedias-hardware-costs-have-tripled-since-december-2025?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Wikimedia&#x27;s Hardware Costs Have Tripled Since December 2025</a></span>
-                <span class="feed">Slashdot</span>
-                
-            </div>
-        </div>
-<div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="France Plans to Build 14 New Nuclear Reactors" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://hardware.slashdot.org/story/26/12/13/0340205/france-plans-to-build-14-new-nuclear-reactors?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">France Plans to Build 14 New Nuclear Reactors</a></span>
-                <span class="feed">Slashdot</span>
-                
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
@@ -162,10 +165,37 @@
 <div class="story">
             
             <div class="story-content">
+                <span class="fa fa-fw fa-code"></span>
+                <span class="title"><a href="https://dev.to/chirag_agrawal_a40b228356/property-listing-app-development-cost-in-libya-in-2027-basic-directory-vs-full-marketplace-ce" target="_blank">Property Listing App Development Cost in Libya in 2027: Basic Directory vs Full Marketplace</a></span>
+                <span class="feed">DEV Community</span>
+                <span class="time">2026-12-15 22:00</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
                 <span class="fa fa-fw fa-linux"></span>
                 <span class="title"><a href="https://www.phoronix.com/news/FreeBSD-450k-AI-Bug-Hunting" target="_blank">FreeBSD Receiving $450k+ USD For Work On AI-Assisted Vulnerability Discovery</a></span>
                 <span class="feed">Phoronix</span>
                 <span class="time">2026-12-15 21:11</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2026/12/firefox-linux-script.webp?resize=406%2C232&amp;ssl=1" alt="Firefox makes it easier to switch to DEB from Snap on Ubuntu" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-ubuntu"></span>
+                <span class="title"><a href="https://www.omgubuntu.co.uk/2026/12/firefox-install-script-linux" target="_blank">Firefox makes it easier to switch to DEB from Snap on Ubuntu</a></span>
+                <span class="feed">OMG! Ubuntu</span>
+                <span class="time">2026-12-15 16:32</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-y"></span>
+                <span class="title"><a href="https://github.com/lostfnm/hotd0g" target="_blank">Researcher releases iOS zero-day after no response from Apple</a></span>
+                <span class="feed">Hacker News</span>
+                <span class="time">2026-12-15 16:03</span>
             </div>
         </div>
 <div class="story">
@@ -184,33 +214,6 @@
                 <span class="title"><a href="https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">AWS Previews Aurora PostgreSQL Integration with S3 Tables</a></span>
                 <span class="feed">InfoQ</span>
                 <span class="time">2026-12-15 10:00</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-stack-overflow"></span>
-                <span class="title"><a href="https://stackoverflow.blog/2026/12/15/data-is-a-civil-liberties-issue/" target="_blank">Data is a civil liberties issue</a></span>
-                <span class="feed">Stack Overflow Blog</span>
-                <span class="time">2026-12-15 08:40</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End" target="_blank">The Apparent End Of The Road For Oracle VirtualBox</a></span>
-                <span class="feed">Phoronix</span>
-                <span class="time">2026-12-15 01:37</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.linux.com/news/dec-promo26/" target="_blank">🎁 Give Yourself the Gift of Learning</a></span>
-                <span class="feed">Linux.com</span>
-                <span class="time">2026-12-14 21:52</span>
             </div>
         </div>
 </div>
@@ -232,6 +235,15 @@
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://gizmodo.com/app/uploads/2026/12/dram-memory-1280x853.jpg" alt="The End May Be in Sight for the Memory Chip Crunch, Report Says" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/the-end-may-be-in-sight-for-the-memory-chip-crunch-report-says-2000852792" target="_blank">The End May Be in Sight for the Memory Chip Crunch, Report Says</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2026-12-15 22:22</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://gizmodo.com/app/uploads/2026/12/elon-doge-black-eye-1280x889.jpg" alt="Organized Labor Just Gave the Legacy of Elon Musk’s DOGE a Black Eye" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -278,8 +290,8 @@
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 23 | Last 24h: 20 | Total Sources: 40 | With Images: 276 |
-        Last Updated: 21:22 UTC
+        Displayed: 24 | Last 24h: 30 | Total Sources: 41 | With Images: 277 |
+        Last Updated: 22:31 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
