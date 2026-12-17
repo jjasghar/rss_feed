@@ -1,31 +1,25 @@
-<!-- Processing 54 RSS feeds at 2026-12-17 07:52:41 UTC -->
+<!-- Processing 54 RSS feeds at 2026-12-17 14:43:14 UTC -->
 <!-- Processing: Penny Arcade -->
+<!-- Processing: Poorly Drawn Lines -->
 <!-- Processing: Garfield -->
-<!-- Processing: Cyanide & Happiness -->
+<!-- Processing: Dilbert -->
 <!-- Processing: Girl Genius -->
-<!-- Processing: CNN Top Stories -->
 <!-- Processing: CNN Breaking News -->
+<!-- Processing: BBC World News -->
 <!-- Processing: BBC Breaking News -->
-<!-- Processing: CBC News -->
-<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
-<!-- Processing: Reuters Top News -->
+<!-- Processing: NPR News -->
+<!-- Processing: ABC News Breaking -->
 <!-- Processing: NBC News Breaking -->
-<!-- Processing: TechCrunch -->
-<!-- Processing: Ars Technica -->
+<!-- Processing: The Verge -->
+<!-- Processing: WIRED -->
 <!-- Processing: Hacker News -->
-<!-- Processing: StackOverflow Blog -->
-<!-- Processing: It's FOSS -->
-<!-- Processing: GitHub Blog -->
+<!-- Processing: Phoronix Linux News -->
+<!-- Processing: DistroWatch -->
 <!-- Processing: InfoQ -->
-<!-- Processing: Coding Horror -->
-<!-- Processing: The Pragmatic Engineer -->
-<!-- Processing: Lifehacker -->
-<!-- Processing: Gizmodo -->
-<!-- Processing: Schneier on Security -->
-<!-- Generated 8 new posts out of 22 feeds processed -->
+<!-- Generated 10 new posts out of 17 feeds processed -->
 <div class="newspaper-header">
     <h1 class="newspaper-title">The Daily Digest</h1>
-    <div class="newspaper-date">Thursday, December 17, 2026 - 07:52 UTC</div>
+    <div class="newspaper-date">Thursday, December 17, 2026 - 14:43 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -42,6 +36,51 @@
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
 <div class="story">
+            <img src="https://s.abcnews.com/images/US/abcnewsl-abc-ml-250107_1736267930625_hpMain_4x3t_384.jpg" alt="LIVE:  Secretary Lutnick testifies on Nvidia chips: ABC News Live" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-tv"></span>
+                <span class="title"><a href="https://abcnews.com/video/41463246/" target="_blank">LIVE:  Secretary Lutnick testifies on Nvidia chips: ABC News Live</a></span>
+                <span class="feed">ABC News: Top Stories</span>
+                <span class="time">2026-12-17 14:03</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/Commerce-Secretary-Howard-Lutnick-Testifies-During-2272574564-Getty-rtbek0.jpg" alt="Commerce Secretary Howard Lutnick testifies before Congress on Nvidia" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-broadcast-tower"></span>
+                <span class="title"><a href="https://www.nbcnews.com/video/commerce-secretary-howard-lutnick-testifies-before-congress-on-nvidia-275363397777" target="_blank">Commerce Secretary Howard Lutnick testifies before Congress on Nvidia</a></span>
+                <span class="feed">NBC News Top Stories</span>
+                <span class="time">2026-12-17 13:10</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db5f/live/5d1f3f40-fa07-11f1-9bd3-41cc38a77406.jpg" alt="PM promises free bus fares for some teens as part of 10-year plan" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-flag"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/c6x2eemk330go?at_medium=RSS&at_campaign=rss" target="_blank">PM promises free bus fares for some teens as part of 10-year plan</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-17 12:33</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-radio"></span>
+                <span class="title"><a href="https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick" target="_blank">Trump vetoes Epstein bill. And, SCOTUS to hear DOJ&#x27;s appeal of E. Jean Carroll&#x27;s case</a></span>
+                <span class="feed">NPR Topics: News</span>
+                <span class="time">2026-12-17 12:13</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/409a/live/1c8687d0-fa12-11f1-83aa-1be806eb3ef7.jpg" alt="Sara Duterte ousted as Philippines vice-president and banned from politics" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-earth-americas"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss" target="_blank">Sara Duterte ousted as Philippines vice-president and banned from politics</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-17 11:20</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5ffb/live/8d860180-f9e6-11f1-8ddd-87ce3ee87c38.jpg" alt="Free bus travel for 16 and 17-year-olds in England promised in PM&#x27;s 10-year plan" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-flag"></span>
@@ -50,56 +89,29 @@
                 <span class="time">2026-12-17 07:22</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-11/261113-lutnik-rs-8047a9.jpg" alt="Lutnick to face tough questions as Nvidia scandal threatens Trump’s second-term" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-broadcast-tower"></span>
-                <span class="title"><a href="https://www.nbcnews.com/business/economy/lutnick-senate-hearing-commerce-nvidia-scandal-rcna615008" target="_blank">Lutnick to face tough questions as Nvidia scandal threatens Trump’s second-term</a></span>
-                <span class="feed">NBC News Top Stories</span>
-                <span class="time">2026-12-17 00:37</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss" target="_blank">Israeli attack on UN troops raises questions over Syria mission</a></span>
-                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-12-17 00:24</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://s.abcnews.com/images/US/ice-gty-er-261216_1797455617650_hpMain_4x3t_384.jpg" alt="Trump administration opens new ICE facility for families, unaccompanied minors" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-tv"></span>
-                <span class="title"><a href="https://abcnews.com/US/trump-administration-opens-new-ice-facility-families-unaccompanied/story?id=138985259" target="_blank">Trump administration opens new ICE facility for families, unaccompanied minors</a></span>
-                <span class="feed">ABC News: Top Stories</span>
-                <span class="time">2026-12-16 23:47</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support" target="_blank">A Trump order led to an English-only federal voter registration form and a lawsuit</a></span>
-                <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-12-16 22:57</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c56/live/176c6cd0-f98e-11f1-9271-195d8410df2e.png" alt="New BBC licence fee plan for every household set out by culture secretary" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-flag"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss" target="_blank">New BBC licence fee plan for every household set out by culture secretary</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-16 21:27</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">Technology</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-laptop"></span>
+                <span class="title"><a href="https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode" target="_blank">GTA VI has made me obsessed with virtual photography</a></span>
+                <span class="feed">The Verge</span>
+                <span class="time">2026-12-17 14:00</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://media.wired.com/photos/6b23d3635b12c21d8290d8e1/master/pass/GettyImages-2301766968.jpg" alt="TikTok Hit With Record $2 Billion Fine for Addictive Design" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-bolt"></span>
+                <span class="title"><a href="https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/" target="_blank">TikTok Hit With Record $2 Billion Fine for Addictive Design</a></span>
+                <span class="feed">WIRED</span>
+                <span class="time">2026-12-17 13:10</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -136,29 +148,38 @@
                 <span class="time">2026-12-16 20:30</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://cdn.arstechnica.net/wp-content/uploads/2023/01/OLED-EVO_01-500x500.jpg" alt="LG TV firmware suggests performance tuned for reviews site, not real-life content" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-cog"></span>
-                <span class="title"><a href="https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/" target="_blank">LG TV firmware suggests performance tuned for reviews site, not real-life content</a></span>
-                <span class="feed">Ars Technica</span>
-                <span class="time">2026-12-16 19:46</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-microchip"></span>
-                <span class="title"><a href="https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/" target="_blank">Cyera, a cybersecurity startup focused on agent safety, raises $1B</a></span>
-                <span class="feed">TechCrunch</span>
-                <span class="time">2026-12-16 19:13</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">Development</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-linux"></span>
+                <span class="title"><a href="https://www.phoronix.com/news/AMD-GFX1260-LLVM" target="_blank">AMD GFX1260 Appears In LLVM Git For Future AMD APU With Instinct 400 Like Capabilities</a></span>
+                <span class="feed">Phoronix</span>
+                <span class="time">2026-12-17 14:35</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-y"></span>
+                <span class="title"><a href="https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake" target="_blank">Bill C-22&#x27;s passage is a generational mistake</a></span>
+                <span class="feed">Hacker News</span>
+                <span class="time">2026-12-17 14:24</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://res.infoq.com/news/2026/12/tanstack-start-v1-stable/en/headerimage/generatedHeaderImage-1797441802790.jpg" alt="TanStack Start 1.0 Ships as Stable, Pitching Explicit APIs and 5.5x SSR Throughput Gains" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-info-circle"></span>
+                <span class="title"><a href="https://www.infoq.com/news/2026/12/tanstack-start-v1-stable/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">TanStack Start 1.0 Ships as Stable, Pitching Explicit APIs and 5.5x SSR Throughput Gains</a></span>
+                <span class="feed">InfoQ</span>
+                <span class="time">2026-12-17 13:21</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg" alt="Rust Anything Automates Incremental Rust Migrations Using Behavioral Recording and Replay" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -184,47 +205,6 @@
                 <span class="title"><a href="https://annas-archive.gl/" target="_blank">The End of Anna&#x27;s Archive</a></span>
                 <span class="feed">Hacker News</span>
                 <span class="time">2026-12-16 18:58</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-github"></span>
-                <span class="title"><a href="https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/" target="_blank">How to use evals to make GitHub Copilot more effective</a></span>
-                <span class="feed">The GitHub Blog</span>
-                <span class="time">2026-12-16 17:31</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://www.omgubuntu.co.uk/wp-content/uploads/2026/11/polo-wayland-compository-for-mate-desktop-406x232.avif" alt="Polo, a Wayland compositor for MATE, moves to the official GitHub" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-ubuntu"></span>
-                <span class="title"><a href="https://www.omgubuntu.co.uk/2026/12/polo-mate-wayland-compositor-official-github" target="_blank">Polo, a Wayland compositor for MATE, moves to the official GitHub</a></span>
-                <span class="feed">OMG! Ubuntu</span>
-                <span class="time">2026-12-16 17:16</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-wrench"></span>
-                <span class="title"><a href="https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones" target="_blank">Building AI agents with Angie Jones</a></span>
-                <span class="feed">The Pragmatic Engineer</span>
-                <span class="time">2026-12-16 17:06</span>
-            </div>
-        </div>
-</div>
-</div>
-<div class="news-section security-news" id="security">
-<h2 class="section-header">Security</h2>
-<div class="stories-container">
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-lock"></span>
-                <span class="title"><a href="https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html" target="_blank">Hacking the Law</a></span>
-                <span class="feed">Schneier on Security</span>
-                <span class="time">2026-12-16 12:02</span>
             </div>
         </div>
 </div>
@@ -309,22 +289,13 @@
                 <span class="time">2026-12-16 16:30</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://www.penny-arcade.com/comic/2026/12/16/steaming-waxen-flaxen" target="_blank">Steaming Waxen Flaxen</a></span>
-                <span class="feed">Penny Arcade</span>
-                <span class="time">2026-12-16 08:01</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 28 | Last 24h: 43 | Total Sources: 41 | With Images: 270 |
-        Last Updated: 07:52 UTC
+        Displayed: 26 | Last 24h: 46 | Total Sources: 41 | With Images: 272 |
+        Last Updated: 14:43 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
