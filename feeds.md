@@ -1,29 +1,38 @@
-<!-- Processing 54 RSS feeds at 2026-12-17 19:26:51 UTC -->
+<!-- Processing 54 RSS feeds at 2026-12-17 23:14:17 UTC -->
 <!-- Processing: XKCD -->
+<!-- Processing: Saturday Morning Breakfast Cereal -->
 <!-- Processing: Penny Arcade -->
 <!-- Processing: Poorly Drawn Lines -->
 <!-- Processing: Garfield -->
-<!-- Processing: Questionable Content -->
 <!-- Processing: Girl Genius -->
-<!-- Processing: CNN Breaking News -->
+<!-- Processing: Dinosaur Comics -->
+<!-- Processing: BBC Breaking News -->
 <!-- Processing: NPR News -->
+<!-- Processing: Reuters Top News -->
 <!-- Processing: ABC News Breaking -->
+<!-- Processing: NBC News Breaking -->
+<!-- Processing: Sky News World -->
+<!-- Processing: TechCrunch -->
+<!-- Processing: The Verge -->
 <!-- Processing: Ars Technica -->
-<!-- Processing: Slashdot -->
+<!-- Processing: O'Reilly Radar -->
+<!-- Processing: WIRED -->
 <!-- Processing: Lobsters Python -->
+<!-- Processing: StackOverflow Blog -->
+<!-- Processing: Phoronix Linux News -->
 <!-- Processing: It's FOSS -->
 <!-- Processing: OMG! Ubuntu -->
+<!-- Processing: DistroWatch -->
+<!-- Processing: Red Hat Blog -->
+<!-- Processing: GitHub Blog -->
 <!-- Processing: GitLab Blog -->
-<!-- Processing: InfoQ -->
-<!-- Processing: Coding Horror -->
-<!-- Processing: The Pragmatic Engineer -->
-<!-- Processing: Gizmodo -->
+<!-- Processing: Martin Fowler -->
+<!-- Processing: Lifehacker -->
 <!-- Processing: Kotaku -->
-<!-- Processing: Krebs on Security -->
-<!-- Generated 11 new posts out of 21 feeds processed -->
+<!-- Generated 16 new posts out of 30 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">The Tech Tribune</h1>
-    <div class="newspaper-date">Thursday, December 17, 2026 - 19:26 UTC</div>
+    <h1 class="newspaper-title">Digital Dispatch</h1>
+    <div class="newspaper-date">Thursday, December 17, 2026 - 23:14 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -43,54 +52,54 @@
             
             <div class="story-content">
                 <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency" target="_blank">Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law</a></span>
+                <span class="title"><a href="https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok" target="_blank">The EU fines TikTok $2 billion over its &#x27;addictive&#x27; design</a></span>
                 <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-12-17 19:04</span>
+                <span class="time">2026-12-17 22:09</span>
             </div>
         </div>
 <div class="story">
-            <img src="https://s.abcnews.com/images/US/epstein-main_1796129113910_hpMain_4x3t_384.jpg" alt="Congress overrides Trump veto of 2nd Epstein Files Transparency Act" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://s.abcnews.com/images/US/liang-ht-jt-261202_1796233948467_hpMain_4x3t_384.jpg" alt="1 suspect in fatal NYC subway beating of chef to be released from custody" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-tv"></span>
-                <span class="title"><a href="https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561" target="_blank">Congress overrides Trump veto of 2nd Epstein Files Transparency Act</a></span>
+                <span class="title"><a href="https://abcnews.com/US/15-year-suspect-fatal-nyc-subway-beating-chef/story?id=139001915" target="_blank">1 suspect in fatal NYC subway beating of chef to be released from custody</a></span>
                 <span class="feed">ABC News: Top Stories</span>
-                <span class="time">2026-12-17 19:03</span>
+                <span class="time">2026-12-17 21:20</span>
             </div>
         </div>
 <div class="story">
-            <img src="https://s.abcnews.com/images/US/abcnewsl-abc-ml-250107_1736267930625_hpMain_4x3t_384.jpg" alt="LIVE:  Secretary Lutnick testifies on Nvidia chips: ABC News Live" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://e3.365dm.com/26/12/1920x1080/skynews-west-bank-kfar-roeim_7436095.jpg?20261217212824" alt="Israel approves new West Bank settler plans - but orders illegal homes evacuation" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
-                <span class="fa fa-fw fa-tv"></span>
-                <span class="title"><a href="https://abcnews.com/video/41463246/" target="_blank">LIVE:  Secretary Lutnick testifies on Nvidia chips: ABC News Live</a></span>
-                <span class="feed">ABC News: Top Stories</span>
-                <span class="time">2026-12-17 14:03</span>
+                <span class="fa fa-fw fa-satellite"></span>
+                <span class="title"><a href="https://news.sky.com/story/israel-approves-new-west-bank-settler-plans-but-also-orders-illegal-homes-evacuation-13625105" target="_blank">Israel approves new West Bank settler plans - but orders illegal homes evacuation</a></span>
+                <span class="feed">World News - Breaking international news and headlines | Sky News</span>
+                <span class="time">2026-12-17 21:20</span>
             </div>
         </div>
 <div class="story">
-            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/Commerce-Secretary-Howard-Lutnick-Testifies-During-2272574564-Getty-rtbek0.jpg" alt="Commerce Secretary Howard Lutnick testifies before Congress on Nvidia" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-broadcast-tower"></span>
-                <span class="title"><a href="https://www.nbcnews.com/video/commerce-secretary-howard-lutnick-testifies-before-congress-on-nvidia-275363397777" target="_blank">Commerce Secretary Howard Lutnick testifies before Congress on Nvidia</a></span>
-                <span class="feed">NBC News Top Stories</span>
-                <span class="time">2026-12-17 13:10</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db5f/live/5d1f3f40-fa07-11f1-9bd3-41cc38a77406.jpg" alt="PM promises free bus fares for some teens as part of 10-year plan" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg" alt="House of Lords to be scrapped in Burnham&#x27;s 10-year plan as Palace seeks assurances on details" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-flag"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/c6x2eemk330go?at_medium=RSS&at_campaign=rss" target="_blank">PM promises free bus fares for some teens as part of 10-year plan</a></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss" target="_blank">House of Lords to be scrapped in Burnham&#x27;s 10-year plan as Palace seeks assurances on details</a></span>
                 <span class="feed">BBC News</span>
-                <span class="time">2026-12-17 12:33</span>
+                <span class="time">2026-12-17 20:47</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797535063062_nbc_spec_congress_overrides_trump_261217_S3_1920x1080-q5k1ji.jpg" alt="Senate and House override Trump&#x27;s veto of Epstein files bill" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-broadcast-tower"></span>
+                <span class="title"><a href="https://www.nbcnews.com/video/senate-and-house-override-trump-s-veto-of-epstein-files-bill-275463237714" target="_blank">Senate and House override Trump&#x27;s veto of Epstein files bill</a></span>
+                <span class="feed">NBC News Top Stories</span>
+                <span class="time">2026-12-17 19:17</span>
             </div>
         </div>
 <div class="story">
             
             <div class="story-content">
                 <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick" target="_blank">Trump vetoes Epstein bill. And, SCOTUS to hear DOJ&#x27;s appeal of E. Jean Carroll&#x27;s case</a></span>
+                <span class="title"><a href="https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency" target="_blank">Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law</a></span>
                 <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-12-17 12:13</span>
+                <span class="time">2026-12-17 19:04</span>
             </div>
         </div>
 </div>
@@ -98,6 +107,42 @@
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">Technology</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-laptop"></span>
+                <span class="title"><a href="https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble" target="_blank">Dreame drops out of CES 2027 amid signs of financial trouble</a></span>
+                <span class="feed">The Verge</span>
+                <span class="time">2026-12-17 23:05</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-microchip"></span>
+                <span class="title"><a href="https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/" target="_blank">Tesla Cybercab crash in Texas comes amid robotaxi expansion</a></span>
+                <span class="feed">TechCrunch</span>
+                <span class="time">2026-12-17 22:55</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-500x500.jpg" alt="OpenAI reportedly delays smart speaker as it mulls potential business use" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-cog"></span>
+                <span class="title"><a href="https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/" target="_blank">OpenAI reportedly delays smart speaker as it mulls potential business use</a></span>
+                <span class="feed">Ars Technica</span>
+                <span class="time">2026-12-17 21:45</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://media.wired.com/photos/6b232b6a4bda9929262c4715/master/pass/Uncanny-Valley-Podcast-Lutnick-G20-Politics.jpg" alt="Why Do Feds Care About AI Researchers’ Sex Lives?" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-bolt"></span>
+                <span class="title"><a href="https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/" target="_blank">Why Do Feds Care About AI Researchers’ Sex Lives?</a></span>
+                <span class="feed">WIRED</span>
+                <span class="time">2026-12-17 21:19</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-500x500.jpg" alt="LG announces &quot;AI sidekick&quot; software for its 2027 monitors" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -116,47 +161,20 @@
                 <span class="time">2026-12-17 14:00</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://media.wired.com/photos/6b23d3635b12c21d8290d8e1/master/pass/GettyImages-2301766968.jpg" alt="TikTok Hit With Record $2 Billion Fine for Addictive Design" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-bolt"></span>
-                <span class="title"><a href="https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/" target="_blank">TikTok Hit With Record $2 Billion Fine for Addictive Design</a></span>
-                <span class="feed">WIRED</span>
-                <span class="time">2026-12-17 13:10</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-microchip"></span>
-                <span class="title"><a href="https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/" target="_blank">How Higgsfield built a fast-growing business around AI video</a></span>
-                <span class="feed">TechCrunch</span>
-                <span class="time">2026-12-17 04:53</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-microchip"></span>
-                <span class="title"><a href="https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/" target="_blank">Meta’s Muse can now make images and videos, so brace for holiday AI slop</a></span>
-                <span class="feed">TechCrunch</span>
-                <span class="time">2026-12-17 01:09</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://media.wired.com/photos/6b20656f1ac77be7227050c9/master/pass/AI-Lab-My-AI-Agents-Starting-to-Anticipate-My-Needs-Business.jpg" alt="My AI Agents Are Starting to Anticipate My Needs, and I’m Scared" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-bolt"></span>
-                <span class="title"><a href="https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/" target="_blank">My AI Agents Are Starting to Anticipate My Needs, and I’m Scared</a></span>
-                <span class="feed">WIRED</span>
-                <span class="time">2026-12-16 20:45</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">Development</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-linux"></span>
+                <span class="title"><a href="https://www.phoronix.com/news/Slim-Bootloader-26.06" target="_blank">Intel Releases Slim Bootloader 26.06 With New Platform Support &amp; Capabilities</a></span>
+                <span class="feed">Phoronix</span>
+                <span class="time">2026-12-17 21:13</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://res.infoq.com/news/2026/12/google-ml-kit-decisions-alpha/en/headerimage/google-adk-java-1-0-1797533089586.jpeg" alt="Google ML Kit Decisions API Brings Fast Text- and Image-based Decisions to Android" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -202,20 +220,29 @@
                 <span class="time">2026-12-17 14:35</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-y"></span>
-                <span class="title"><a href="https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake" target="_blank">Bill C-22&#x27;s passage is a generational mistake</a></span>
-                <span class="feed">Hacker News</span>
-                <span class="time">2026-12-17 14:24</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://kotaku.com/app/uploads/2026/09/Fortunesweavegun-1280x720.jpg" alt="Oh No, After 70 Hours I Think I Have To Start Fire Emblem: Fortune’s Weave Over" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://kotaku.com/i-think-i-have-to-start-fire-emblem-fortunes-weave-over-2001010411" target="_blank">Oh No, After 70 Hours I Think I Have To Start Fire Emblem: Fortune’s Weave Over</a></span>
+                <span class="feed">Kotaku</span>
+                <span class="time">2026-12-17 22:15</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://lifehacker.com/imagery/articles/01MA2H3JSA3ZTTRC4YWZ1JX83R/hero-image.jpg" alt="18 Practical Gifts for the Dad Who Wants Nothing" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-life-ring"></span>
+                <span class="title"><a href="https://lifehacker.com/home/practical-gifts-for-the-dad-who-wants-nothing?utm_medium=RSS" target="_blank">18 Practical Gifts for the Dad Who Wants Nothing</a></span>
+                <span class="feed">Lifehacker</span>
+                <span class="time">2026-12-17 22:00</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://kotaku.com/app/uploads/2026/12/injustice3.jpg" alt="Everything We Know About Injustice 3" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -243,38 +270,20 @@
                 <span class="time">2026-12-17 02:10</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://gizmodo.com/app/uploads/2026/12/Paradise_S2_Xavier-1280x853.jpg" alt="‘Paradise’ Season 3 Reveals a Few Hints and a Return Date" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-computer"></span>
-                <span class="title"><a href="https://gizmodo.com/paradise-season-3-reveals-a-few-hints-and-a-return-date-2000853675" target="_blank">‘Paradise’ Season 3 Reveals a Few Hints and a Return Date</a></span>
-                <span class="feed">Gizmodo</span>
-                <span class="time">2026-12-16 23:00</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://lifehacker.com/imagery/articles/01MA0EM7SPTQV4EKVG8FEXK1QD/hero-image.png" alt="These Hisense QLED TVs Are up to 50% Off at Best Buy Right Now" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-life-ring"></span>
-                <span class="title"><a href="https://lifehacker.com/ad/tech/hisense-tvs-best-buy-deal-december-2026?utm_medium=RSS" target="_blank">These Hisense QLED TVs Are up to 50% Off at Best Buy Right Now</a></span>
-                <span class="feed">Lifehacker</span>
-                <span class="time">2026-12-16 22:40</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/futureport-82-gta-for-people-who-just-want-the-chill-vibes-o.jpg?fit=1200%2C693&amp;quality=89&amp;ssl=1" alt="Futureport &#x27;82: GTA for people who just want the chill vibes of 1980s EPCOT" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-arrow-right"></span>
-                <span class="title"><a href="https://boingboing.net/2026/12/16/futureport-82-gta-for-people-who-just-want-the-chill-vibes-of-1980s-epcot.html" target="_blank">Futureport &#x27;82: GTA for people who just want the chill vibes of 1980s EPCOT</a></span>
-                <span class="feed">Boing Boing</span>
-                <span class="time">2026-12-16 19:37</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
 <h2 class="section-header">Daily Comics</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://www.smbc-comics.com/comics/1797476343-20261217.webp" alt="Saturday Morning Breakfast Cereal - Blush" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-smile"></span>
+                <span class="title"><a href="https://www.smbc-comics.com/comic/blush" target="_blank">Saturday Morning Breakfast Cereal - Blush</a></span>
+                <span class="feed">Saturday Morning Breakfast Cereal</span>
+                <span class="time">2026-12-17 16:20</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -284,22 +293,13 @@
                 <span class="time">2026-12-17 01:08</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://www.questionablecontent.net/comics/5984.png" alt="DIRECTEMBER: that&#x27;s a Moray" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-music"></span>
-                <span class="title"><a href="https://questionablecontent.net/view.php?comic=5984" target="_blank">DIRECTEMBER: that&#x27;s a Moray</a></span>
-                <span class="feed">QC RSS v2</span>
-                <span class="time">2026-12-16 22:34</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 26 | Last 24h: 42 | Total Sources: 41 | With Images: 272 |
-        Last Updated: 19:26 UTC
+        Displayed: 25 | Last 24h: 45 | Total Sources: 41 | With Images: 274 |
+        Last Updated: 23:14 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
