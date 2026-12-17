@@ -1,25 +1,29 @@
-<!-- Processing 54 RSS feeds at 2026-12-17 14:43:14 UTC -->
+<!-- Processing 54 RSS feeds at 2026-12-17 19:26:51 UTC -->
+<!-- Processing: XKCD -->
 <!-- Processing: Penny Arcade -->
 <!-- Processing: Poorly Drawn Lines -->
 <!-- Processing: Garfield -->
-<!-- Processing: Dilbert -->
+<!-- Processing: Questionable Content -->
 <!-- Processing: Girl Genius -->
 <!-- Processing: CNN Breaking News -->
-<!-- Processing: BBC World News -->
-<!-- Processing: BBC Breaking News -->
 <!-- Processing: NPR News -->
 <!-- Processing: ABC News Breaking -->
-<!-- Processing: NBC News Breaking -->
-<!-- Processing: The Verge -->
-<!-- Processing: WIRED -->
-<!-- Processing: Hacker News -->
-<!-- Processing: Phoronix Linux News -->
-<!-- Processing: DistroWatch -->
+<!-- Processing: Ars Technica -->
+<!-- Processing: Slashdot -->
+<!-- Processing: Lobsters Python -->
+<!-- Processing: It's FOSS -->
+<!-- Processing: OMG! Ubuntu -->
+<!-- Processing: GitLab Blog -->
 <!-- Processing: InfoQ -->
-<!-- Generated 10 new posts out of 17 feeds processed -->
+<!-- Processing: Coding Horror -->
+<!-- Processing: The Pragmatic Engineer -->
+<!-- Processing: Gizmodo -->
+<!-- Processing: Kotaku -->
+<!-- Processing: Krebs on Security -->
+<!-- Generated 11 new posts out of 21 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">The Daily Digest</h1>
-    <div class="newspaper-date">Thursday, December 17, 2026 - 14:43 UTC</div>
+    <h1 class="newspaper-title">The Tech Tribune</h1>
+    <div class="newspaper-date">Thursday, December 17, 2026 - 19:26 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -35,6 +39,24 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-radio"></span>
+                <span class="title"><a href="https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency" target="_blank">Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law</a></span>
+                <span class="feed">NPR Topics: News</span>
+                <span class="time">2026-12-17 19:04</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://s.abcnews.com/images/US/epstein-main_1796129113910_hpMain_4x3t_384.jpg" alt="Congress overrides Trump veto of 2nd Epstein Files Transparency Act" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-tv"></span>
+                <span class="title"><a href="https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561" target="_blank">Congress overrides Trump veto of 2nd Epstein Files Transparency Act</a></span>
+                <span class="feed">ABC News: Top Stories</span>
+                <span class="time">2026-12-17 19:03</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://s.abcnews.com/images/US/abcnewsl-abc-ml-250107_1736267930625_hpMain_4x3t_384.jpg" alt="LIVE:  Secretary Lutnick testifies on Nvidia chips: ABC News Live" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -71,29 +93,20 @@
                 <span class="time">2026-12-17 12:13</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/409a/live/1c8687d0-fa12-11f1-83aa-1be806eb3ef7.jpg" alt="Sara Duterte ousted as Philippines vice-president and banned from politics" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-earth-americas"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss" target="_blank">Sara Duterte ousted as Philippines vice-president and banned from politics</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-17 11:20</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5ffb/live/8d860180-f9e6-11f1-8ddd-87ce3ee87c38.jpg" alt="Free bus travel for 16 and 17-year-olds in England promised in PM&#x27;s 10-year plan" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-flag"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/c6x2eemk330go?at_medium=RSS&at_campaign=rss" target="_blank">Free bus travel for 16 and 17-year-olds in England promised in PM&#x27;s 10-year plan</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-17 07:22</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">Technology</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-500x500.jpg" alt="LG announces &quot;AI sidekick&quot; software for its 2027 monitors" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-cog"></span>
+                <span class="title"><a href="https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/" target="_blank">LG announces &quot;AI sidekick&quot; software for its 2027 monitors</a></span>
+                <span class="feed">Ars Technica</span>
+                <span class="time">2026-12-17 19:18</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -139,20 +152,47 @@
                 <span class="time">2026-12-16 20:45</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-laptop"></span>
-                <span class="title"><a href="https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale" target="_blank">This compact 45W power bank with two built-in cables is down to $30</a></span>
-                <span class="feed">The Verge</span>
-                <span class="time">2026-12-16 20:30</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">Development</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://res.infoq.com/news/2026/12/google-ml-kit-decisions-alpha/en/headerimage/google-adk-java-1-0-1797533089586.jpeg" alt="Google ML Kit Decisions API Brings Fast Text- and Image-based Decisions to Android" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-info-circle"></span>
+                <span class="title"><a href="https://www.infoq.com/news/2026/12/google-ml-kit-decisions-alpha/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">Google ML Kit Decisions API Brings Fast Text- and Image-based Decisions to Android</a></span>
+                <span class="feed">InfoQ</span>
+                <span class="time">2026-12-17 19:00</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://substackcdn.com/image/fetch/$s_!LdJM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fea9485d9-05a9-42ae-a412-d5a21e36b82a_1844x930.png" alt="The Pulse: Why did Outlook Email go down for 24 hours?" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-wrench"></span>
+                <span class="title"><a href="https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go" target="_blank">The Pulse: Why did Outlook Email go down for 24 hours?</a></span>
+                <span class="feed">The Pragmatic Engineer</span>
+                <span class="time">2026-12-17 18:23</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-staff-snake"></span>
+                <span class="title"><a href="https://blog.python.org/2026/12/abi3t/" target="_blank">Stable ABI for Free-Threaded Builds</a></span>
+                <span class="feed">Lobsters: python - Python programming</span>
+                <span class="time">2026-12-17 17:13</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2026/12/zorin-OS-contribution-hero.webp?resize=406%2C232&amp;ssl=1" alt="Zorin OS donates over $10k to GNOME and 14 other projects" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-ubuntu"></span>
+                <span class="title"><a href="https://www.omgubuntu.co.uk/2026/12/zorin-os-donates-10k-to-foss" target="_blank">Zorin OS donates over $10k to GNOME and 14 other projects</a></span>
+                <span class="feed">OMG! Ubuntu</span>
+                <span class="time">2026-12-17 17:00</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -171,47 +211,29 @@
                 <span class="time">2026-12-17 14:24</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://res.infoq.com/news/2026/12/tanstack-start-v1-stable/en/headerimage/generatedHeaderImage-1797441802790.jpg" alt="TanStack Start 1.0 Ships as Stable, Pitching Explicit APIs and 5.5x SSR Throughput Gains" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-info-circle"></span>
-                <span class="title"><a href="https://www.infoq.com/news/2026/12/tanstack-start-v1-stable/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">TanStack Start 1.0 Ships as Stable, Pitching Explicit APIs and 5.5x SSR Throughput Gains</a></span>
-                <span class="feed">InfoQ</span>
-                <span class="time">2026-12-17 13:21</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg" alt="Rust Anything Automates Incremental Rust Migrations Using Behavioral Recording and Replay" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-info-circle"></span>
-                <span class="title"><a href="https://www.infoq.com/news/2026/12/automated-rust-transcoding/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">Rust Anything Automates Incremental Rust Migrations Using Behavioral Recording and Replay</a></span>
-                <span class="feed">InfoQ</span>
-                <span class="time">2026-12-17 06:06</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-y"></span>
-                <span class="title"><a href="https://news.ycombinator.com/item?id=50927980" target="_blank">Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving</a></span>
-                <span class="feed">Hacker News</span>
-                <span class="time">2026-12-16 23:44</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-y"></span>
-                <span class="title"><a href="https://annas-archive.gl/" target="_blank">The End of Anna&#x27;s Archive</a></span>
-                <span class="feed">Hacker News</span>
-                <span class="time">2026-12-16 18:58</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://kotaku.com/app/uploads/2026/12/injustice3.jpg" alt="Everything We Know About Injustice 3" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://kotaku.com/injustice-3-characters-release-date-roster-trailer-game-awards-2001010350" target="_blank">Everything We Know About Injustice 3</a></span>
+                <span class="feed">Kotaku</span>
+                <span class="time">2026-12-17 19:20</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://gizmodo.com/app/uploads/2026/12/Play_House-1280x853.jpg" alt="The ‘Play House’ Trailer Opens a Pandora’s Box of Cursed VHS Tapes" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/the-play-house-trailer-opens-a-pandoras-box-of-cursed-vhs-tapes-2000853876" target="_blank">The ‘Play House’ Trailer Opens a Pandora’s Box of Cursed VHS Tapes</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2026-12-17 18:30</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://gizmodo.com/app/uploads/2026/12/BYD-2025-1280x853.jpg" alt="Senate Passes Its Own Version of Chinese Car Ban" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -248,15 +270,6 @@
                 <span class="time">2026-12-16 19:37</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://gizmodo.com/app/uploads/2026/12/Dimension-20-Heroless-1-crop-1280x853.jpg" alt="‘Dimension 20’ Reveals New ‘Heroless’ Cast and Release Date" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-computer"></span>
-                <span class="title"><a href="https://gizmodo.com/dimension-20-reveals-new-heroless-cast-and-release-date-2000852944" target="_blank">‘Dimension 20’ Reveals New ‘Heroless’ Cast and Release Date</a></span>
-                <span class="feed">Gizmodo</span>
-                <span class="time">2026-12-16 19:30</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
@@ -280,22 +293,13 @@
                 <span class="time">2026-12-16 22:34</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://www.smbc-comics.com/comics/1797388294-20261216.webp" alt="Saturday Morning Breakfast Cereal - Hook" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-smile"></span>
-                <span class="title"><a href="https://www.smbc-comics.com/comic/hook-2" target="_blank">Saturday Morning Breakfast Cereal - Hook</a></span>
-                <span class="feed">Saturday Morning Breakfast Cereal</span>
-                <span class="time">2026-12-16 16:30</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 26 | Last 24h: 46 | Total Sources: 41 | With Images: 272 |
-        Last Updated: 14:43 UTC
+        Displayed: 26 | Last 24h: 42 | Total Sources: 41 | With Images: 272 |
+        Last Updated: 19:26 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
