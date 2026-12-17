@@ -1,39 +1,31 @@
-<!-- Processing 54 RSS feeds at 2026-12-17 01:11:08 UTC -->
-<!-- Processing: XKCD -->
-<!-- Processing: Poorly Drawn Lines -->
-<!-- Processing: Dilbert -->
+<!-- Processing 54 RSS feeds at 2026-12-17 07:52:41 UTC -->
+<!-- Processing: Penny Arcade -->
+<!-- Processing: Garfield -->
 <!-- Processing: Cyanide & Happiness -->
-<!-- Processing: Questionable Content -->
+<!-- Processing: Girl Genius -->
+<!-- Processing: CNN Top Stories -->
 <!-- Processing: CNN Breaking News -->
 <!-- Processing: BBC Breaking News -->
-<!-- Processing: Al Jazeera Breaking News -->
-<!-- Processing: NPR News -->
 <!-- Processing: CBC News -->
 <!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
 <!-- Processing: Reuters Top News -->
-<!-- Processing: Associated Press Breaking -->
-<!-- Processing: ABC News Breaking -->
 <!-- Processing: NBC News Breaking -->
-<!-- Processing: Sky News World -->
 <!-- Processing: TechCrunch -->
-<!-- Processing: The Verge -->
 <!-- Processing: Ars Technica -->
-<!-- Processing: O'Reilly Radar -->
-<!-- Processing: WIRED -->
-<!-- Processing: OMG! Ubuntu -->
-<!-- Processing: DistroWatch -->
-<!-- Processing: Linux.com -->
-<!-- Processing: Red Hat Blog -->
+<!-- Processing: Hacker News -->
+<!-- Processing: StackOverflow Blog -->
+<!-- Processing: It's FOSS -->
 <!-- Processing: GitHub Blog -->
-<!-- Processing: GitLab Blog -->
-<!-- Processing: Martin Fowler -->
+<!-- Processing: InfoQ -->
+<!-- Processing: Coding Horror -->
+<!-- Processing: The Pragmatic Engineer -->
 <!-- Processing: Lifehacker -->
 <!-- Processing: Gizmodo -->
 <!-- Processing: Schneier on Security -->
-<!-- Generated 16 new posts out of 30 feeds processed -->
+<!-- Generated 8 new posts out of 22 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">The News Nest</h1>
-    <div class="newspaper-date">Thursday, December 17, 2026 - 01:11 UTC</div>
+    <h1 class="newspaper-title">The Daily Digest</h1>
+    <div class="newspaper-date">Thursday, December 17, 2026 - 07:52 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -49,6 +41,15 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5ffb/live/8d860180-f9e6-11f1-8ddd-87ce3ee87c38.jpg" alt="Free bus travel for 16 and 17-year-olds in England promised in PM&#x27;s 10-year plan" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-flag"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/c6x2eemk330go?at_medium=RSS&at_campaign=rss" target="_blank">Free bus travel for 16 and 17-year-olds in England promised in PM&#x27;s 10-year plan</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-17 07:22</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-11/261113-lutnik-rs-8047a9.jpg" alt="Lutnick to face tough questions as Nvidia scandal threatens Trump’s second-term" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -94,20 +95,20 @@
                 <span class="time">2026-12-16 21:27</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://e3.365dm.com/26/12/1920x1080/skynews-antonio-guterres-united-nations_7435013.jpg?20261216213438" alt="No agreement on next UN leader - as Guterres prepares to step down" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-satellite"></span>
-                <span class="title"><a href="https://news.sky.com/story/no-agreement-on-next-un-leader-as-guterres-prepares-to-step-down-13624607" target="_blank">No agreement on next UN leader - as Guterres prepares to step down</a></span>
-                <span class="feed">World News - Breaking international news and headlines | Sky News</span>
-                <span class="time">2026-12-16 20:49</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">Technology</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-microchip"></span>
+                <span class="title"><a href="https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/" target="_blank">How Higgsfield built a fast-growing business around AI video</a></span>
+                <span class="feed">TechCrunch</span>
+                <span class="time">2026-12-17 04:53</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -153,20 +154,29 @@
                 <span class="time">2026-12-16 19:13</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Europe Votes To Develop Independent Astronaut Program" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://science.slashdot.org/story/26/12/15/212233/europe-votes-to-develop-independent-astronaut-program?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Europe Votes To Develop Independent Astronaut Program</a></span>
-                <span class="feed">Slashdot</span>
-                
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">Development</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg" alt="Rust Anything Automates Incremental Rust Migrations Using Behavioral Recording and Replay" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-info-circle"></span>
+                <span class="title"><a href="https://www.infoq.com/news/2026/12/automated-rust-transcoding/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">Rust Anything Automates Incremental Rust Migrations Using Behavioral Recording and Replay</a></span>
+                <span class="feed">InfoQ</span>
+                <span class="time">2026-12-17 06:06</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-y"></span>
+                <span class="title"><a href="https://news.ycombinator.com/item?id=50927980" target="_blank">Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving</a></span>
+                <span class="feed">Hacker News</span>
+                <span class="time">2026-12-16 23:44</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -203,24 +213,6 @@
                 <span class="time">2026-12-16 17:06</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://res.infoq.com/news/2026/12/pixel-react-terminal/en/headerimage/generatedHeaderImage-1797425168794.jpg" alt="Pixel: A React Toolkit for Pixel-Perfect Graphical Apps That Run Inside the Terminal" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-info-circle"></span>
-                <span class="title"><a href="https://www.infoq.com/news/2026/12/pixel-react-terminal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">Pixel: A React Toolkit for Pixel-Perfect Graphical Apps That Run Inside the Terminal</a></span>
-                <span class="feed">InfoQ</span>
-                <span class="time">2026-12-16 15:38</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-code"></span>
-                <span class="title"><a href="https://dev.to/izgorodin/how-are-you-actually-reviewing-ai-generated-code-for-architectural-correctness-2b7h" target="_blank">How are you actually reviewing AI-generated code for architectural correctness?</a></span>
-                <span class="feed">DEV Community</span>
-                <span class="time">2026-12-16 09:57</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section security-news" id="security">
@@ -235,20 +227,20 @@
                 <span class="time">2026-12-16 12:02</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-shield-halved"></span>
-                <span class="title"><a href="https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/" target="_blank">AI Attack Tools are Making Margin Calls on Tech Debt</a></span>
-                <span class="feed">Krebs on Security</span>
-                <span class="time">2026-12-16 03:00</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://gizmodo.com/app/uploads/2026/12/BYD-2025-1280x853.jpg" alt="Senate Passes Its Own Version of Chinese Car Ban" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/senate-passes-its-own-version-of-chinese-car-ban-2000853689" target="_blank">Senate Passes Its Own Version of Chinese Car Ban</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2026-12-17 02:10</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://gizmodo.com/app/uploads/2026/12/Paradise_S2_Xavier-1280x853.jpg" alt="‘Paradise’ Season 3 Reveals a Few Hints and a Return Date" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -291,6 +283,15 @@
 <h2 class="section-header">Daily Comics</h2>
 <div class="stories-container">
 <div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://www.penny-arcade.com/news/post/2026/12/17/steaming-waxen-flaxen" target="_blank">Steaming Waxen Flaxen</a></span>
+                <span class="feed">Penny Arcade</span>
+                <span class="time">2026-12-17 01:08</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://www.questionablecontent.net/comics/5984.png" alt="DIRECTEMBER: that&#x27;s a Moray" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-music"></span>
@@ -317,22 +318,13 @@
                 <span class="time">2026-12-16 08:01</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://imgs.xkcd.com/comics/internet_friends.png" alt="Internet Friends" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-laugh"></span>
-                <span class="title"><a href="https://xkcd.com/3338/" target="_blank">Internet Friends</a></span>
-                <span class="feed">xkcd.com</span>
-                <span class="time">2026-12-16 05:00</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 28 | Last 24h: 39 | Total Sources: 41 | With Images: 271 |
-        Last Updated: 01:11 UTC
+        Displayed: 28 | Last 24h: 43 | Total Sources: 41 | With Images: 270 |
+        Last Updated: 07:52 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
