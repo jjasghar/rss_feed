@@ -1,37 +1,39 @@
-<!-- Processing 54 RSS feeds at 2026-12-16 19:48:24 UTC -->
+<!-- Processing 54 RSS feeds at 2026-12-17 01:11:08 UTC -->
 <!-- Processing: XKCD -->
-<!-- Processing: Saturday Morning Breakfast Cereal -->
-<!-- Processing: Garfield -->
-<!-- Processing: Dinosaur Comics -->
-<!-- Processing: CNN Top Stories -->
+<!-- Processing: Poorly Drawn Lines -->
+<!-- Processing: Dilbert -->
+<!-- Processing: Cyanide & Happiness -->
+<!-- Processing: Questionable Content -->
 <!-- Processing: CNN Breaking News -->
-<!-- Processing: BBC World News -->
 <!-- Processing: BBC Breaking News -->
 <!-- Processing: Al Jazeera Breaking News -->
 <!-- Processing: NPR News -->
+<!-- Processing: CBC News -->
+<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
+<!-- Processing: Reuters Top News -->
 <!-- Processing: Associated Press Breaking -->
 <!-- Processing: ABC News Breaking -->
-<!-- Processing: Guardian World News -->
+<!-- Processing: NBC News Breaking -->
 <!-- Processing: Sky News World -->
 <!-- Processing: TechCrunch -->
+<!-- Processing: The Verge -->
 <!-- Processing: Ars Technica -->
-<!-- Processing: Lobsters Python -->
-<!-- Processing: Hacker News -->
+<!-- Processing: O'Reilly Radar -->
+<!-- Processing: WIRED -->
+<!-- Processing: OMG! Ubuntu -->
+<!-- Processing: DistroWatch -->
 <!-- Processing: Linux.com -->
-<!-- Processing: Ubuntu Blog -->
+<!-- Processing: Red Hat Blog -->
+<!-- Processing: GitHub Blog -->
 <!-- Processing: GitLab Blog -->
-<!-- Processing: InfoQ -->
-<!-- Processing: DZone -->
 <!-- Processing: Martin Fowler -->
-<!-- Processing: The Pragmatic Engineer -->
+<!-- Processing: Lifehacker -->
 <!-- Processing: Gizmodo -->
-<!-- Processing: Boing Boing -->
-<!-- Processing: Krebs on Security -->
 <!-- Processing: Schneier on Security -->
-<!-- Generated 17 new posts out of 29 feeds processed -->
+<!-- Generated 16 new posts out of 30 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">News Nest Network</h1>
-    <div class="newspaper-date">Wednesday, December 16, 2026 - 19:48 UTC</div>
+    <h1 class="newspaper-title">The News Nest</h1>
+    <div class="newspaper-date">Thursday, December 17, 2026 - 01:11 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -48,57 +50,57 @@
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
 <div class="story">
-            
+            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-11/261113-lutnik-rs-8047a9.jpg" alt="Lutnick to face tough questions as Nvidia scandal threatens Trump’s second-term" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
-                <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss" target="_blank">New York AG probes Nvidia board on CEO’s affair</a></span>
-                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-12-16 19:24</span>
+                <span class="fa fa-fw fa-broadcast-tower"></span>
+                <span class="title"><a href="https://www.nbcnews.com/business/economy/lutnick-senate-hearing-commerce-nvidia-scandal-rcna615008" target="_blank">Lutnick to face tough questions as Nvidia scandal threatens Trump’s second-term</a></span>
+                <span class="feed">NBC News Top Stories</span>
+                <span class="time">2026-12-17 00:37</span>
             </div>
         </div>
 <div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg" alt="Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            
             <div class="story-content">
-                <span class="fa fa-fw fa-earth-americas"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss" target="_blank">Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-16 19:24</span>
+                <span class="fa fa-fw fa-globe"></span>
+                <span class="title"><a href="https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss" target="_blank">Israeli attack on UN troops raises questions over Syria mission</a></span>
+                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
+                <span class="time">2026-12-17 00:24</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://s.abcnews.com/images/US/ice-gty-er-261216_1797455617650_hpMain_4x3t_384.jpg" alt="Trump administration opens new ICE facility for families, unaccompanied minors" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-tv"></span>
+                <span class="title"><a href="https://abcnews.com/US/trump-administration-opens-new-ice-facility-families-unaccompanied/story?id=138985259" target="_blank">Trump administration opens new ICE facility for families, unaccompanied minors</a></span>
+                <span class="feed">ABC News: Top Stories</span>
+                <span class="time">2026-12-16 23:47</span>
             </div>
         </div>
 <div class="story">
             
             <div class="story-content">
                 <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail" target="_blank">A blue 5-gallon bucket went viral over the weekend. Yep, a bucket</a></span>
+                <span class="title"><a href="https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support" target="_blank">A Trump order led to an English-only federal voter registration form and a lawsuit</a></span>
                 <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-12-16 18:37</span>
+                <span class="time">2026-12-16 22:57</span>
             </div>
         </div>
 <div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/38ce/live/459dd750-f953-11f1-a11e-7d1d67700488.jpg" alt="New BBC licence fee plan for every household set out by Nandy" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c56/live/176c6cd0-f98e-11f1-9271-195d8410df2e.png" alt="New BBC licence fee plan for every household set out by culture secretary" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-flag"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss" target="_blank">New BBC licence fee plan for every household set out by Nandy</a></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss" target="_blank">New BBC licence fee plan for every household set out by culture secretary</a></span>
                 <span class="feed">BBC News</span>
-                <span class="time">2026-12-16 18:20</span>
+                <span class="time">2026-12-16 21:27</span>
             </div>
         </div>
 <div class="story">
-            <img src="https://s.abcnews.com/images/US/Gannon-Van-Dyke-3-rt-gmh-261216_1797436724723_hpMain_4x3t_384.jpg" alt="Soldier on trial for Polymarket bets concedes he received classified information" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://e3.365dm.com/26/12/1920x1080/skynews-antonio-guterres-united-nations_7435013.jpg?20261216213438" alt="No agreement on next UN leader - as Guterres prepares to step down" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
-                <span class="fa fa-fw fa-tv"></span>
-                <span class="title"><a href="https://abcnews.com/US/soldier-trial-polymarket-bets-concedes-received-classified-information/story?id=138975859" target="_blank">Soldier on trial for Polymarket bets concedes he received classified information</a></span>
-                <span class="feed">ABC News: Top Stories</span>
-                <span class="time">2026-12-16 17:37</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-shield"></span>
-                <span class="title"><a href="https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war" target="_blank">UK diplomats call for release of UN report on UAE’s role in Sudan civil war</a></span>
-                <span class="feed">World news | The Guardian</span>
-                <span class="time">2026-12-16 16:31</span>
+                <span class="fa fa-fw fa-satellite"></span>
+                <span class="title"><a href="https://news.sky.com/story/no-agreement-on-next-un-leader-as-guterres-prepares-to-step-down-13624607" target="_blank">No agreement on next UN leader - as Guterres prepares to step down</a></span>
+                <span class="feed">World News - Breaking international news and headlines | Sky News</span>
+                <span class="time">2026-12-16 20:49</span>
             </div>
         </div>
 </div>
@@ -106,6 +108,33 @@
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">Technology</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-microchip"></span>
+                <span class="title"><a href="https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/" target="_blank">Meta’s Muse can now make images and videos, so brace for holiday AI slop</a></span>
+                <span class="feed">TechCrunch</span>
+                <span class="time">2026-12-17 01:09</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://media.wired.com/photos/6b20656f1ac77be7227050c9/master/pass/AI-Lab-My-AI-Agents-Starting-to-Anticipate-My-Needs-Business.jpg" alt="My AI Agents Are Starting to Anticipate My Needs, and I’m Scared" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-bolt"></span>
+                <span class="title"><a href="https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/" target="_blank">My AI Agents Are Starting to Anticipate My Needs, and I’m Scared</a></span>
+                <span class="feed">WIRED</span>
+                <span class="time">2026-12-16 20:45</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-laptop"></span>
+                <span class="title"><a href="https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale" target="_blank">This compact 45W power bank with two built-in cables is down to $30</a></span>
+                <span class="feed">The Verge</span>
+                <span class="time">2026-12-16 20:30</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://cdn.arstechnica.net/wp-content/uploads/2023/01/OLED-EVO_01-500x500.jpg" alt="LG TV firmware suggests performance tuned for reviews site, not real-life content" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -125,39 +154,12 @@
             </div>
         </div>
 <div class="story">
-            
+            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Europe Votes To Develop Independent Astronaut Program" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
-                <span class="fa fa-fw fa-laptop"></span>
-                <span class="title"><a href="https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027" target="_blank">Sky blue is the future of LG’s RGB LED TVs</a></span>
-                <span class="feed">The Verge</span>
-                <span class="time">2026-12-16 01:00</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-laptop"></span>
-                <span class="title"><a href="https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free" target="_blank">Gemini’s computer use is now free on Mac</a></span>
-                <span class="feed">The Verge</span>
-                <span class="time">2026-12-15 21:45</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-microchip"></span>
-                <span class="title"><a href="https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/" target="_blank">Nvidia is latest to challenge Jev with its first open weight decision model</a></span>
-                <span class="feed">TechCrunch</span>
-                <span class="time">2026-12-15 21:34</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-laptop"></span>
-                <span class="title"><a href="https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal" target="_blank">The New York Times reaches AI licensing deal with Google</a></span>
-                <span class="feed">The Verge</span>
-                <span class="time">2026-12-15 21:09</span>
+                <span class="fa fa-fw fa-comments"></span>
+                <span class="title"><a href="https://science.slashdot.org/story/26/12/15/212233/europe-votes-to-develop-independent-astronaut-program?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Europe Votes To Develop Independent Astronaut Program</a></span>
+                <span class="feed">Slashdot</span>
+                
             </div>
         </div>
 </div>
@@ -172,6 +174,24 @@
                 <span class="title"><a href="https://annas-archive.gl/" target="_blank">The End of Anna&#x27;s Archive</a></span>
                 <span class="feed">Hacker News</span>
                 <span class="time">2026-12-16 18:58</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-github"></span>
+                <span class="title"><a href="https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/" target="_blank">How to use evals to make GitHub Copilot more effective</a></span>
+                <span class="feed">The GitHub Blog</span>
+                <span class="time">2026-12-16 17:31</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://www.omgubuntu.co.uk/wp-content/uploads/2026/11/polo-wayland-compository-for-mate-desktop-406x232.avif" alt="Polo, a Wayland compositor for MATE, moves to the official GitHub" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-ubuntu"></span>
+                <span class="title"><a href="https://www.omgubuntu.co.uk/2026/12/polo-mate-wayland-compositor-official-github" target="_blank">Polo, a Wayland compositor for MATE, moves to the official GitHub</a></span>
+                <span class="feed">OMG! Ubuntu</span>
+                <span class="time">2026-12-16 17:16</span>
             </div>
         </div>
 <div class="story">
@@ -199,24 +219,6 @@
                 <span class="title"><a href="https://dev.to/izgorodin/how-are-you-actually-reviewing-ai-generated-code-for-architectural-correctness-2b7h" target="_blank">How are you actually reviewing AI-generated code for architectural correctness?</a></span>
                 <span class="feed">DEV Community</span>
                 <span class="time">2026-12-16 09:57</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-ubuntu"></span>
-                <span class="title"><a href="https://ubuntu.com//blog/ubuntu-summit-26-10-is-a-wrap-heres-to-27-04" target="_blank">Ubuntu Summit 26.10 is a wrap. Here&amp;#8217;s to 27.04!</a></span>
-                <span class="feed">Ubuntu blog</span>
-                <span class="time">2026-12-16 09:56</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-ubuntu"></span>
-                <span class="title"><a href="https://feed.itsfoss.com/link/24361/17571011/rubyos" target="_blank">This New OS Isn&#x27;t Based on Linux, and You Can Try It in Your Browser</a></span>
-                <span class="feed">It's FOSS</span>
-                <span class="time">2026-12-16 09:34</span>
             </div>
         </div>
 </div>
@@ -248,6 +250,24 @@
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
 <div class="story">
+            <img src="https://gizmodo.com/app/uploads/2026/12/Paradise_S2_Xavier-1280x853.jpg" alt="‘Paradise’ Season 3 Reveals a Few Hints and a Return Date" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/paradise-season-3-reveals-a-few-hints-and-a-return-date-2000853675" target="_blank">‘Paradise’ Season 3 Reveals a Few Hints and a Return Date</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2026-12-16 23:00</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://lifehacker.com/imagery/articles/01MA0EM7SPTQV4EKVG8FEXK1QD/hero-image.png" alt="These Hisense QLED TVs Are up to 50% Off at Best Buy Right Now" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-life-ring"></span>
+                <span class="title"><a href="https://lifehacker.com/ad/tech/hisense-tvs-best-buy-deal-december-2026?utm_medium=RSS" target="_blank">These Hisense QLED TVs Are up to 50% Off at Best Buy Right Now</a></span>
+                <span class="feed">Lifehacker</span>
+                <span class="time">2026-12-16 22:40</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/futureport-82-gta-for-people-who-just-want-the-chill-vibes-o.jpg?fit=1200%2C693&amp;quality=89&amp;ssl=1" alt="Futureport &#x27;82: GTA for people who just want the chill vibes of 1980s EPCOT" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-arrow-right"></span>
@@ -265,20 +285,20 @@
                 <span class="time">2026-12-16 19:30</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://gizmodo.com/app/uploads/2026/12/dram-memory-1280x853.jpg" alt="The End May Be in Sight for the Memory Chip Crunch, Report Says" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-computer"></span>
-                <span class="title"><a href="https://gizmodo.com/the-end-may-be-in-sight-for-the-memory-chip-crunch-report-says-2000852792" target="_blank">The End May Be in Sight for the Memory Chip Crunch, Report Says</a></span>
-                <span class="feed">Gizmodo</span>
-                <span class="time">2026-12-15 22:22</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
 <h2 class="section-header">Daily Comics</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://www.questionablecontent.net/comics/5984.png" alt="DIRECTEMBER: that&#x27;s a Moray" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-music"></span>
+                <span class="title"><a href="https://questionablecontent.net/view.php?comic=5984" target="_blank">DIRECTEMBER: that&#x27;s a Moray</a></span>
+                <span class="feed">QC RSS v2</span>
+                <span class="time">2026-12-16 22:34</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://www.smbc-comics.com/comics/1797388294-20261216.webp" alt="Saturday Morning Breakfast Cereal - Hook" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -311,8 +331,8 @@
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 26 | Last 24h: 37 | Total Sources: 41 | With Images: 274 |
-        Last Updated: 19:48 UTC
+        Displayed: 28 | Last 24h: 39 | Total Sources: 41 | With Images: 271 |
+        Last Updated: 01:11 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
