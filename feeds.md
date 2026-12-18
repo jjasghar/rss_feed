@@ -1,38 +1,35 @@
-<!-- Processing 54 RSS feeds at 2026-12-18 03:00:44 UTC -->
+<!-- Processing 54 RSS feeds at 2026-12-18 10:08:56 UTC -->
+<!-- Processing: Saturday Morning Breakfast Cereal -->
 <!-- Processing: Poorly Drawn Lines -->
+<!-- Processing: Garfield -->
 <!-- Processing: Dilbert -->
-<!-- Processing: Cyanide & Happiness -->
-<!-- Processing: Questionable Content -->
-<!-- Processing: CNN Top Stories -->
-<!-- Processing: CNN Breaking News -->
-<!-- Processing: BBC Breaking News -->
+<!-- Processing: Girl Genius -->
 <!-- Processing: Al Jazeera Breaking News -->
 <!-- Processing: NPR News -->
-<!-- Processing: CBC News -->
-<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
-<!-- Processing: Reuters World News -->
 <!-- Processing: Associated Press Breaking -->
+<!-- Processing: NBC News Breaking -->
+<!-- Processing: Guardian World News -->
 <!-- Processing: TechCrunch -->
-<!-- Processing: The Verge -->
 <!-- Processing: Ars Technica -->
-<!-- Processing: Slashdot -->
+<!-- Processing: WIRED -->
+<!-- Processing: Lobsters Python -->
 <!-- Processing: Hacker News -->
 <!-- Processing: StackOverflow Blog -->
 <!-- Processing: Phoronix Linux News -->
 <!-- Processing: OMG! Ubuntu -->
+<!-- Processing: Linux.com -->
 <!-- Processing: Red Hat Blog -->
-<!-- Processing: Ubuntu Blog -->
-<!-- Processing: Martin Fowler -->
-<!-- Processing: Coding Horror -->
+<!-- Processing: GitHub Blog -->
+<!-- Processing: DZone -->
 <!-- Processing: The Pragmatic Engineer -->
-<!-- Processing: Gizmodo -->
+<!-- Processing: Lifehacker -->
 <!-- Processing: Kotaku -->
 <!-- Processing: Krebs on Security -->
 <!-- Processing: Schneier on Security -->
-<!-- Generated 12 new posts out of 29 feeds processed -->
+<!-- Generated 9 new posts out of 27 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">Morning Brew News</h1>
-    <div class="newspaper-date">Friday, December 18, 2026 - 03:00 UTC</div>
+    <h1 class="newspaper-title">The Byte Beacon</h1>
+    <div class="newspaper-date">Friday, December 18, 2026 - 10:09 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -51,10 +48,37 @@
 <div class="story">
             
             <div class="story-content">
+                <span class="fa fa-fw fa-radio"></span>
+                <span class="title"><a href="https://www.npr.org/2026/12/18/g-s1-159716/news-quiz-hilton-talarico-timberlake-uncrustables-bucket" target="_blank">Lobster salads, famous Justins and a bucket — it&#x27;s 2026&#x27;s last news quiz!</a></span>
+                <span class="feed">NPR Topics: News</span>
+                <span class="time">2026-12-18 10:00</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-globe"></span>
+                <span class="title"><a href="https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs?traffic_source=rss" target="_blank">India mine blast exposes safety lapses as death toll climbs</a></span>
+                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
+                <span class="time">2026-12-18 09:45</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
                 <span class="fa fa-fw fa-globe"></span>
                 <span class="title"><a href="https://www.aljazeera.com/video/newsfeed/2026/12/18/rescue-teams-search-for-survivors-after-deadly-landslide-in-peru?traffic_source=rss" target="_blank">Rescue teams search for survivors after deadly landslide in Peru</a></span>
                 <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
                 <span class="time">2026-12-18 02:33</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/THumb_2-svw1ve.jpg" alt="Congress overrides Trump’s veto of Epstein files bill" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-broadcast-tower"></span>
+                <span class="title"><a href="https://www.nbcnews.com/nightly-news/video/congress-overrides-trump-s-veto-of-epstein-files-bill-275497029511" target="_blank">Congress overrides Trump’s veto of Epstein files bill</a></span>
+                <span class="feed">NBC News Top Stories</span>
+                <span class="time">2026-12-18 02:06</span>
             </div>
         </div>
 <div class="story">
@@ -67,39 +91,12 @@
             </div>
         </div>
 <div class="story">
-            <img src="https://s.abcnews.com/images/US/liang-ht-jt-261202_1796233948467_hpMain_4x3t_384.jpg" alt="1 suspect in fatal NYC subway beating of chef to be released from custody" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            
             <div class="story-content">
-                <span class="fa fa-fw fa-tv"></span>
-                <span class="title"><a href="https://abcnews.com/US/15-year-suspect-fatal-nyc-subway-beating-chef/story?id=139001915" target="_blank">1 suspect in fatal NYC subway beating of chef to be released from custody</a></span>
-                <span class="feed">ABC News: Top Stories</span>
-                <span class="time">2026-12-17 21:20</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://e3.365dm.com/26/12/1920x1080/skynews-west-bank-kfar-roeim_7436095.jpg?20261217212824" alt="Israel approves new West Bank settler plans - but orders illegal homes evacuation" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-satellite"></span>
-                <span class="title"><a href="https://news.sky.com/story/israel-approves-new-west-bank-settler-plans-but-also-orders-illegal-homes-evacuation-13625105" target="_blank">Israel approves new West Bank settler plans - but orders illegal homes evacuation</a></span>
-                <span class="feed">World News - Breaking international news and headlines | Sky News</span>
-                <span class="time">2026-12-17 21:20</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg" alt="House of Lords to be scrapped in Burnham&#x27;s 10-year plan as Palace seeks assurances on details" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-flag"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss" target="_blank">House of Lords to be scrapped in Burnham&#x27;s 10-year plan as Palace seeks assurances on details</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-17 20:47</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797535063062_nbc_spec_congress_overrides_trump_261217_S3_1920x1080-q5k1ji.jpg" alt="Senate and House override Trump&#x27;s veto of Epstein files bill" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-broadcast-tower"></span>
-                <span class="title"><a href="https://www.nbcnews.com/video/senate-and-house-override-trump-s-veto-of-epstein-files-bill-275463237714" target="_blank">Senate and House override Trump&#x27;s veto of Epstein files bill</a></span>
-                <span class="feed">NBC News Top Stories</span>
-                <span class="time">2026-12-17 19:17</span>
+                <span class="fa fa-fw fa-shield"></span>
+                <span class="title"><a href="https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump" target="_blank">Egypt to train new police force in Gaza after deal with Trump’s Board of Peace</a></span>
+                <span class="feed">World news | The Guardian</span>
+                <span class="time">2026-12-17 21:58</span>
             </div>
         </div>
 </div>
@@ -107,6 +104,15 @@
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">Technology</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://media.wired.com/photos/6b2401b9a24b2adfd642360e/master/pass/20260515-xcimer-006-scaled.jpg" alt="A Fusion Company Put Its Power Plant Design Through Peer Review" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-bolt"></span>
+                <span class="title"><a href="https://www.wired.com/story/fusion-startup-xcimer-energy-uses-lasers-to-create-power/" target="_blank">A Fusion Company Put Its Power Plant Design Through Peer Review</a></span>
+                <span class="feed">WIRED</span>
+                <span class="time">2026-12-18 10:00</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -152,20 +158,29 @@
                 <span class="time">2026-12-17 21:45</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://media.wired.com/photos/6b232b6a4bda9929262c4715/master/pass/Uncanny-Valley-Podcast-Lutnick-G20-Politics.jpg" alt="Why Do Feds Care About AI Researchers’ Sex Lives?" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-bolt"></span>
-                <span class="title"><a href="https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/" target="_blank">Why Do Feds Care About AI Researchers’ Sex Lives?</a></span>
-                <span class="feed">WIRED</span>
-                <span class="time">2026-12-17 21:19</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">Development</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-stack-overflow"></span>
+                <span class="title"><a href="https://stackoverflow.blog/2026/12/18/harnessing-the-cache/" target="_blank">Harnessing the cache to make your favorite AI faster</a></span>
+                <span class="feed">Stack Overflow Blog</span>
+                <span class="time">2026-12-18 08:40</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-y"></span>
+                <span class="title"><a href="https://meet.hn" target="_blank">The Hacker News community in your city</a></span>
+                <span class="feed">Hacker News</span>
+                <span class="time">2026-12-18 04:55</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -187,37 +202,19 @@
 <div class="story">
             
             <div class="story-content">
-                <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/news/Slim-Bootloader-26.06" target="_blank">Intel Releases Slim Bootloader 26.06 With New Platform Support &amp; Capabilities</a></span>
-                <span class="feed">Phoronix</span>
-                <span class="time">2026-12-17 21:13</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://res.infoq.com/news/2026/12/google-ml-kit-decisions-alpha/en/headerimage/google-adk-java-1-0-1797533089586.jpeg" alt="Google ML Kit Decisions API Brings Fast Text- and Image-based Decisions to Android" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-info-circle"></span>
-                <span class="title"><a href="https://www.infoq.com/news/2026/12/google-ml-kit-decisions-alpha/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">Google ML Kit Decisions API Brings Fast Text- and Image-based Decisions to Android</a></span>
-                <span class="feed">InfoQ</span>
-                <span class="time">2026-12-17 19:00</span>
+                <span class="fa fa-fw fa-github"></span>
+                <span class="title"><a href="https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/" target="_blank">How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day</a></span>
+                <span class="feed">The GitHub Blog</span>
+                <span class="time">2026-12-17 23:34</span>
             </div>
         </div>
 <div class="story">
             
             <div class="story-content">
-                <span class="fa fa-fw fa-y"></span>
-                <span class="title"><a href="https://mistral.ai/news/mistral-5/" target="_blank">Mistral 5 Nano and Flash</a></span>
-                <span class="feed">Hacker News</span>
-                <span class="time">2026-12-17 18:33</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://substackcdn.com/image/fetch/$s_!LdJM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fea9485d9-05a9-42ae-a412-d5a21e36b82a_1844x930.png" alt="The Pulse: Why did Outlook Email go down for 24 hours?" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-wrench"></span>
-                <span class="title"><a href="https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go" target="_blank">The Pulse: Why did Outlook Email go down for 24 hours?</a></span>
-                <span class="feed">The Pragmatic Engineer</span>
-                <span class="time">2026-12-17 18:23</span>
+                <span class="fa fa-fw fa-linux"></span>
+                <span class="title"><a href="https://www.phoronix.com/news/Slim-Bootloader-26.06" target="_blank">Intel Releases Slim Bootloader 26.06 With New Platform Support &amp; Capabilities</a></span>
+                <span class="feed">Phoronix</span>
+                <span class="time">2026-12-17 21:13</span>
             </div>
         </div>
 </div>
@@ -258,6 +255,15 @@
             </div>
         </div>
 <div class="story">
+            <img src="https://lifehacker.com/imagery/articles/01K6182WX6ZDMX6P1Y4STAJQJ2/hero-image.jpg" alt="Lifehacker Deals Live Blog: The Best Tech Sales, All in One Place" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-life-ring"></span>
+                <span class="title"><a href="https://lifehacker.com/lifehacker-deals-live-blog?utm_medium=RSS" target="_blank">Lifehacker Deals Live Blog: The Best Tech Sales, All in One Place</a></span>
+                <span class="feed">Lifehacker</span>
+                <span class="time">2026-12-17 23:25</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://kotaku.com/app/uploads/2026/09/Fortunesweavegun-1280x720.jpg" alt="Oh No, After 70 Hours I Think I Have To Start Fire Emblem: Fortune’s Weave Over" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-gamepad"></span>
@@ -282,15 +288,6 @@
                 <span class="title"><a href="https://kotaku.com/injustice-3-characters-release-date-roster-trailer-game-awards-2001010350" target="_blank">Everything We Know About Injustice 3</a></span>
                 <span class="feed">Kotaku</span>
                 <span class="time">2026-12-17 19:20</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://gizmodo.com/app/uploads/2026/12/Play_House-1280x853.jpg" alt="The ‘Play House’ Trailer Opens a Pandora’s Box of Cursed VHS Tapes" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-computer"></span>
-                <span class="title"><a href="https://gizmodo.com/the-play-house-trailer-opens-a-pandoras-box-of-cursed-vhs-tapes-2000853876" target="_blank">The ‘Play House’ Trailer Opens a Pandora’s Box of Cursed VHS Tapes</a></span>
-                <span class="feed">Gizmodo</span>
-                <span class="time">2026-12-17 18:30</span>
             </div>
         </div>
 </div>
@@ -321,8 +318,8 @@
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 27 | Last 24h: 47 | Total Sources: 41 | With Images: 273 |
-        Last Updated: 03:00 UTC
+        Displayed: 27 | Last 24h: 52 | Total Sources: 41 | With Images: 269 |
+        Last Updated: 10:09 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
