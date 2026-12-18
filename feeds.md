@@ -1,39 +1,36 @@
-<!-- Processing 54 RSS feeds at 2026-12-18 16:31:24 UTC -->
-<!-- Processing: XKCD -->
-<!-- Processing: Penny Arcade -->
+<!-- Processing 54 RSS feeds at 2026-12-18 20:52:22 UTC -->
 <!-- Processing: Poorly Drawn Lines -->
 <!-- Processing: Dilbert -->
+<!-- Processing: Cyanide & Happiness -->
 <!-- Processing: Questionable Content -->
-<!-- Processing: BBC World News -->
 <!-- Processing: Al Jazeera Breaking News -->
 <!-- Processing: NPR News -->
-<!-- Processing: CBC News -->
-<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
-<!-- Processing: Reuters World News -->
+<!-- Processing: Reuters Top News -->
 <!-- Processing: ABC News Breaking -->
 <!-- Processing: NBC News Breaking -->
-<!-- Processing: Sky News World -->
+<!-- Processing: TechCrunch -->
+<!-- Processing: The Verge -->
 <!-- Processing: Ars Technica -->
 <!-- Processing: O'Reilly Radar -->
 <!-- Processing: WIRED -->
 <!-- Processing: Slashdot -->
-<!-- Processing: Dev.to -->
+<!-- Processing: Lobsters Python -->
+<!-- Processing: Hacker News -->
 <!-- Processing: Phoronix Linux News -->
+<!-- Processing: It's FOSS -->
 <!-- Processing: OMG! Ubuntu -->
+<!-- Processing: DistroWatch -->
+<!-- Processing: Linux.com -->
 <!-- Processing: Red Hat Blog -->
 <!-- Processing: Ubuntu Blog -->
 <!-- Processing: GitLab Blog -->
-<!-- Processing: Coding Horror -->
-<!-- Processing: The Pragmatic Engineer -->
 <!-- Processing: Lifehacker -->
 <!-- Processing: Gizmodo -->
 <!-- Processing: Kotaku -->
-<!-- Processing: Boing Boing -->
-<!-- Processing: Krebs on Security -->
-<!-- Generated 19 new posts out of 30 feeds processed -->
+<!-- Generated 16 new posts out of 28 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">Digital Dispatch</h1>
-    <div class="newspaper-date">Friday, December 18, 2026 - 16:31 UTC</div>
+    <h1 class="newspaper-title">Feed Forward Times</h1>
+    <div class="newspaper-date">Friday, December 18, 2026 - 20:52 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -49,6 +46,24 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://s.abcnews.com/images/Live/abc_news_live-abc-ml-250210_1739199021469_hpMain_4x3t_384.jpg" alt="LIVE:  Luigi Mangione&#x27;s sentencing hearing: ABC News Live" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-tv"></span>
+                <span class="title"><a href="https://abcnews.com/video/41463246/" target="_blank">LIVE:  Luigi Mangione&#x27;s sentencing hearing: ABC News Live</a></span>
+                <span class="feed">ABC News: Top Stories</span>
+                <span class="time">2026-12-18 20:47</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-globe"></span>
+                <span class="title"><a href="https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss" target="_blank">How tricky will it be to scrap the House of Lords?</a></span>
+                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
+                <span class="time">2026-12-18 20:08</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -85,29 +100,38 @@
                 <span class="time">2026-12-18 15:38</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg" alt="Ukraine strikes Russian bridge to Crimea, Russia says" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-earth-americas"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss" target="_blank">Ukraine strikes Russian bridge to Crimea, Russia says</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-18 15:16</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/12/18/g-s1-159716/news-quiz-hilton-talarico-timberlake-uncrustables-bucket" target="_blank">Lobster salads, famous Justins and a bucket — it&#x27;s 2026&#x27;s last news quiz!</a></span>
-                <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-12-18 10:00</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">Technology</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-500x500.jpg" alt="State Department takes systems offline amid cybersecurity investigation" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-cog"></span>
+                <span class="title"><a href="https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/" target="_blank">State Department takes systems offline amid cybersecurity investigation</a></span>
+                <span class="feed">Ars Technica</span>
+                <span class="time">2026-12-18 20:48</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-microchip"></span>
+                <span class="title"><a href="https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/" target="_blank">Anthropic wants to pace AI development. Wall Street is betting on acceleration.</a></span>
+                <span class="feed">TechCrunch</span>
+                <span class="time">2026-12-18 20:48</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-laptop"></span>
+                <span class="title"><a href="https://www.theverge.com/games/1059335/vampire-survivors-party-poncle" target="_blank">Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday</a></span>
+                <span class="feed">The Verge</span>
+                <span class="time">2026-12-18 19:01</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://media.wired.com/photos/6b24834a4d7c4c8e68ef2f4f/master/pass/Backchannel-Chips-Lutnick-Business-2309636392.jpg" alt="A Kill Switch for AI Chips Is a Security Nightmare" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -135,38 +159,29 @@
                 <span class="time">2026-12-18 10:00</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-laptop"></span>
-                <span class="title"><a href="https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law" target="_blank">Meta’s massive AI data center is putting Congress’ new permitting law to the test</a></span>
-                <span class="feed">The Verge</span>
-                <span class="time">2026-12-18 02:01</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-microchip"></span>
-                <span class="title"><a href="https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/" target="_blank">Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it</a></span>
-                <span class="feed">TechCrunch</span>
-                <span class="time">2026-12-18 01:32</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-laptop"></span>
-                <span class="title"><a href="https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble" target="_blank">Dreame drops out of CES 2027 amid signs of financial trouble</a></span>
-                <span class="feed">The Verge</span>
-                <span class="time">2026-12-17 23:05</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">Development</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-linux"></span>
+                <span class="title"><a href="https://www.phoronix.com/news/Ubuntu-27.04-Default-GCC-16" target="_blank">GCC 16 To Serve As The Default Compiler In Ubuntu 27.04</a></span>
+                <span class="feed">Phoronix</span>
+                <span class="time">2026-12-18 19:00</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-y"></span>
+                <span class="title"><a href="https://project-elyx.github.io/ATor/" target="_blank">Anna&#x27;s Archive Torrent Swarm Triage</a></span>
+                <span class="feed">Hacker News</span>
+                <span class="time">2026-12-18 18:06</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -186,6 +201,15 @@
             </div>
         </div>
 <div class="story">
+            <img src="https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2026/12/mint-new.webp?resize=406%2C232&amp;ssl=1" alt="Linux Mint 27 released, this is what’s new" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-ubuntu"></span>
+                <span class="title"><a href="https://www.omgubuntu.co.uk/2026/12/linux-mint-27-new-features" target="_blank">Linux Mint 27 released, this is what’s new</a></span>
+                <span class="feed">OMG! Ubuntu</span>
+                <span class="time">2026-12-18 15:33</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2026/12/mint-new.webp?resize=406%2C232&amp;ssl=1" alt="Linux Mint 27 released with brand new apps" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-ubuntu"></span>
@@ -194,38 +218,38 @@
                 <span class="time">2026-12-18 15:33</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-stack-overflow"></span>
-                <span class="title"><a href="https://stackoverflow.blog/2026/12/18/harnessing-the-cache/" target="_blank">Harnessing the cache to make your favorite AI faster</a></span>
-                <span class="feed">Stack Overflow Blog</span>
-                <span class="time">2026-12-18 08:40</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-y"></span>
-                <span class="title"><a href="https://meet.hn" target="_blank">The Hacker News community in your city</a></span>
-                <span class="feed">Hacker News</span>
-                <span class="time">2026-12-18 04:55</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/news/Intel-Xe3-Subgroup-32" target="_blank">Intel Xe3 Graphics On Linux See Up To +12.6% Performance From One Line Of Code</a></span>
-                <span class="feed">Phoronix</span>
-                <span class="time">2026-12-18 01:56</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://lifehacker.com/imagery/articles/01MA4TCCDJMF7XMFHDYHJPTZ2Z/hero-image.jpg" alt="That &#x27;Health Age&#x27; Score Is Really Just Vanity Points" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-life-ring"></span>
+                <span class="title"><a href="https://lifehacker.com/health/what-that-health-age-score-actually-means?utm_medium=RSS" target="_blank">That &#x27;Health Age&#x27; Score Is Really Just Vanity Points</a></span>
+                <span class="feed">Lifehacker</span>
+                <span class="time">2026-12-18 20:30</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://gizmodo.com/app/uploads/2026/12/Genevieve-Bujold-Earthquake-1280x853.jpg" alt="Geneviève Bujold, Star of David Cronenberg’s ‘Dead Ringers,’ Has Died" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/genevieve-bujold-star-of-david-cronenbergs-dead-ringers-has-died-2000854372" target="_blank">Geneviève Bujold, Star of David Cronenberg’s ‘Dead Ringers,’ Has Died</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2026-12-18 20:15</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://kotaku.com/app/uploads/2026/12/Dirty-ps5-1280x720.jpg" alt="Sony Tests Very Dirty PS5 Consoles Because It Knows You Never Dust Back There" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://kotaku.com/sony-tests-very-dirty-ps5-consoles-because-it-knows-you-never-dust-back-there-2001010822" target="_blank">Sony Tests Very Dirty PS5 Consoles Because It Knows You Never Dust Back There</a></span>
+                <span class="feed">Kotaku</span>
+                <span class="time">2026-12-18 20:00</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://gizmodo.com/app/uploads/2026/12/rare-shark-species-youtube-video-1280x853.jpeg" alt="For 120 Years, No Scientist Had Ever Seen This Shark Alive. Then One Checked YouTube" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -251,33 +275,6 @@
                 <span class="title"><a href="https://boingboing.net/2026/12/18/become-a-polyglot-or-just-more-interesting-at-parties-for-28.html" target="_blank">Become a polyglot (or just more interesting at parties) for $28</a></span>
                 <span class="feed">Boing Boing</span>
                 <span class="time">2026-12-18 16:00</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://lifehacker.com/imagery/articles/01MA3XA81BA26XTSGGE10JC0KG/hero-image.jpg" alt="10 Hacks Every Todoist User Should Know" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-life-ring"></span>
-                <span class="title"><a href="https://lifehacker.com/tech/10-hacks-every-todoist-user-should-know?utm_medium=RSS" target="_blank">10 Hacks Every Todoist User Should Know</a></span>
-                <span class="feed">Lifehacker</span>
-                <span class="time">2026-12-18 16:00</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://kotaku.com/app/uploads/2026/07/doomsday-1280x744.jpg" alt="13 Avengers: Doomsday Spoilers For Those Who Don’t Want To See It" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://kotaku.com/avengers-doomsday-spoilers-deaths-doctor-doom-tony-stark-iron-man-variant-2001010457" target="_blank">13 Avengers: Doomsday Spoilers For Those Who Don’t Want To See It</a></span>
-                <span class="feed">Kotaku</span>
-                <span class="time">2026-12-18 02:14</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://gizmodo.com/app/uploads/2026/12/data-center-1280x853.jpg" alt="Grid Operator Warns If Power Outages Hit, Data Centers Will Get Their Lights Turned Off" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-computer"></span>
-                <span class="title"><a href="https://gizmodo.com/grid-operator-warns-if-power-outages-hit-data-centers-will-get-their-lights-turned-off-2000854013" target="_blank">Grid Operator Warns If Power Outages Hit, Data Centers Will Get Their Lights Turned Off</a></span>
-                <span class="feed">Gizmodo</span>
-                <span class="time">2026-12-18 01:59</span>
             </div>
         </div>
 </div>
@@ -308,8 +305,8 @@
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 26 | Last 24h: 56 | Total Sources: 41 | With Images: 271 |
-        Last Updated: 16:31 UTC
+        Displayed: 26 | Last 24h: 58 | Total Sources: 41 | With Images: 271 |
+        Last Updated: 20:52 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
