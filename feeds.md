@@ -1,38 +1,38 @@
-<!-- Processing 54 RSS feeds at 2026-12-17 23:14:17 UTC -->
-<!-- Processing: XKCD -->
-<!-- Processing: Saturday Morning Breakfast Cereal -->
-<!-- Processing: Penny Arcade -->
+<!-- Processing 54 RSS feeds at 2026-12-18 03:00:44 UTC -->
 <!-- Processing: Poorly Drawn Lines -->
-<!-- Processing: Garfield -->
-<!-- Processing: Girl Genius -->
-<!-- Processing: Dinosaur Comics -->
+<!-- Processing: Dilbert -->
+<!-- Processing: Cyanide & Happiness -->
+<!-- Processing: Questionable Content -->
+<!-- Processing: CNN Top Stories -->
+<!-- Processing: CNN Breaking News -->
 <!-- Processing: BBC Breaking News -->
+<!-- Processing: Al Jazeera Breaking News -->
 <!-- Processing: NPR News -->
-<!-- Processing: Reuters Top News -->
-<!-- Processing: ABC News Breaking -->
-<!-- Processing: NBC News Breaking -->
-<!-- Processing: Sky News World -->
+<!-- Processing: CBC News -->
+<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
+<!-- Processing: Reuters World News -->
+<!-- Processing: Associated Press Breaking -->
 <!-- Processing: TechCrunch -->
 <!-- Processing: The Verge -->
 <!-- Processing: Ars Technica -->
-<!-- Processing: O'Reilly Radar -->
-<!-- Processing: WIRED -->
-<!-- Processing: Lobsters Python -->
+<!-- Processing: Slashdot -->
+<!-- Processing: Hacker News -->
 <!-- Processing: StackOverflow Blog -->
 <!-- Processing: Phoronix Linux News -->
-<!-- Processing: It's FOSS -->
 <!-- Processing: OMG! Ubuntu -->
-<!-- Processing: DistroWatch -->
 <!-- Processing: Red Hat Blog -->
-<!-- Processing: GitHub Blog -->
-<!-- Processing: GitLab Blog -->
+<!-- Processing: Ubuntu Blog -->
 <!-- Processing: Martin Fowler -->
-<!-- Processing: Lifehacker -->
+<!-- Processing: Coding Horror -->
+<!-- Processing: The Pragmatic Engineer -->
+<!-- Processing: Gizmodo -->
 <!-- Processing: Kotaku -->
-<!-- Generated 16 new posts out of 30 feeds processed -->
+<!-- Processing: Krebs on Security -->
+<!-- Processing: Schneier on Security -->
+<!-- Generated 12 new posts out of 29 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">Digital Dispatch</h1>
-    <div class="newspaper-date">Thursday, December 17, 2026 - 23:14 UTC</div>
+    <h1 class="newspaper-title">Morning Brew News</h1>
+    <div class="newspaper-date">Friday, December 18, 2026 - 03:00 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -48,6 +48,15 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-globe"></span>
+                <span class="title"><a href="https://www.aljazeera.com/video/newsfeed/2026/12/18/rescue-teams-search-for-survivors-after-deadly-landslide-in-peru?traffic_source=rss" target="_blank">Rescue teams search for survivors after deadly landslide in Peru</a></span>
+                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
+                <span class="time">2026-12-18 02:33</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -93,20 +102,29 @@
                 <span class="time">2026-12-17 19:17</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency" target="_blank">Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law</a></span>
-                <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-12-17 19:04</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">Technology</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-laptop"></span>
+                <span class="title"><a href="https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law" target="_blank">Meta’s massive AI data center is putting Congress’ new permitting law to the test</a></span>
+                <span class="feed">The Verge</span>
+                <span class="time">2026-12-18 02:01</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-microchip"></span>
+                <span class="title"><a href="https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/" target="_blank">Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it</a></span>
+                <span class="feed">TechCrunch</span>
+                <span class="time">2026-12-18 01:32</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -143,29 +161,29 @@
                 <span class="time">2026-12-17 21:19</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-500x500.jpg" alt="LG announces &quot;AI sidekick&quot; software for its 2027 monitors" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-cog"></span>
-                <span class="title"><a href="https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/" target="_blank">LG announces &quot;AI sidekick&quot; software for its 2027 monitors</a></span>
-                <span class="feed">Ars Technica</span>
-                <span class="time">2026-12-17 19:18</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-laptop"></span>
-                <span class="title"><a href="https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode" target="_blank">GTA VI has made me obsessed with virtual photography</a></span>
-                <span class="feed">The Verge</span>
-                <span class="time">2026-12-17 14:00</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">Development</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-linux"></span>
+                <span class="title"><a href="https://www.phoronix.com/news/Intel-Xe3-Subgroup-32" target="_blank">Intel Xe3 Graphics On Linux See Up To +12.6% Performance From One Line Of Code</a></span>
+                <span class="feed">Phoronix</span>
+                <span class="time">2026-12-18 01:56</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-hat-cowboy"></span>
+                <span class="title"><a href="https://www.redhat.com/en/blog/friday-five-december-18-2026-red-hat" target="_blank">Friday Five — December 18, 2026 | Red Hat</a></span>
+                <span class="feed">Red Hat Blog</span>
+                <span class="time">2026-12-18 00:00</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -185,6 +203,15 @@
             </div>
         </div>
 <div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-y"></span>
+                <span class="title"><a href="https://mistral.ai/news/mistral-5/" target="_blank">Mistral 5 Nano and Flash</a></span>
+                <span class="feed">Hacker News</span>
+                <span class="time">2026-12-17 18:33</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://substackcdn.com/image/fetch/$s_!LdJM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fea9485d9-05a9-42ae-a412-d5a21e36b82a_1844x930.png" alt="The Pulse: Why did Outlook Email go down for 24 hours?" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-wrench"></span>
@@ -193,31 +220,18 @@
                 <span class="time">2026-12-17 18:23</span>
             </div>
         </div>
+</div>
+</div>
+<div class="news-section security-news" id="security">
+<h2 class="section-header">Security</h2>
+<div class="stories-container">
 <div class="story">
             
             <div class="story-content">
-                <span class="fa fa-fw fa-staff-snake"></span>
-                <span class="title"><a href="https://blog.python.org/2026/12/abi3t/" target="_blank">Stable ABI for Free-Threaded Builds</a></span>
-                <span class="feed">Lobsters: python - Python programming</span>
-                <span class="time">2026-12-17 17:13</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2026/12/zorin-OS-contribution-hero.webp?resize=406%2C232&amp;ssl=1" alt="Zorin OS donates over $10k to GNOME and 14 other projects" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-ubuntu"></span>
-                <span class="title"><a href="https://www.omgubuntu.co.uk/2026/12/zorin-os-donates-10k-to-foss" target="_blank">Zorin OS donates over $10k to GNOME and 14 other projects</a></span>
-                <span class="feed">OMG! Ubuntu</span>
-                <span class="time">2026-12-17 17:00</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/news/AMD-GFX1260-LLVM" target="_blank">AMD GFX1260 Appears In LLVM Git For Future AMD APU With Instinct 400 Like Capabilities</a></span>
-                <span class="feed">Phoronix</span>
-                <span class="time">2026-12-17 14:35</span>
+                <span class="fa fa-fw fa-lock"></span>
+                <span class="title"><a href="https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html" target="_blank">New Cryptanalytic Results Against ECC</a></span>
+                <span class="feed">Schneier on Security</span>
+                <span class="time">2026-12-17 12:06</span>
             </div>
         </div>
 </div>
@@ -225,6 +239,24 @@
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://kotaku.com/app/uploads/2026/07/doomsday-1280x744.jpg" alt="13 Avengers: Doomsday Spoilers For Those Who Don’t Want To See It" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://kotaku.com/avengers-doomsday-spoilers-deaths-doctor-doom-tony-stark-iron-man-variant-2001010457" target="_blank">13 Avengers: Doomsday Spoilers For Those Who Don’t Want To See It</a></span>
+                <span class="feed">Kotaku</span>
+                <span class="time">2026-12-18 02:14</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://gizmodo.com/app/uploads/2026/12/data-center-1280x853.jpg" alt="Grid Operator Warns If Power Outages Hit, Data Centers Will Get Their Lights Turned Off" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/grid-operator-warns-if-power-outages-hit-data-centers-will-get-their-lights-turned-off-2000854013" target="_blank">Grid Operator Warns If Power Outages Hit, Data Centers Will Get Their Lights Turned Off</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2026-12-18 01:59</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://kotaku.com/app/uploads/2026/09/Fortunesweavegun-1280x720.jpg" alt="Oh No, After 70 Hours I Think I Have To Start Fire Emblem: Fortune’s Weave Over" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -261,20 +293,20 @@
                 <span class="time">2026-12-17 18:30</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://gizmodo.com/app/uploads/2026/12/BYD-2025-1280x853.jpg" alt="Senate Passes Its Own Version of Chinese Car Ban" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-computer"></span>
-                <span class="title"><a href="https://gizmodo.com/senate-passes-its-own-version-of-chinese-car-ban-2000853689" target="_blank">Senate Passes Its Own Version of Chinese Car Ban</a></span>
-                <span class="feed">Gizmodo</span>
-                <span class="time">2026-12-17 02:10</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
 <h2 class="section-header">Daily Comics</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://www.questionablecontent.net/comics/5985.png" alt="DIRECTEMBER: nice" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-music"></span>
+                <span class="title"><a href="https://questionablecontent.net/view.php?comic=5985" target="_blank">DIRECTEMBER: nice</a></span>
+                <span class="feed">QC RSS v2</span>
+                <span class="time">2026-12-17 22:57</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://www.smbc-comics.com/comics/1797476343-20261217.webp" alt="Saturday Morning Breakfast Cereal - Blush" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -284,22 +316,13 @@
                 <span class="time">2026-12-17 16:20</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://www.penny-arcade.com/news/post/2026/12/17/steaming-waxen-flaxen" target="_blank">Steaming Waxen Flaxen</a></span>
-                <span class="feed">Penny Arcade</span>
-                <span class="time">2026-12-17 01:08</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 25 | Last 24h: 45 | Total Sources: 41 | With Images: 274 |
-        Last Updated: 23:14 UTC
+        Displayed: 27 | Last 24h: 47 | Total Sources: 41 | With Images: 273 |
+        Last Updated: 03:00 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
