@@ -1,36 +1,35 @@
-<!-- Processing 54 RSS feeds at 2026-12-18 20:52:22 UTC -->
+<!-- Processing 54 RSS feeds at 2026-12-18 23:58:23 UTC -->
+<!-- Processing: Saturday Morning Breakfast Cereal -->
 <!-- Processing: Poorly Drawn Lines -->
-<!-- Processing: Dilbert -->
 <!-- Processing: Cyanide & Happiness -->
-<!-- Processing: Questionable Content -->
+<!-- Processing: CNN Top Stories -->
+<!-- Processing: CNN Breaking News -->
+<!-- Processing: BBC World News -->
+<!-- Processing: BBC Breaking News -->
 <!-- Processing: Al Jazeera Breaking News -->
-<!-- Processing: NPR News -->
-<!-- Processing: Reuters Top News -->
+<!-- Processing: Reuters World News -->
+<!-- Processing: Associated Press Breaking -->
 <!-- Processing: ABC News Breaking -->
-<!-- Processing: NBC News Breaking -->
-<!-- Processing: TechCrunch -->
-<!-- Processing: The Verge -->
-<!-- Processing: Ars Technica -->
-<!-- Processing: O'Reilly Radar -->
-<!-- Processing: WIRED -->
-<!-- Processing: Slashdot -->
+<!-- Processing: Guardian World News -->
+<!-- Processing: Sky News World -->
 <!-- Processing: Lobsters Python -->
 <!-- Processing: Hacker News -->
+<!-- Processing: StackOverflow Blog -->
 <!-- Processing: Phoronix Linux News -->
-<!-- Processing: It's FOSS -->
-<!-- Processing: OMG! Ubuntu -->
 <!-- Processing: DistroWatch -->
 <!-- Processing: Linux.com -->
-<!-- Processing: Red Hat Blog -->
-<!-- Processing: Ubuntu Blog -->
-<!-- Processing: GitLab Blog -->
+<!-- Processing: InfoQ -->
+<!-- Processing: Coding Horror -->
+<!-- Processing: The Pragmatic Engineer -->
 <!-- Processing: Lifehacker -->
 <!-- Processing: Gizmodo -->
 <!-- Processing: Kotaku -->
-<!-- Generated 16 new posts out of 28 feeds processed -->
+<!-- Processing: Krebs on Security -->
+<!-- Processing: Schneier on Security -->
+<!-- Generated 13 new posts out of 27 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">Feed Forward Times</h1>
-    <div class="newspaper-date">Friday, December 18, 2026 - 20:52 UTC</div>
+    <h1 class="newspaper-title">Morning Brew News</h1>
+    <div class="newspaper-date">Friday, December 18, 2026 - 23:58 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -46,6 +45,33 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-globe"></span>
+                <span class="title"><a href="https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss" target="_blank">Canada’s commitment to international law stops at Palestine</a></span>
+                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
+                <span class="time">2026-12-18 23:55</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg" alt="Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-earth-americas"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss" target="_blank">Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-18 23:54</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://s.abcnews.com/images/US/luigi-crying-rt-jt-261218_1797633529606_hpMain_4x3t_384.jpg" alt="Luigi Mangione sentenced to 35 years for killing of UnitedHealthcare CEO" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-tv"></span>
+                <span class="title"><a href="https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090" target="_blank">Luigi Mangione sentenced to 35 years for killing of UnitedHealthcare CEO</a></span>
+                <span class="feed">ABC News: Top Stories</span>
+                <span class="time">2026-12-18 23:37</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://s.abcnews.com/images/Live/abc_news_live-abc-ml-250210_1739199021469_hpMain_4x3t_384.jpg" alt="LIVE:  Luigi Mangione&#x27;s sentencing hearing: ABC News Live" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -67,37 +93,10 @@
 <div class="story">
             
             <div class="story-content">
-                <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts" target="_blank">Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts</a></span>
-                <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-12-18 15:53</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://e3.365dm.com/26/12/1920x1080/skynews-germany-afd_7436663.jpg?20261218155551" alt="German states back motion which could lead to ban of far-right AfD party" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-satellite"></span>
-                <span class="title"><a href="https://news.sky.com/story/german-states-back-motion-which-could-lead-to-ban-of-far-right-afd-party-13625362" target="_blank">German states back motion which could lead to ban of far-right AfD party</a></span>
-                <span class="feed">World News - Breaking international news and headlines | Sky News</span>
-                <span class="time">2026-12-18 15:46</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://s.abcnews.com/images/US/richard-allen-ht-gmh-261218_1797606419287_hpMain_4x3t_384.jpg" alt="Convictions in Delphi double murder case overturned by appeals court" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-tv"></span>
-                <span class="title"><a href="https://abcnews.com/US/convictions-delphi-murder-case-overturned-appeals-court/story?id=139037868" target="_blank">Convictions in Delphi double murder case overturned by appeals court</a></span>
-                <span class="feed">ABC News: Top Stories</span>
-                <span class="time">2026-12-18 15:40</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss" target="_blank">Argentine lawmaker tears UK flag during Falklands debate</a></span>
-                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-12-18 15:38</span>
+                <span class="fa fa-fw fa-shield"></span>
+                <span class="title"><a href="https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation" target="_blank">Equatorial Guinea could send man deported by US back to Eritrea, UN warns</a></span>
+                <span class="feed">World news | The Guardian</span>
+                <span class="time">2026-12-18 20:06</span>
             </div>
         </div>
 </div>
@@ -168,6 +167,24 @@
             
             <div class="story-content">
                 <span class="fa fa-fw fa-linux"></span>
+                <span class="title"><a href="https://www.phoronix.com/news/Wine-12.0-rc3-Released" target="_blank">Wine 12.0-rc3 Brings 50 Bug Fixes, Including For A 19 Year Old Bug</a></span>
+                <span class="feed">Phoronix</span>
+                <span class="time">2026-12-18 23:55</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-staff-snake"></span>
+                <span class="title"><a href="https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor" target="_blank">It took me 13 years to build a successor to Excel VBA</a></span>
+                <span class="feed">Lobsters: python - Python programming</span>
+                <span class="time">2026-12-18 21:14</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-linux"></span>
                 <span class="title"><a href="https://www.phoronix.com/news/Ubuntu-27.04-Default-GCC-16" target="_blank">GCC 16 To Serve As The Default Compiler In Ubuntu 27.04</a></span>
                 <span class="feed">Phoronix</span>
                 <span class="time">2026-12-18 19:00</span>
@@ -185,37 +202,33 @@
 <div class="story">
             
             <div class="story-content">
+                <span class="fa fa-fw fa-stack-overflow"></span>
+                <span class="title"><a href="https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/" target="_blank">Prompts aren&#x27;t guardrails: securing AI agents at the API layer</a></span>
+                <span class="feed">Stack Overflow Blog</span>
+                <span class="time">2026-12-18 16:25</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
                 <span class="fa fa-fw fa-code"></span>
                 <span class="title"><a href="https://dev.to/ddxkalin/we-built-48-cache-snapshots-to-save-one-a-tanstack-query-case-study-16o8" target="_blank">We Built 48 Cache Snapshots to Save One: A TanStack Query Case Study</a></span>
                 <span class="feed">DEV Community</span>
                 <span class="time">2026-12-18 16:22</span>
             </div>
         </div>
+</div>
+</div>
+<div class="news-section security-news" id="security">
+<h2 class="section-header">Security</h2>
+<div class="stories-container">
 <div class="story">
             
             <div class="story-content">
-                <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/review/snapdragon-x2-linux-next" target="_blank">Snapdragon X2 Linux Seeing Significant Performance Gains With Upcoming Kernel Patches</a></span>
-                <span class="feed">Phoronix</span>
-                <span class="time">2026-12-18 15:58</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2026/12/mint-new.webp?resize=406%2C232&amp;ssl=1" alt="Linux Mint 27 released, this is what’s new" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-ubuntu"></span>
-                <span class="title"><a href="https://www.omgubuntu.co.uk/2026/12/linux-mint-27-new-features" target="_blank">Linux Mint 27 released, this is what’s new</a></span>
-                <span class="feed">OMG! Ubuntu</span>
-                <span class="time">2026-12-18 15:33</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2026/12/mint-new.webp?resize=406%2C232&amp;ssl=1" alt="Linux Mint 27 released with brand new apps" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-ubuntu"></span>
-                <span class="title"><a href="https://www.omgubuntu.co.uk/2026/12/linux-mint-27-new-features" target="_blank">Linux Mint 27 released with brand new apps</a></span>
-                <span class="feed">OMG! Ubuntu</span>
-                <span class="time">2026-12-18 15:33</span>
+                <span class="fa fa-fw fa-lock"></span>
+                <span class="title"><a href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html" target="_blank">Friday Squid Blogging: Two Hours of Squid</a></span>
+                <span class="feed">Schneier on Security</span>
+                <span class="time">2026-12-18 22:03</span>
             </div>
         </div>
 </div>
@@ -223,6 +236,24 @@
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://gizmodo.com/app/uploads/2025/07/airport-radar-air-traffic-control-1280x853.jpg" alt="Whistleblower Says FAA’s AI Tools Are Making Flying More Dangerous" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/whistleblower-says-faas-ai-tools-are-making-flying-more-dangerous-2000854394" target="_blank">Whistleblower Says FAA’s AI Tools Are Making Flying More Dangerous</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2026-12-18 23:30</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://kotaku.com/app/uploads/2026/08/large-1280x720.jpg" alt="GTA 6′s Rubber-Banding Problem Has Ruined Racing For Me" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://kotaku.com/gta-6s-rubber-banding-problem-has-ruined-racing-for-me-2001010852" target="_blank">GTA 6′s Rubber-Banding Problem Has Ruined Racing For Me</a></span>
+                <span class="feed">Kotaku</span>
+                <span class="time">2026-12-18 23:00</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://lifehacker.com/imagery/articles/01MA4TCCDJMF7XMFHDYHJPTZ2Z/hero-image.jpg" alt="That &#x27;Health Age&#x27; Score Is Really Just Vanity Points" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -259,29 +290,20 @@
                 <span class="time">2026-12-18 16:05</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://kotaku.com/app/uploads/2026/12/scrap00-1280x720.jpg" alt="Scrapscrap Is A Gloriously Compelling Incremental Game About Smashing Up Trash" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://kotaku.com/scrapscrap-pc-game-steam-co-op-incremental-maison-bap-indie-2001010307" target="_blank">Scrapscrap Is A Gloriously Compelling Incremental Game About Smashing Up Trash</a></span>
-                <span class="feed">Kotaku</span>
-                <span class="time">2026-12-18 16:00</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/The-Language-Learner-Lifetime-Subscription-Bundle-ft.-uTalk.jpg?fit=2250%2C1500&amp;quality=89&amp;ssl=1" alt="Become a polyglot (or just more interesting at parties) for $28" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-arrow-right"></span>
-                <span class="title"><a href="https://boingboing.net/2026/12/18/become-a-polyglot-or-just-more-interesting-at-parties-for-28.html" target="_blank">Become a polyglot (or just more interesting at parties) for $28</a></span>
-                <span class="feed">Boing Boing</span>
-                <span class="time">2026-12-18 16:00</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
 <h2 class="section-header">Daily Comics</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://www.smbc-comics.com/comics/1797564336-20261218.webp" alt="Saturday Morning Breakfast Cereal - Ethics" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-smile"></span>
+                <span class="title"><a href="https://www.smbc-comics.com/comic/ethics-10" target="_blank">Saturday Morning Breakfast Cereal - Ethics</a></span>
+                <span class="feed">Saturday Morning Breakfast Cereal</span>
+                <span class="time">2026-12-18 16:20</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -291,22 +313,13 @@
                 <span class="time">2026-12-18 08:01</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://www.questionablecontent.net/comics/5985.png" alt="DIRECTEMBER: nice" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-music"></span>
-                <span class="title"><a href="https://questionablecontent.net/view.php?comic=5985" target="_blank">DIRECTEMBER: nice</a></span>
-                <span class="feed">QC RSS v2</span>
-                <span class="time">2026-12-17 22:57</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 26 | Last 24h: 58 | Total Sources: 41 | With Images: 271 |
-        Last Updated: 20:52 UTC
+        Displayed: 27 | Last 24h: 57 | Total Sources: 41 | With Images: 272 |
+        Last Updated: 23:58 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
