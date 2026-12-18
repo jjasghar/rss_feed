@@ -1,35 +1,39 @@
-<!-- Processing 54 RSS feeds at 2026-12-18 10:08:56 UTC -->
-<!-- Processing: Saturday Morning Breakfast Cereal -->
+<!-- Processing 54 RSS feeds at 2026-12-18 16:31:24 UTC -->
+<!-- Processing: XKCD -->
+<!-- Processing: Penny Arcade -->
 <!-- Processing: Poorly Drawn Lines -->
-<!-- Processing: Garfield -->
 <!-- Processing: Dilbert -->
-<!-- Processing: Girl Genius -->
+<!-- Processing: Questionable Content -->
+<!-- Processing: BBC World News -->
 <!-- Processing: Al Jazeera Breaking News -->
 <!-- Processing: NPR News -->
-<!-- Processing: Associated Press Breaking -->
+<!-- Processing: CBC News -->
+<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
+<!-- Processing: Reuters World News -->
+<!-- Processing: ABC News Breaking -->
 <!-- Processing: NBC News Breaking -->
-<!-- Processing: Guardian World News -->
-<!-- Processing: TechCrunch -->
+<!-- Processing: Sky News World -->
 <!-- Processing: Ars Technica -->
+<!-- Processing: O'Reilly Radar -->
 <!-- Processing: WIRED -->
-<!-- Processing: Lobsters Python -->
-<!-- Processing: Hacker News -->
-<!-- Processing: StackOverflow Blog -->
+<!-- Processing: Slashdot -->
+<!-- Processing: Dev.to -->
 <!-- Processing: Phoronix Linux News -->
 <!-- Processing: OMG! Ubuntu -->
-<!-- Processing: Linux.com -->
 <!-- Processing: Red Hat Blog -->
-<!-- Processing: GitHub Blog -->
-<!-- Processing: DZone -->
+<!-- Processing: Ubuntu Blog -->
+<!-- Processing: GitLab Blog -->
+<!-- Processing: Coding Horror -->
 <!-- Processing: The Pragmatic Engineer -->
 <!-- Processing: Lifehacker -->
+<!-- Processing: Gizmodo -->
 <!-- Processing: Kotaku -->
+<!-- Processing: Boing Boing -->
 <!-- Processing: Krebs on Security -->
-<!-- Processing: Schneier on Security -->
-<!-- Generated 9 new posts out of 27 feeds processed -->
+<!-- Generated 19 new posts out of 30 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">The Byte Beacon</h1>
-    <div class="newspaper-date">Friday, December 18, 2026 - 10:09 UTC</div>
+    <h1 class="newspaper-title">Digital Dispatch</h1>
+    <div class="newspaper-date">Friday, December 18, 2026 - 16:31 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -49,54 +53,54 @@
             
             <div class="story-content">
                 <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/12/18/g-s1-159716/news-quiz-hilton-talarico-timberlake-uncrustables-bucket" target="_blank">Lobster salads, famous Justins and a bucket — it&#x27;s 2026&#x27;s last news quiz!</a></span>
+                <span class="title"><a href="https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts" target="_blank">Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts</a></span>
                 <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-12-18 10:00</span>
+                <span class="time">2026-12-18 15:53</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://e3.365dm.com/26/12/1920x1080/skynews-germany-afd_7436663.jpg?20261218155551" alt="German states back motion which could lead to ban of far-right AfD party" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-satellite"></span>
+                <span class="title"><a href="https://news.sky.com/story/german-states-back-motion-which-could-lead-to-ban-of-far-right-afd-party-13625362" target="_blank">German states back motion which could lead to ban of far-right AfD party</a></span>
+                <span class="feed">World News - Breaking international news and headlines | Sky News</span>
+                <span class="time">2026-12-18 15:46</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://s.abcnews.com/images/US/richard-allen-ht-gmh-261218_1797606419287_hpMain_4x3t_384.jpg" alt="Convictions in Delphi double murder case overturned by appeals court" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-tv"></span>
+                <span class="title"><a href="https://abcnews.com/US/convictions-delphi-murder-case-overturned-appeals-court/story?id=139037868" target="_blank">Convictions in Delphi double murder case overturned by appeals court</a></span>
+                <span class="feed">ABC News: Top Stories</span>
+                <span class="time">2026-12-18 15:40</span>
             </div>
         </div>
 <div class="story">
             
             <div class="story-content">
                 <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs?traffic_source=rss" target="_blank">India mine blast exposes safety lapses as death toll climbs</a></span>
+                <span class="title"><a href="https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss" target="_blank">Argentine lawmaker tears UK flag during Falklands debate</a></span>
                 <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-12-18 09:45</span>
+                <span class="time">2026-12-18 15:38</span>
             </div>
         </div>
 <div class="story">
-            
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg" alt="Ukraine strikes Russian bridge to Crimea, Russia says" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
-                <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/video/newsfeed/2026/12/18/rescue-teams-search-for-survivors-after-deadly-landslide-in-peru?traffic_source=rss" target="_blank">Rescue teams search for survivors after deadly landslide in Peru</a></span>
-                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-12-18 02:33</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/THumb_2-svw1ve.jpg" alt="Congress overrides Trump’s veto of Epstein files bill" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-broadcast-tower"></span>
-                <span class="title"><a href="https://www.nbcnews.com/nightly-news/video/congress-overrides-trump-s-veto-of-epstein-files-bill-275497029511" target="_blank">Congress overrides Trump’s veto of Epstein files bill</a></span>
-                <span class="feed">NBC News Top Stories</span>
-                <span class="time">2026-12-18 02:06</span>
+                <span class="fa fa-fw fa-earth-americas"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss" target="_blank">Ukraine strikes Russian bridge to Crimea, Russia says</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-18 15:16</span>
             </div>
         </div>
 <div class="story">
             
             <div class="story-content">
                 <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok" target="_blank">The EU fines TikTok $2 billion over its &#x27;addictive&#x27; design</a></span>
+                <span class="title"><a href="https://www.npr.org/2026/12/18/g-s1-159716/news-quiz-hilton-talarico-timberlake-uncrustables-bucket" target="_blank">Lobster salads, famous Justins and a bucket — it&#x27;s 2026&#x27;s last news quiz!</a></span>
                 <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-12-17 22:09</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-shield"></span>
-                <span class="title"><a href="https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump" target="_blank">Egypt to train new police force in Gaza after deal with Trump’s Board of Peace</a></span>
-                <span class="feed">World news | The Guardian</span>
-                <span class="time">2026-12-17 21:58</span>
+                <span class="time">2026-12-18 10:00</span>
             </div>
         </div>
 </div>
@@ -104,6 +108,24 @@
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">Technology</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://media.wired.com/photos/6b24834a4d7c4c8e68ef2f4f/master/pass/Backchannel-Chips-Lutnick-Business-2309636392.jpg" alt="A Kill Switch for AI Chips Is a Security Nightmare" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-bolt"></span>
+                <span class="title"><a href="https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/" target="_blank">A Kill Switch for AI Chips Is a Security Nightmare</a></span>
+                <span class="feed">WIRED</span>
+                <span class="time">2026-12-18 16:00</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/10/Galaxy-Z8-1-500x500-1792692078.jpg" alt="Smartphones have been two-handed devices for years—wide foldables make it official" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-cog"></span>
+                <span class="title"><a href="https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/" target="_blank">Smartphones have been two-handed devices for years—wide foldables make it official</a></span>
+                <span class="feed">Ars Technica</span>
+                <span class="time">2026-12-18 15:47</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://media.wired.com/photos/6b2401b9a24b2adfd642360e/master/pass/20260515-xcimer-006-scaled.jpg" alt="A Fusion Company Put Its Power Plant Design Through Peer Review" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -140,29 +162,38 @@
                 <span class="time">2026-12-17 23:05</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-microchip"></span>
-                <span class="title"><a href="https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/" target="_blank">Tesla Cybercab crash in Texas comes amid robotaxi expansion</a></span>
-                <span class="feed">TechCrunch</span>
-                <span class="time">2026-12-17 22:55</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-500x500.jpg" alt="OpenAI reportedly delays smart speaker as it mulls potential business use" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-cog"></span>
-                <span class="title"><a href="https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/" target="_blank">OpenAI reportedly delays smart speaker as it mulls potential business use</a></span>
-                <span class="feed">Ars Technica</span>
-                <span class="time">2026-12-17 21:45</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">Development</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-code"></span>
+                <span class="title"><a href="https://dev.to/ddxkalin/we-built-48-cache-snapshots-to-save-one-a-tanstack-query-case-study-16o8" target="_blank">We Built 48 Cache Snapshots to Save One: A TanStack Query Case Study</a></span>
+                <span class="feed">DEV Community</span>
+                <span class="time">2026-12-18 16:22</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-linux"></span>
+                <span class="title"><a href="https://www.phoronix.com/review/snapdragon-x2-linux-next" target="_blank">Snapdragon X2 Linux Seeing Significant Performance Gains With Upcoming Kernel Patches</a></span>
+                <span class="feed">Phoronix</span>
+                <span class="time">2026-12-18 15:58</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2026/12/mint-new.webp?resize=406%2C232&amp;ssl=1" alt="Linux Mint 27 released with brand new apps" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-ubuntu"></span>
+                <span class="title"><a href="https://www.omgubuntu.co.uk/2026/12/linux-mint-27-new-features" target="_blank">Linux Mint 27 released with brand new apps</a></span>
+                <span class="feed">OMG! Ubuntu</span>
+                <span class="time">2026-12-18 15:33</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -190,52 +221,47 @@
                 <span class="time">2026-12-18 01:56</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-hat-cowboy"></span>
-                <span class="title"><a href="https://www.redhat.com/en/blog/friday-five-december-18-2026-red-hat" target="_blank">Friday Five — December 18, 2026 | Red Hat</a></span>
-                <span class="feed">Red Hat Blog</span>
-                <span class="time">2026-12-18 00:00</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-github"></span>
-                <span class="title"><a href="https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/" target="_blank">How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day</a></span>
-                <span class="feed">The GitHub Blog</span>
-                <span class="time">2026-12-17 23:34</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/news/Slim-Bootloader-26.06" target="_blank">Intel Releases Slim Bootloader 26.06 With New Platform Support &amp; Capabilities</a></span>
-                <span class="feed">Phoronix</span>
-                <span class="time">2026-12-17 21:13</span>
-            </div>
-        </div>
-</div>
-</div>
-<div class="news-section security-news" id="security">
-<h2 class="section-header">Security</h2>
-<div class="stories-container">
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-lock"></span>
-                <span class="title"><a href="https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html" target="_blank">New Cryptanalytic Results Against ECC</a></span>
-                <span class="feed">Schneier on Security</span>
-                <span class="time">2026-12-17 12:06</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://gizmodo.com/app/uploads/2026/12/rare-shark-species-youtube-video-1280x853.jpeg" alt="For 120 Years, No Scientist Had Ever Seen This Shark Alive. Then One Checked YouTube" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/for-120-years-no-scientist-had-ever-seen-this-shark-alive-then-one-checked-youtube-2000854217" target="_blank">For 120 Years, No Scientist Had Ever Seen This Shark Alive. Then One Checked YouTube</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2026-12-18 16:05</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://kotaku.com/app/uploads/2026/12/scrap00-1280x720.jpg" alt="Scrapscrap Is A Gloriously Compelling Incremental Game About Smashing Up Trash" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://kotaku.com/scrapscrap-pc-game-steam-co-op-incremental-maison-bap-indie-2001010307" target="_blank">Scrapscrap Is A Gloriously Compelling Incremental Game About Smashing Up Trash</a></span>
+                <span class="feed">Kotaku</span>
+                <span class="time">2026-12-18 16:00</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/The-Language-Learner-Lifetime-Subscription-Bundle-ft.-uTalk.jpg?fit=2250%2C1500&amp;quality=89&amp;ssl=1" alt="Become a polyglot (or just more interesting at parties) for $28" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-arrow-right"></span>
+                <span class="title"><a href="https://boingboing.net/2026/12/18/become-a-polyglot-or-just-more-interesting-at-parties-for-28.html" target="_blank">Become a polyglot (or just more interesting at parties) for $28</a></span>
+                <span class="feed">Boing Boing</span>
+                <span class="time">2026-12-18 16:00</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://lifehacker.com/imagery/articles/01MA3XA81BA26XTSGGE10JC0KG/hero-image.jpg" alt="10 Hacks Every Todoist User Should Know" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-life-ring"></span>
+                <span class="title"><a href="https://lifehacker.com/tech/10-hacks-every-todoist-user-should-know?utm_medium=RSS" target="_blank">10 Hacks Every Todoist User Should Know</a></span>
+                <span class="feed">Lifehacker</span>
+                <span class="time">2026-12-18 16:00</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://kotaku.com/app/uploads/2026/07/doomsday-1280x744.jpg" alt="13 Avengers: Doomsday Spoilers For Those Who Don’t Want To See It" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -254,47 +280,20 @@
                 <span class="time">2026-12-18 01:59</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://lifehacker.com/imagery/articles/01K6182WX6ZDMX6P1Y4STAJQJ2/hero-image.jpg" alt="Lifehacker Deals Live Blog: The Best Tech Sales, All in One Place" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-life-ring"></span>
-                <span class="title"><a href="https://lifehacker.com/lifehacker-deals-live-blog?utm_medium=RSS" target="_blank">Lifehacker Deals Live Blog: The Best Tech Sales, All in One Place</a></span>
-                <span class="feed">Lifehacker</span>
-                <span class="time">2026-12-17 23:25</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://kotaku.com/app/uploads/2026/09/Fortunesweavegun-1280x720.jpg" alt="Oh No, After 70 Hours I Think I Have To Start Fire Emblem: Fortune’s Weave Over" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://kotaku.com/i-think-i-have-to-start-fire-emblem-fortunes-weave-over-2001010411" target="_blank">Oh No, After 70 Hours I Think I Have To Start Fire Emblem: Fortune’s Weave Over</a></span>
-                <span class="feed">Kotaku</span>
-                <span class="time">2026-12-17 22:15</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://lifehacker.com/imagery/articles/01MA2H3JSA3ZTTRC4YWZ1JX83R/hero-image.jpg" alt="18 Practical Gifts for the Dad Who Wants Nothing" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-life-ring"></span>
-                <span class="title"><a href="https://lifehacker.com/home/practical-gifts-for-the-dad-who-wants-nothing?utm_medium=RSS" target="_blank">18 Practical Gifts for the Dad Who Wants Nothing</a></span>
-                <span class="feed">Lifehacker</span>
-                <span class="time">2026-12-17 22:00</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://kotaku.com/app/uploads/2026/12/injustice3.jpg" alt="Everything We Know About Injustice 3" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://kotaku.com/injustice-3-characters-release-date-roster-trailer-game-awards-2001010350" target="_blank">Everything We Know About Injustice 3</a></span>
-                <span class="feed">Kotaku</span>
-                <span class="time">2026-12-17 19:20</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
 <h2 class="section-header">Daily Comics</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://www.penny-arcade.com/comic/2026/12/18/telebone" target="_blank">Telebone</a></span>
+                <span class="feed">Penny Arcade</span>
+                <span class="time">2026-12-18 08:01</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://www.questionablecontent.net/comics/5985.png" alt="DIRECTEMBER: nice" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -304,22 +303,13 @@
                 <span class="time">2026-12-17 22:57</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://www.smbc-comics.com/comics/1797476343-20261217.webp" alt="Saturday Morning Breakfast Cereal - Blush" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-smile"></span>
-                <span class="title"><a href="https://www.smbc-comics.com/comic/blush" target="_blank">Saturday Morning Breakfast Cereal - Blush</a></span>
-                <span class="feed">Saturday Morning Breakfast Cereal</span>
-                <span class="time">2026-12-17 16:20</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 27 | Last 24h: 52 | Total Sources: 41 | With Images: 269 |
-        Last Updated: 10:09 UTC
+        Displayed: 26 | Last 24h: 56 | Total Sources: 41 | With Images: 271 |
+        Last Updated: 16:31 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
