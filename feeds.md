@@ -1,42 +1,30 @@
-<!-- Processing 54 RSS feeds at 2026-12-19 19:24:17 UTC -->
-<!-- Processing: XKCD -->
+<!-- Processing 54 RSS feeds at 2026-12-19 22:37:49 UTC -->
+<!-- Processing: Saturday Morning Breakfast Cereal -->
 <!-- Processing: Penny Arcade -->
-<!-- Processing: Poorly Drawn Lines -->
+<!-- Processing: Dilbert -->
 <!-- Processing: Cyanide & Happiness -->
-<!-- Processing: Questionable Content -->
 <!-- Processing: Dinosaur Comics -->
-<!-- Processing: CNN Breaking News -->
-<!-- Processing: BBC Breaking News -->
-<!-- Processing: CBC News -->
-<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
-<!-- Processing: Reuters Top News -->
+<!-- Processing: BBC World News -->
+<!-- Processing: Al Jazeera Breaking News -->
 <!-- Processing: Reuters World News -->
 <!-- Processing: Associated Press Breaking -->
 <!-- Processing: NBC News Breaking -->
-<!-- Processing: TechCrunch -->
-<!-- Processing: Ars Technica -->
+<!-- Processing: O'Reilly Radar -->
+<!-- Processing: WIRED -->
 <!-- Processing: Slashdot -->
-<!-- Processing: Lobsters Python -->
+<!-- Processing: Hacker News -->
 <!-- Processing: Dev.to -->
-<!-- Processing: StackOverflow Blog -->
-<!-- Processing: Phoronix Linux News -->
 <!-- Processing: OMG! Ubuntu -->
-<!-- Processing: DistroWatch -->
-<!-- Processing: Linux.com -->
-<!-- Processing: Ubuntu Blog -->
-<!-- Processing: GitHub Blog -->
-<!-- Processing: GitLab Blog -->
 <!-- Processing: InfoQ -->
-<!-- Processing: DZone -->
 <!-- Processing: The Pragmatic Engineer -->
+<!-- Processing: Lifehacker -->
 <!-- Processing: Gizmodo -->
 <!-- Processing: Kotaku -->
 <!-- Processing: Boing Boing -->
-<!-- Processing: Krebs on Security -->
-<!-- Generated 8 new posts out of 33 feeds processed -->
+<!-- Generated 9 new posts out of 22 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">Digital Dispatch</h1>
-    <div class="newspaper-date">Saturday, December 19, 2026 - 19:24 UTC</div>
+    <h1 class="newspaper-title">The Link Ledger</h1>
+    <div class="newspaper-date">Saturday, December 19, 2026 - 22:37 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -52,6 +40,24 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-globe"></span>
+                <span class="title"><a href="https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss" target="_blank">Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests</a></span>
+                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
+                <span class="time">2026-12-19 22:00</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261219-jd-vance-ch-1508-21e9ee.jpg" alt="Vance urges conservatives to ‘keep the faith’ while facing boos in Phoenix speech" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-broadcast-tower"></span>
+                <span class="title"><a href="https://www.nbcnews.com/politics/jd-vance/vance-urges-conservatives-keep-faith-facing-boos-phoenix-speech-rcna615506" target="_blank">Vance urges conservatives to ‘keep the faith’ while facing boos in Phoenix speech</a></span>
+                <span class="feed">NBC News Top Stories</span>
+                <span class="time">2026-12-19 21:24</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a30/live/55e22230-fbbd-11f1-b462-6bbda1ac84cb.jpg" alt="Romania accuses Russia of attacking three cargo ships in Nato country&#x27;s waters" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -86,24 +92,6 @@
                 <span class="title"><a href="https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya" target="_blank">These widows lost nearly everything. They want to ensure that never happens to others</a></span>
                 <span class="feed">NPR Topics: News</span>
                 <span class="time">2026-12-19 11:58</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797642546366_nn_cln_sgo_mangione_sentence_261218_S3_1920x1080-1p799a.jpg" alt="Luigi Mangione sentenced to 35 years in killing of UnitedHealthcare CEO" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-broadcast-tower"></span>
-                <span class="title"><a href="https://www.nbcnews.com/nightly-news/video/luigi-mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo-275558469863" target="_blank">Luigi Mangione sentenced to 35 years in killing of UnitedHealthcare CEO</a></span>
-                <span class="feed">NBC News Top Stories</span>
-                <span class="time">2026-12-19 01:09</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261210-jensen-huang-mb-1307-8e5030.jpg" alt="Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-broadcast-tower"></span>
-                <span class="title"><a href="https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421" target="_blank">Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang</a></span>
-                <span class="feed">NBC News Top Stories</span>
-                <span class="time">2026-12-19 00:56</span>
             </div>
         </div>
 </div>
@@ -174,9 +162,27 @@
             
             <div class="story-content">
                 <span class="fa fa-fw fa-code"></span>
+                <span class="title"><a href="https://dev.to/clara_sutton/modeling-75-us-city-zoning-setback-rules-and-20-parametric-svg-site-plan-diagrams-in-pure-typescript-5ad" target="_blank">Modeling 75 US City Zoning Setback Rules and 20 Parametric SVG Site-Plan Diagrams in Pure TypeScript</a></span>
+                <span class="feed">DEV Community</span>
+                <span class="time">2026-12-19 22:33</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-code"></span>
                 <span class="title"><a href="https://dev.to/naveen_reddy_enukonda/civiclens-ai-ai-powered-civic-issue-analysis-oag" target="_blank">CivicLens AI: AI-Powered Civic Issue Analysis</a></span>
                 <span class="feed">DEV Community</span>
                 <span class="time">2026-12-19 19:23</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-y"></span>
+                <span class="title"><a href="https://news.ycombinator.com/item?id=50968353" target="_blank">Tell HN: Opus 5.5 refuses to work on any &quot;biology-adjacent&quot; code</a></span>
+                <span class="feed">Hacker News</span>
+                <span class="time">2026-12-19 18:29</span>
             </div>
         </div>
 <div class="story">
@@ -206,43 +212,38 @@
                 <span class="time">2026-12-19 13:30</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-code"></span>
-                <span class="title"><a href="https://dev.to/freyakowalski815/monkeyai-billing-filters-pick-the-right-axis-for-an-audit-sample-44n8" target="_blank">MonkeyAI Billing Filters: Pick the Right Axis for an Audit Sample</a></span>
-                <span class="feed">DEV Community</span>
-                <span class="time">2026-12-19 03:42</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/news/KDE-Plasma-6.9-More-Multi-GPU" target="_blank">KDE Plasma 6.9&#x27;s KWin Ends 2026 With Nice Multi-GPU Improvement</a></span>
-                <span class="feed">Phoronix</span>
-                <span class="time">2026-12-19 01:51</span>
-            </div>
-        </div>
-</div>
-</div>
-<div class="news-section security-news" id="security">
-<h2 class="section-header">Security</h2>
-<div class="stories-container">
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-lock"></span>
-                <span class="title"><a href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html" target="_blank">Friday Squid Blogging: Two Hours of Squid</a></span>
-                <span class="feed">Schneier on Security</span>
-                <span class="time">2026-12-18 22:03</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://kotaku.com/app/uploads/2025/07/60668ce2e684d7e9510807472974b7ad-1280x720.jpg" alt="Avengers: Doomsday Stars Describe Film’s Production As Expensive, Confusing Mess In New Report" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://kotaku.com/avengers-doomsday-stars-describe-films-production-as-expensive-confusing-mess-in-new-report-2001011128" target="_blank">Avengers: Doomsday Stars Describe Film’s Production As Expensive, Confusing Mess In New Report</a></span>
+                <span class="feed">Kotaku</span>
+                <span class="time">2026-12-19 22:23</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/AcePDF-Converter-Editor.jpg?fit=1200%2C800&amp;quality=89&amp;ssl=1" alt="Get a lifetime PDF editor for Mac or Windows for $20.99" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-arrow-right"></span>
+                <span class="title"><a href="https://boingboing.net/2026/12/19/get-a-lifetime-pdf-editor-for-mac-or-windows-for-20-99.html" target="_blank">Get a lifetime PDF editor for Mac or Windows for $20.99</a></span>
+                <span class="feed">Boing Boing</span>
+                <span class="time">2026-12-19 22:00</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://gizmodo.com/app/uploads/2025/10/halo-campaign-evolved-1280x853.jpg" alt="Skydance Will Try Making ‘Halo’ and ‘Warcraft’ Adaptation-Worthy Again" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/skydance-will-try-making-halo-and-warcraft-adaptation-worthy-again-2000854536" target="_blank">Skydance Will Try Making ‘Halo’ and ‘Warcraft’ Adaptation-Worthy Again</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2026-12-19 21:15</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://kotaku.com/app/uploads/2026/12/Naruto-Project-Rasengan-official-artwork-Shueisha-1280x720.jpg" alt="New Trailer And Plot Details For Naruto: Shadow Rising Released, Live-Action Naruto Movie Credited For Its Existence" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -270,45 +271,18 @@
                 <span class="time">2026-12-19 16:00</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://kotaku.com/app/uploads/2026/12/doomsdaythor-1280x720.jpg" alt="Cinema Protests Avengers: Doomsday’s Infinity Vision DLC Post-Credits Scene By Producing Cardboard Cut-Out Recreation" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://kotaku.com/cinema-protests-avengers-doomsdays-infinity-vision-dlc-post-credits-scene-mcu-disney-2001011097" target="_blank">Cinema Protests Avengers: Doomsday’s Infinity Vision DLC Post-Credits Scene By Producing Cardboard Cut-Out Recreation</a></span>
-                <span class="feed">Kotaku</span>
-                <span class="time">2026-12-19 13:01</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://kotaku.com/app/uploads/2026/12/Halo-news-1280x720.jpg" alt="Xbox Reveals A Halo Movie And Warcraft TV Show Are Officially On The Way" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://kotaku.com/xbox-reveals-a-halo-movie-and-warcraft-tv-show-are-officially-on-the-way-2001010879" target="_blank">Xbox Reveals A Halo Movie And Warcraft TV Show Are Officially On The Way</a></span>
-                <span class="feed">Kotaku</span>
-                <span class="time">2026-12-19 04:52</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/54C90CDD729B8F01EFEFB6371C18A4AD1366A604.jpg?fit=1220%2C822&amp;quality=89&amp;ssl=1" alt="Cat cafe closed due to mouse infestation" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-arrow-right"></span>
-                <span class="title"><a href="https://boingboing.net/2026/12/18/cat-cafe-closed-due-to-mouse-infestation.html" target="_blank">Cat cafe closed due to mouse infestation</a></span>
-                <span class="feed">Boing Boing</span>
-                <span class="time">2026-12-19 01:22</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
 <h2 class="section-header">Daily Comics</h2>
 <div class="stories-container">
 <div class="story">
-            
+            <img src="https://www.smbc-comics.com/comics/1797644705-20261219.webp" alt="Saturday Morning Breakfast Cereal - Below" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://www.penny-arcade.com/news/post/2026/12/18/telebone" target="_blank">Telebone</a></span>
-                <span class="feed">Penny Arcade</span>
-                <span class="time">2026-12-18 22:02</span>
+                <span class="fa fa-fw fa-smile"></span>
+                <span class="title"><a href="https://www.smbc-comics.com/comic/below-2" target="_blank">Saturday Morning Breakfast Cereal - Below</a></span>
+                <span class="feed">Saturday Morning Breakfast Cereal</span>
+                <span class="time">2026-12-19 16:20</span>
             </div>
         </div>
 </div>
@@ -316,8 +290,8 @@
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 26 | Last 24h: 44 | Total Sources: 41 | With Images: 276 |
-        Last Updated: 19:24 UTC
+        Displayed: 25 | Last 24h: 40 | Total Sources: 41 | With Images: 275 |
+        Last Updated: 22:37 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
