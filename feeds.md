@@ -1,35 +1,37 @@
-<!-- Processing 54 RSS feeds at 2026-12-18 23:58:23 UTC -->
+<!-- Processing 54 RSS feeds at 2026-12-19 03:49:56 UTC -->
 <!-- Processing: Saturday Morning Breakfast Cereal -->
+<!-- Processing: Penny Arcade -->
 <!-- Processing: Poorly Drawn Lines -->
+<!-- Processing: Garfield -->
+<!-- Processing: Dilbert -->
 <!-- Processing: Cyanide & Happiness -->
-<!-- Processing: CNN Top Stories -->
+<!-- Processing: Questionable Content -->
+<!-- Processing: Girl Genius -->
+<!-- Processing: Dinosaur Comics -->
 <!-- Processing: CNN Breaking News -->
 <!-- Processing: BBC World News -->
 <!-- Processing: BBC Breaking News -->
-<!-- Processing: Al Jazeera Breaking News -->
+<!-- Processing: CBC News -->
+<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
 <!-- Processing: Reuters World News -->
 <!-- Processing: Associated Press Breaking -->
 <!-- Processing: ABC News Breaking -->
-<!-- Processing: Guardian World News -->
-<!-- Processing: Sky News World -->
+<!-- Processing: Ars Technica -->
+<!-- Processing: WIRED -->
 <!-- Processing: Lobsters Python -->
 <!-- Processing: Hacker News -->
-<!-- Processing: StackOverflow Blog -->
+<!-- Processing: Dev.to -->
 <!-- Processing: Phoronix Linux News -->
-<!-- Processing: DistroWatch -->
-<!-- Processing: Linux.com -->
+<!-- Processing: Ubuntu Blog -->
 <!-- Processing: InfoQ -->
 <!-- Processing: Coding Horror -->
-<!-- Processing: The Pragmatic Engineer -->
 <!-- Processing: Lifehacker -->
 <!-- Processing: Gizmodo -->
-<!-- Processing: Kotaku -->
-<!-- Processing: Krebs on Security -->
 <!-- Processing: Schneier on Security -->
-<!-- Generated 13 new posts out of 27 feeds processed -->
+<!-- Generated 6 new posts out of 28 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">Morning Brew News</h1>
-    <div class="newspaper-date">Friday, December 18, 2026 - 23:58 UTC</div>
+    <h1 class="newspaper-title">Digital Daily</h1>
+    <div class="newspaper-date">Saturday, December 19, 2026 - 03:50 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -105,6 +107,24 @@
 <h2 class="section-header">Technology</h2>
 <div class="stories-container">
 <div class="story">
+            <img src="https://media.wired.com/photos/6b2597d075b2b3fa1386b2af/master/pass/GettyImages-2273039583.jpg" alt="Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-bolt"></span>
+                <span class="title"><a href="https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/" target="_blank">Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case</a></span>
+                <span class="feed">WIRED</span>
+                <span class="time">2026-12-18 23:41</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Guanidine-3D-balls-500x500.jpg" alt="Chemists turn carbon dioxide from the air into recyclable plastic" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-cog"></span>
+                <span class="title"><a href="https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/" target="_blank">Chemists turn carbon dioxide from the air into recyclable plastic</a></span>
+                <span class="feed">Ars Technica</span>
+                <span class="time">2026-12-18 23:23</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-500x500.jpg" alt="State Department takes systems offline amid cybersecurity investigation" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-cog"></span>
@@ -140,24 +160,6 @@
                 <span class="time">2026-12-18 16:00</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/10/Galaxy-Z8-1-500x500-1792692078.jpg" alt="Smartphones have been two-handed devices for years—wide foldables make it official" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-cog"></span>
-                <span class="title"><a href="https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/" target="_blank">Smartphones have been two-handed devices for years—wide foldables make it official</a></span>
-                <span class="feed">Ars Technica</span>
-                <span class="time">2026-12-18 15:47</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://media.wired.com/photos/6b2401b9a24b2adfd642360e/master/pass/20260515-xcimer-006-scaled.jpg" alt="A Fusion Company Put Its Power Plant Design Through Peer Review" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-bolt"></span>
-                <span class="title"><a href="https://www.wired.com/story/fusion-startup-xcimer-energy-uses-lasers-to-create-power/" target="_blank">A Fusion Company Put Its Power Plant Design Through Peer Review</a></span>
-                <span class="feed">WIRED</span>
-                <span class="time">2026-12-18 10:00</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
@@ -166,10 +168,37 @@
 <div class="story">
             
             <div class="story-content">
+                <span class="fa fa-fw fa-code"></span>
+                <span class="title"><a href="https://dev.to/freyakowalski815/monkeyai-billing-filters-pick-the-right-axis-for-an-audit-sample-44n8" target="_blank">MonkeyAI Billing Filters: Pick the Right Axis for an Audit Sample</a></span>
+                <span class="feed">DEV Community</span>
+                <span class="time">2026-12-19 03:42</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-linux"></span>
+                <span class="title"><a href="https://www.phoronix.com/news/KDE-Plasma-6.9-More-Multi-GPU" target="_blank">KDE Plasma 6.9&#x27;s KWin Ends 2026 With Nice Multi-GPU Improvement</a></span>
+                <span class="feed">Phoronix</span>
+                <span class="time">2026-12-19 01:51</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
                 <span class="fa fa-fw fa-linux"></span>
                 <span class="title"><a href="https://www.phoronix.com/news/Wine-12.0-rc3-Released" target="_blank">Wine 12.0-rc3 Brings 50 Bug Fixes, Including For A 19 Year Old Bug</a></span>
                 <span class="feed">Phoronix</span>
                 <span class="time">2026-12-18 23:55</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-y"></span>
+                <span class="title"><a href="https://modulovalue.com/blog/bugs-in-a-verified-parser/" target="_blank">Three bugs in Anthropic&#x27;s verified Rattle parser</a></span>
+                <span class="feed">Hacker News</span>
+                <span class="time">2026-12-18 23:17</span>
             </div>
         </div>
 <div class="story">
@@ -188,33 +217,6 @@
                 <span class="title"><a href="https://www.phoronix.com/news/Ubuntu-27.04-Default-GCC-16" target="_blank">GCC 16 To Serve As The Default Compiler In Ubuntu 27.04</a></span>
                 <span class="feed">Phoronix</span>
                 <span class="time">2026-12-18 19:00</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-y"></span>
-                <span class="title"><a href="https://project-elyx.github.io/ATor/" target="_blank">Anna&#x27;s Archive Torrent Swarm Triage</a></span>
-                <span class="feed">Hacker News</span>
-                <span class="time">2026-12-18 18:06</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-stack-overflow"></span>
-                <span class="title"><a href="https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/" target="_blank">Prompts aren&#x27;t guardrails: securing AI agents at the API layer</a></span>
-                <span class="feed">Stack Overflow Blog</span>
-                <span class="time">2026-12-18 16:25</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-code"></span>
-                <span class="title"><a href="https://dev.to/ddxkalin/we-built-48-cache-snapshots-to-save-one-a-tanstack-query-case-study-16o8" target="_blank">We Built 48 Cache Snapshots to Save One: A TanStack Query Case Study</a></span>
-                <span class="feed">DEV Community</span>
-                <span class="time">2026-12-18 16:22</span>
             </div>
         </div>
 </div>
@@ -296,6 +298,15 @@
 <h2 class="section-header">Daily Comics</h2>
 <div class="stories-container">
 <div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://www.penny-arcade.com/news/post/2026/12/18/telebone" target="_blank">Telebone</a></span>
+                <span class="feed">Penny Arcade</span>
+                <span class="time">2026-12-18 22:02</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://www.smbc-comics.com/comics/1797564336-20261218.webp" alt="Saturday Morning Breakfast Cereal - Ethics" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-smile"></span>
@@ -318,8 +329,8 @@
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 27 | Last 24h: 57 | Total Sources: 41 | With Images: 272 |
-        Last Updated: 23:58 UTC
+        Displayed: 28 | Last 24h: 52 | Total Sources: 41 | With Images: 271 |
+        Last Updated: 03:50 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
