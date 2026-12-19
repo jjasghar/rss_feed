@@ -1,37 +1,36 @@
-<!-- Processing 54 RSS feeds at 2026-12-19 03:49:56 UTC -->
+<!-- Processing 54 RSS feeds at 2026-12-19 09:43:35 UTC -->
 <!-- Processing: Saturday Morning Breakfast Cereal -->
 <!-- Processing: Penny Arcade -->
 <!-- Processing: Poorly Drawn Lines -->
 <!-- Processing: Garfield -->
-<!-- Processing: Dilbert -->
-<!-- Processing: Cyanide & Happiness -->
-<!-- Processing: Questionable Content -->
-<!-- Processing: Girl Genius -->
-<!-- Processing: Dinosaur Comics -->
-<!-- Processing: CNN Breaking News -->
-<!-- Processing: BBC World News -->
-<!-- Processing: BBC Breaking News -->
+<!-- Processing: CNN Top Stories -->
 <!-- Processing: CBC News -->
 <!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
-<!-- Processing: Reuters World News -->
-<!-- Processing: Associated Press Breaking -->
+<!-- Processing: Reuters Top News -->
 <!-- Processing: ABC News Breaking -->
+<!-- Processing: NBC News Breaking -->
+<!-- Processing: Guardian World News -->
+<!-- Processing: TechCrunch -->
+<!-- Processing: The Verge -->
 <!-- Processing: Ars Technica -->
-<!-- Processing: WIRED -->
 <!-- Processing: Lobsters Python -->
 <!-- Processing: Hacker News -->
-<!-- Processing: Dev.to -->
-<!-- Processing: Phoronix Linux News -->
+<!-- Processing: StackOverflow Blog -->
+<!-- Processing: OMG! Ubuntu -->
+<!-- Processing: DistroWatch -->
+<!-- Processing: Linux.com -->
 <!-- Processing: Ubuntu Blog -->
+<!-- Processing: GitLab Blog -->
 <!-- Processing: InfoQ -->
 <!-- Processing: Coding Horror -->
-<!-- Processing: Lifehacker -->
-<!-- Processing: Gizmodo -->
+<!-- Processing: The Pragmatic Engineer -->
+<!-- Processing: Kotaku -->
+<!-- Processing: Boing Boing -->
 <!-- Processing: Schneier on Security -->
-<!-- Generated 6 new posts out of 28 feeds processed -->
+<!-- Generated 6 new posts out of 27 feeds processed -->
 <div class="newspaper-header">
     <h1 class="newspaper-title">Digital Daily</h1>
-    <div class="newspaper-date">Saturday, December 19, 2026 - 03:50 UTC</div>
+    <div class="newspaper-date">Saturday, December 19, 2026 - 09:43 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -47,6 +46,15 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797642546366_nn_cln_sgo_mangione_sentence_261218_S3_1920x1080-1p799a.jpg" alt="Luigi Mangione sentenced to 35 years in killing of UnitedHealthcare CEO" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-broadcast-tower"></span>
+                <span class="title"><a href="https://www.nbcnews.com/nightly-news/video/luigi-mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo-275558469863" target="_blank">Luigi Mangione sentenced to 35 years in killing of UnitedHealthcare CEO</a></span>
+                <span class="feed">NBC News Top Stories</span>
+                <span class="time">2026-12-19 01:09</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -92,20 +100,29 @@
                 <span class="time">2026-12-18 20:08</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-shield"></span>
-                <span class="title"><a href="https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation" target="_blank">Equatorial Guinea could send man deported by US back to Eritrea, UN warns</a></span>
-                <span class="feed">World news | The Guardian</span>
-                <span class="time">2026-12-18 20:06</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">Technology</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-microchip"></span>
+                <span class="title"><a href="https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/" target="_blank">Cybersecurity leaders are not alright</a></span>
+                <span class="feed">TechCrunch</span>
+                <span class="time">2026-12-19 02:45</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-laptop"></span>
+                <span class="title"><a href="https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab" target="_blank">Linux app support fixes one of the Googlebooks’ biggest problems</a></span>
+                <span class="feed">The Verge</span>
+                <span class="time">2026-12-18 23:47</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://media.wired.com/photos/6b2597d075b2b3fa1386b2af/master/pass/GettyImages-2273039583.jpg" alt="Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -140,24 +157,6 @@
                 <span class="title"><a href="https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/" target="_blank">Anthropic wants to pace AI development. Wall Street is betting on acceleration.</a></span>
                 <span class="feed">TechCrunch</span>
                 <span class="time">2026-12-18 20:48</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-laptop"></span>
-                <span class="title"><a href="https://www.theverge.com/games/1059335/vampire-survivors-party-poncle" target="_blank">Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday</a></span>
-                <span class="feed">The Verge</span>
-                <span class="time">2026-12-18 19:01</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://media.wired.com/photos/6b24834a4d7c4c8e68ef2f4f/master/pass/Backchannel-Chips-Lutnick-Business-2309636392.jpg" alt="A Kill Switch for AI Chips Is a Security Nightmare" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-bolt"></span>
-                <span class="title"><a href="https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/" target="_blank">A Kill Switch for AI Chips Is a Security Nightmare</a></span>
-                <span class="feed">WIRED</span>
-                <span class="time">2026-12-18 16:00</span>
             </div>
         </div>
 </div>
@@ -202,21 +201,21 @@
             </div>
         </div>
 <div class="story">
+            <img src="https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2026/12/snapshot-2-1.webp?resize=406%2C232&amp;ssl=1" alt="Ubuntu 27.04 Snapshot 2 released for testing" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-ubuntu"></span>
+                <span class="title"><a href="https://www.omgubuntu.co.uk/2026/12/ubuntu-27-04-snapshot-2-released-for-testing" target="_blank">Ubuntu 27.04 Snapshot 2 released for testing</a></span>
+                <span class="feed">OMG! Ubuntu</span>
+                <span class="time">2026-12-18 22:21</span>
+            </div>
+        </div>
+<div class="story">
             
             <div class="story-content">
                 <span class="fa fa-fw fa-staff-snake"></span>
                 <span class="title"><a href="https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor" target="_blank">It took me 13 years to build a successor to Excel VBA</a></span>
                 <span class="feed">Lobsters: python - Python programming</span>
                 <span class="time">2026-12-18 21:14</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/news/Ubuntu-27.04-Default-GCC-16" target="_blank">GCC 16 To Serve As The Default Compiler In Ubuntu 27.04</a></span>
-                <span class="feed">Phoronix</span>
-                <span class="time">2026-12-18 19:00</span>
             </div>
         </div>
 </div>
@@ -238,6 +237,24 @@
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://kotaku.com/app/uploads/2026/12/Halo-news-1280x720.jpg" alt="Xbox Reveals A Halo Movie And Warcraft TV Show Are Officially On The Way" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://kotaku.com/xbox-reveals-a-halo-movie-and-warcraft-tv-show-are-officially-on-the-way-2001010879" target="_blank">Xbox Reveals A Halo Movie And Warcraft TV Show Are Officially On The Way</a></span>
+                <span class="feed">Kotaku</span>
+                <span class="time">2026-12-19 04:52</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/54C90CDD729B8F01EFEFB6371C18A4AD1366A604.jpg?fit=1220%2C822&amp;quality=89&amp;ssl=1" alt="Cat cafe closed due to mouse infestation" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-arrow-right"></span>
+                <span class="title"><a href="https://boingboing.net/2026/12/18/cat-cafe-closed-due-to-mouse-infestation.html" target="_blank">Cat cafe closed due to mouse infestation</a></span>
+                <span class="feed">Boing Boing</span>
+                <span class="time">2026-12-19 01:22</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://gizmodo.com/app/uploads/2025/07/airport-radar-air-traffic-control-1280x853.jpg" alt="Whistleblower Says FAA’s AI Tools Are Making Flying More Dangerous" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -274,24 +291,6 @@
                 <span class="time">2026-12-18 20:15</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://kotaku.com/app/uploads/2026/12/Dirty-ps5-1280x720.jpg" alt="Sony Tests Very Dirty PS5 Consoles Because It Knows You Never Dust Back There" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://kotaku.com/sony-tests-very-dirty-ps5-consoles-because-it-knows-you-never-dust-back-there-2001010822" target="_blank">Sony Tests Very Dirty PS5 Consoles Because It Knows You Never Dust Back There</a></span>
-                <span class="feed">Kotaku</span>
-                <span class="time">2026-12-18 20:00</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://gizmodo.com/app/uploads/2026/12/rare-shark-species-youtube-video-1280x853.jpeg" alt="For 120 Years, No Scientist Had Ever Seen This Shark Alive. Then One Checked YouTube" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-computer"></span>
-                <span class="title"><a href="https://gizmodo.com/for-120-years-no-scientist-had-ever-seen-this-shark-alive-then-one-checked-youtube-2000854217" target="_blank">For 120 Years, No Scientist Had Ever Seen This Shark Alive. Then One Checked YouTube</a></span>
-                <span class="feed">Gizmodo</span>
-                <span class="time">2026-12-18 16:05</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
@@ -315,22 +314,13 @@
                 <span class="time">2026-12-18 16:20</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://www.penny-arcade.com/comic/2026/12/18/telebone" target="_blank">Telebone</a></span>
-                <span class="feed">Penny Arcade</span>
-                <span class="time">2026-12-18 08:01</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 28 | Last 24h: 52 | Total Sources: 41 | With Images: 271 |
-        Last Updated: 03:50 UTC
+        Displayed: 27 | Last 24h: 55 | Total Sources: 41 | With Images: 272 |
+        Last Updated: 09:43 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
