@@ -1,36 +1,36 @@
-<!-- Processing 54 RSS feeds at 2026-12-19 09:43:35 UTC -->
-<!-- Processing: Saturday Morning Breakfast Cereal -->
+<!-- Processing 54 RSS feeds at 2026-12-19 15:14:45 UTC -->
+<!-- Processing: XKCD -->
 <!-- Processing: Penny Arcade -->
-<!-- Processing: Poorly Drawn Lines -->
-<!-- Processing: Garfield -->
-<!-- Processing: CNN Top Stories -->
-<!-- Processing: CBC News -->
-<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
+<!-- Processing: Dilbert -->
+<!-- Processing: Dinosaur Comics -->
+<!-- Processing: CNN Breaking News -->
+<!-- Processing: BBC World News -->
+<!-- Processing: BBC Breaking News -->
+<!-- Processing: Al Jazeera Breaking News -->
+<!-- Processing: NPR News -->
 <!-- Processing: Reuters Top News -->
-<!-- Processing: ABC News Breaking -->
-<!-- Processing: NBC News Breaking -->
 <!-- Processing: Guardian World News -->
-<!-- Processing: TechCrunch -->
-<!-- Processing: The Verge -->
 <!-- Processing: Ars Technica -->
-<!-- Processing: Lobsters Python -->
+<!-- Processing: O'Reilly Radar -->
+<!-- Processing: WIRED -->
+<!-- Processing: Slashdot -->
 <!-- Processing: Hacker News -->
 <!-- Processing: StackOverflow Blog -->
-<!-- Processing: OMG! Ubuntu -->
+<!-- Processing: Phoronix Linux News -->
 <!-- Processing: DistroWatch -->
 <!-- Processing: Linux.com -->
+<!-- Processing: Red Hat Blog -->
 <!-- Processing: Ubuntu Blog -->
-<!-- Processing: GitLab Blog -->
 <!-- Processing: InfoQ -->
+<!-- Processing: Martin Fowler -->
 <!-- Processing: Coding Horror -->
 <!-- Processing: The Pragmatic Engineer -->
 <!-- Processing: Kotaku -->
-<!-- Processing: Boing Boing -->
 <!-- Processing: Schneier on Security -->
-<!-- Generated 6 new posts out of 27 feeds processed -->
+<!-- Generated 12 new posts out of 28 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">Digital Daily</h1>
-    <div class="newspaper-date">Saturday, December 19, 2026 - 09:43 UTC</div>
+    <h1 class="newspaper-title">Feed & Fortune</h1>
+    <div class="newspaper-date">Saturday, December 19, 2026 - 15:14 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -46,6 +46,42 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a30/live/55e22230-fbbd-11f1-b462-6bbda1ac84cb.jpg" alt="Romania accuses Russia of attacking three cargo ships in Nato country&#x27;s waters" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-earth-americas"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss" target="_blank">Romania accuses Russia of attacking three cargo ships in Nato country&#x27;s waters</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-19 15:05</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6df/live/1cc02a90-fb74-11f1-83aa-1be806eb3ef7.jpg" alt="Cambridge chancellor denies misconduct towards students after university investigation" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-flag"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss" target="_blank">Cambridge chancellor denies misconduct towards students after university investigation</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-19 14:49</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-globe"></span>
+                <span class="title"><a href="https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss" target="_blank">Liverpool vs Tottenham Hotspur LIVE: Premier League</a></span>
+                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
+                <span class="time">2026-12-19 14:30</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-radio"></span>
+                <span class="title"><a href="https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya" target="_blank">These widows lost nearly everything. They want to ensure that never happens to others</a></span>
+                <span class="feed">NPR Topics: News</span>
+                <span class="time">2026-12-19 11:58</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797642546366_nn_cln_sgo_mangione_sentence_261218_S3_1920x1080-1p799a.jpg" alt="Luigi Mangione sentenced to 35 years in killing of UnitedHealthcare CEO" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -64,47 +100,29 @@
                 <span class="time">2026-12-18 23:55</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg" alt="Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-earth-americas"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss" target="_blank">Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-18 23:54</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://s.abcnews.com/images/US/luigi-crying-rt-jt-261218_1797633529606_hpMain_4x3t_384.jpg" alt="Luigi Mangione sentenced to 35 years for killing of UnitedHealthcare CEO" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-tv"></span>
-                <span class="title"><a href="https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090" target="_blank">Luigi Mangione sentenced to 35 years for killing of UnitedHealthcare CEO</a></span>
-                <span class="feed">ABC News: Top Stories</span>
-                <span class="time">2026-12-18 23:37</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://s.abcnews.com/images/Live/abc_news_live-abc-ml-250210_1739199021469_hpMain_4x3t_384.jpg" alt="LIVE:  Luigi Mangione&#x27;s sentencing hearing: ABC News Live" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-tv"></span>
-                <span class="title"><a href="https://abcnews.com/video/41463246/" target="_blank">LIVE:  Luigi Mangione&#x27;s sentencing hearing: ABC News Live</a></span>
-                <span class="feed">ABC News: Top Stories</span>
-                <span class="time">2026-12-18 20:47</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss" target="_blank">How tricky will it be to scrap the House of Lords?</a></span>
-                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-12-18 20:08</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">Technology</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://media.wired.com/photos/6b25bd962bdb6e6f9d6ba7c1/master/pass/Kernel-Panic-Data-Exposure-Risk-Security.jpg" alt="Celebrities Aren’t the Worst Part of the Border Control Data Exposures" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-bolt"></span>
+                <span class="title"><a href="https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/" target="_blank">Celebrities Aren’t the Worst Part of the Border Control Data Exposures</a></span>
+                <span class="feed">WIRED</span>
+                <span class="time">2026-12-19 13:00</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://cdn.arstechnica.net/wp-content/uploads/2017/10/GettyImages-506079846-500x500.jpg" alt="Trump aims to cement lax methane rules for oil and gas" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-cog"></span>
+                <span class="title"><a href="https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/" target="_blank">Trump aims to cement lax methane rules for oil and gas</a></span>
+                <span class="feed">Ars Technica</span>
+                <span class="time">2026-12-19 12:15</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -141,29 +159,38 @@
                 <span class="time">2026-12-18 23:23</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-500x500.jpg" alt="State Department takes systems offline amid cybersecurity investigation" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-cog"></span>
-                <span class="title"><a href="https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/" target="_blank">State Department takes systems offline amid cybersecurity investigation</a></span>
-                <span class="feed">Ars Technica</span>
-                <span class="time">2026-12-18 20:48</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-microchip"></span>
-                <span class="title"><a href="https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/" target="_blank">Anthropic wants to pace AI development. Wall Street is betting on acceleration.</a></span>
-                <span class="feed">TechCrunch</span>
-                <span class="time">2026-12-18 20:48</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">Development</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-linux"></span>
+                <span class="title"><a href="https://www.phoronix.com/news/SVT-AV2-Available" target="_blank">SVT-AV2 Available For Testing As First Open-Source AV2 Encoder</a></span>
+                <span class="feed">Phoronix</span>
+                <span class="time">2026-12-19 14:39</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://res.infoq.com/news/2026/12/openai-software-factory/en/headerimage/zhou-header-1200x630-1797448164974.jpg" alt="OpenAI at QCon AI NY 2026: How AI Reshapes Organizations" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-info-circle"></span>
+                <span class="title"><a href="https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">OpenAI at QCon AI NY 2026: How AI Reshapes Organizations</a></span>
+                <span class="feed">InfoQ</span>
+                <span class="time">2026-12-19 14:17</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-y"></span>
+                <span class="title"><a href="https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/" target="_blank">The Wastefulness of Tech</a></span>
+                <span class="feed">Hacker News</span>
+                <span class="time">2026-12-19 13:30</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -191,33 +218,6 @@
                 <span class="time">2026-12-18 23:55</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-y"></span>
-                <span class="title"><a href="https://modulovalue.com/blog/bugs-in-a-verified-parser/" target="_blank">Three bugs in Anthropic&#x27;s verified Rattle parser</a></span>
-                <span class="feed">Hacker News</span>
-                <span class="time">2026-12-18 23:17</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2026/12/snapshot-2-1.webp?resize=406%2C232&amp;ssl=1" alt="Ubuntu 27.04 Snapshot 2 released for testing" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-ubuntu"></span>
-                <span class="title"><a href="https://www.omgubuntu.co.uk/2026/12/ubuntu-27-04-snapshot-2-released-for-testing" target="_blank">Ubuntu 27.04 Snapshot 2 released for testing</a></span>
-                <span class="feed">OMG! Ubuntu</span>
-                <span class="time">2026-12-18 22:21</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-staff-snake"></span>
-                <span class="title"><a href="https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor" target="_blank">It took me 13 years to build a successor to Excel VBA</a></span>
-                <span class="feed">Lobsters: python - Python programming</span>
-                <span class="time">2026-12-18 21:14</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section security-news" id="security">
@@ -237,6 +237,15 @@
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://kotaku.com/app/uploads/2026/12/doomsdaythor-1280x720.jpg" alt="Cinema Protests Avengers: Doomsday’s Infinity Vision DLC Post-Credits Scene By Producing Cardboard Cut-Out Recreation" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://kotaku.com/cinema-protests-avengers-doomsdays-infinity-vision-dlc-post-credits-scene-mcu-disney-2001011097" target="_blank">Cinema Protests Avengers: Doomsday’s Infinity Vision DLC Post-Credits Scene By Producing Cardboard Cut-Out Recreation</a></span>
+                <span class="feed">Kotaku</span>
+                <span class="time">2026-12-19 13:01</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://kotaku.com/app/uploads/2026/12/Halo-news-1280x720.jpg" alt="Xbox Reveals A Halo Movie And Warcraft TV Show Are Officially On The Way" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -282,15 +291,6 @@
                 <span class="time">2026-12-18 20:30</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://gizmodo.com/app/uploads/2026/12/Genevieve-Bujold-Earthquake-1280x853.jpg" alt="Geneviève Bujold, Star of David Cronenberg’s ‘Dead Ringers,’ Has Died" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-computer"></span>
-                <span class="title"><a href="https://gizmodo.com/genevieve-bujold-star-of-david-cronenbergs-dead-ringers-has-died-2000854372" target="_blank">Geneviève Bujold, Star of David Cronenberg’s ‘Dead Ringers,’ Has Died</a></span>
-                <span class="feed">Gizmodo</span>
-                <span class="time">2026-12-18 20:15</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
@@ -319,8 +319,8 @@
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 27 | Last 24h: 55 | Total Sources: 41 | With Images: 272 |
-        Last Updated: 09:43 UTC
+        Displayed: 27 | Last 24h: 60 | Total Sources: 41 | With Images: 276 |
+        Last Updated: 15:14 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
