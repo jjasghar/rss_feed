@@ -1,36 +1,42 @@
-<!-- Processing 54 RSS feeds at 2026-12-19 15:14:45 UTC -->
+<!-- Processing 54 RSS feeds at 2026-12-19 19:24:17 UTC -->
 <!-- Processing: XKCD -->
 <!-- Processing: Penny Arcade -->
-<!-- Processing: Dilbert -->
+<!-- Processing: Poorly Drawn Lines -->
+<!-- Processing: Cyanide & Happiness -->
+<!-- Processing: Questionable Content -->
 <!-- Processing: Dinosaur Comics -->
 <!-- Processing: CNN Breaking News -->
-<!-- Processing: BBC World News -->
 <!-- Processing: BBC Breaking News -->
-<!-- Processing: Al Jazeera Breaking News -->
-<!-- Processing: NPR News -->
+<!-- Processing: CBC News -->
+<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
 <!-- Processing: Reuters Top News -->
-<!-- Processing: Guardian World News -->
+<!-- Processing: Reuters World News -->
+<!-- Processing: Associated Press Breaking -->
+<!-- Processing: NBC News Breaking -->
+<!-- Processing: TechCrunch -->
 <!-- Processing: Ars Technica -->
-<!-- Processing: O'Reilly Radar -->
-<!-- Processing: WIRED -->
 <!-- Processing: Slashdot -->
-<!-- Processing: Hacker News -->
+<!-- Processing: Lobsters Python -->
+<!-- Processing: Dev.to -->
 <!-- Processing: StackOverflow Blog -->
 <!-- Processing: Phoronix Linux News -->
+<!-- Processing: OMG! Ubuntu -->
 <!-- Processing: DistroWatch -->
 <!-- Processing: Linux.com -->
-<!-- Processing: Red Hat Blog -->
 <!-- Processing: Ubuntu Blog -->
+<!-- Processing: GitHub Blog -->
+<!-- Processing: GitLab Blog -->
 <!-- Processing: InfoQ -->
-<!-- Processing: Martin Fowler -->
-<!-- Processing: Coding Horror -->
+<!-- Processing: DZone -->
 <!-- Processing: The Pragmatic Engineer -->
+<!-- Processing: Gizmodo -->
 <!-- Processing: Kotaku -->
-<!-- Processing: Schneier on Security -->
-<!-- Generated 12 new posts out of 28 feeds processed -->
+<!-- Processing: Boing Boing -->
+<!-- Processing: Krebs on Security -->
+<!-- Generated 8 new posts out of 33 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">Feed & Fortune</h1>
-    <div class="newspaper-date">Saturday, December 19, 2026 - 15:14 UTC</div>
+    <h1 class="newspaper-title">Digital Dispatch</h1>
+    <div class="newspaper-date">Saturday, December 19, 2026 - 19:24 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -92,12 +98,12 @@
             </div>
         </div>
 <div class="story">
-            
+            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261210-jensen-huang-mb-1307-8e5030.jpg" alt="Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
-                <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss" target="_blank">Canada’s commitment to international law stops at Palestine</a></span>
-                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-12-18 23:55</span>
+                <span class="fa fa-fw fa-broadcast-tower"></span>
+                <span class="title"><a href="https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421" target="_blank">Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang</a></span>
+                <span class="feed">NBC News Top Stories</span>
+                <span class="time">2026-12-19 00:56</span>
             </div>
         </div>
 </div>
@@ -105,6 +111,15 @@
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">Technology</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-microchip"></span>
+                <span class="title"><a href="https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/" target="_blank">The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free</a></span>
+                <span class="feed">TechCrunch</span>
+                <span class="time">2026-12-19 18:00</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://media.wired.com/photos/6b25bd962bdb6e6f9d6ba7c1/master/pass/Kernel-Panic-Data-Exposure-Risk-Security.jpg" alt="Celebrities Aren’t the Worst Part of the Border Control Data Exposures" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -150,20 +165,20 @@
                 <span class="time">2026-12-18 23:41</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Guanidine-3D-balls-500x500.jpg" alt="Chemists turn carbon dioxide from the air into recyclable plastic" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-cog"></span>
-                <span class="title"><a href="https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/" target="_blank">Chemists turn carbon dioxide from the air into recyclable plastic</a></span>
-                <span class="feed">Ars Technica</span>
-                <span class="time">2026-12-18 23:23</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">Development</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-code"></span>
+                <span class="title"><a href="https://dev.to/naveen_reddy_enukonda/civiclens-ai-ai-powered-civic-issue-analysis-oag" target="_blank">CivicLens AI: AI-Powered Civic Issue Analysis</a></span>
+                <span class="feed">DEV Community</span>
+                <span class="time">2026-12-19 19:23</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -209,15 +224,6 @@
                 <span class="time">2026-12-19 01:51</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/news/Wine-12.0-rc3-Released" target="_blank">Wine 12.0-rc3 Brings 50 Bug Fixes, Including For A 19 Year Old Bug</a></span>
-                <span class="feed">Phoronix</span>
-                <span class="time">2026-12-18 23:55</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section security-news" id="security">
@@ -237,6 +243,33 @@
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://kotaku.com/app/uploads/2026/12/Naruto-Project-Rasengan-official-artwork-Shueisha-1280x720.jpg" alt="New Trailer And Plot Details For Naruto: Shadow Rising Released, Live-Action Naruto Movie Credited For Its Existence" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://kotaku.com/new-trailer-and-plot-details-for-naruto-shadow-rising-released-live-action-naruto-movie-credited-for-its-existence-2001011107" target="_blank">New Trailer And Plot Details For Naruto: Shadow Rising Released, Live-Action Naruto Movie Credited For Its Existence</a></span>
+                <span class="feed">Kotaku</span>
+                <span class="time">2026-12-19 19:00</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://gizmodo.com/app/uploads/2026/12/bryan-bedford-faa-1280x853.jpg" alt="The Head of the FAA Reportedly Wants Human Traffic Control Decisions to Be the ‘Exception’" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/the-head-of-the-faa-reportedly-wants-human-traffic-control-decisions-to-be-the-exception-2000854549" target="_blank">The Head of the FAA Reportedly Wants Human Traffic Control Decisions to Be the ‘Exception’</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2026-12-19 18:07</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/Plantum.jpg?fit=2250%2C1500&amp;quality=89&amp;ssl=1" alt="Find out what that unlabeled houseplant is with Plantum for $13.99" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-arrow-right"></span>
+                <span class="title"><a href="https://boingboing.net/2026/12/19/find-out-what-that-unlabeled-houseplant-is-with-plantum-for-13-99.html" target="_blank">Find out what that unlabeled houseplant is with Plantum for $13.99</a></span>
+                <span class="feed">Boing Boing</span>
+                <span class="time">2026-12-19 16:00</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://kotaku.com/app/uploads/2026/12/doomsdaythor-1280x720.jpg" alt="Cinema Protests Avengers: Doomsday’s Infinity Vision DLC Post-Credits Scene By Producing Cardboard Cut-Out Recreation" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -264,33 +297,6 @@
                 <span class="time">2026-12-19 01:22</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://gizmodo.com/app/uploads/2025/07/airport-radar-air-traffic-control-1280x853.jpg" alt="Whistleblower Says FAA’s AI Tools Are Making Flying More Dangerous" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-computer"></span>
-                <span class="title"><a href="https://gizmodo.com/whistleblower-says-faas-ai-tools-are-making-flying-more-dangerous-2000854394" target="_blank">Whistleblower Says FAA’s AI Tools Are Making Flying More Dangerous</a></span>
-                <span class="feed">Gizmodo</span>
-                <span class="time">2026-12-18 23:30</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://kotaku.com/app/uploads/2026/08/large-1280x720.jpg" alt="GTA 6′s Rubber-Banding Problem Has Ruined Racing For Me" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://kotaku.com/gta-6s-rubber-banding-problem-has-ruined-racing-for-me-2001010852" target="_blank">GTA 6′s Rubber-Banding Problem Has Ruined Racing For Me</a></span>
-                <span class="feed">Kotaku</span>
-                <span class="time">2026-12-18 23:00</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://lifehacker.com/imagery/articles/01MA4TCCDJMF7XMFHDYHJPTZ2Z/hero-image.jpg" alt="That &#x27;Health Age&#x27; Score Is Really Just Vanity Points" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-life-ring"></span>
-                <span class="title"><a href="https://lifehacker.com/health/what-that-health-age-score-actually-means?utm_medium=RSS" target="_blank">That &#x27;Health Age&#x27; Score Is Really Just Vanity Points</a></span>
-                <span class="feed">Lifehacker</span>
-                <span class="time">2026-12-18 20:30</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
@@ -305,22 +311,13 @@
                 <span class="time">2026-12-18 22:02</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://www.smbc-comics.com/comics/1797564336-20261218.webp" alt="Saturday Morning Breakfast Cereal - Ethics" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-smile"></span>
-                <span class="title"><a href="https://www.smbc-comics.com/comic/ethics-10" target="_blank">Saturday Morning Breakfast Cereal - Ethics</a></span>
-                <span class="feed">Saturday Morning Breakfast Cereal</span>
-                <span class="time">2026-12-18 16:20</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 27 | Last 24h: 60 | Total Sources: 41 | With Images: 276 |
-        Last Updated: 15:14 UTC
+        Displayed: 26 | Last 24h: 44 | Total Sources: 41 | With Images: 276 |
+        Last Updated: 19:24 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
