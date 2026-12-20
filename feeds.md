@@ -1,35 +1,35 @@
-<!-- Processing 54 RSS feeds at 2026-12-20 07:17:57 UTC -->
+<!-- Processing 54 RSS feeds at 2026-12-20 13:54:20 UTC -->
 <!-- Processing: XKCD -->
-<!-- Processing: Saturday Morning Breakfast Cereal -->
 <!-- Processing: Penny Arcade -->
 <!-- Processing: Poorly Drawn Lines -->
-<!-- Processing: Garfield -->
-<!-- Processing: Questionable Content -->
-<!-- Processing: Dinosaur Comics -->
 <!-- Processing: CNN Top Stories -->
-<!-- Processing: NPR News -->
+<!-- Processing: CNN Breaking News -->
+<!-- Processing: BBC World News -->
+<!-- Processing: Al Jazeera Breaking News -->
+<!-- Processing: Reuters Top News -->
+<!-- Processing: Reuters World News -->
+<!-- Processing: Associated Press Breaking -->
+<!-- Processing: ABC News Breaking -->
 <!-- Processing: NBC News Breaking -->
 <!-- Processing: Guardian World News -->
-<!-- Processing: The Verge -->
 <!-- Processing: Ars Technica -->
+<!-- Processing: O'Reilly Radar -->
+<!-- Processing: WIRED -->
+<!-- Processing: Lobsters Python -->
 <!-- Processing: Hacker News -->
-<!-- Processing: Dev.to -->
+<!-- Processing: StackOverflow Blog -->
 <!-- Processing: Phoronix Linux News -->
 <!-- Processing: It's FOSS -->
-<!-- Processing: DistroWatch -->
-<!-- Processing: Linux.com -->
 <!-- Processing: Red Hat Blog -->
-<!-- Processing: GitLab Blog -->
+<!-- Processing: GitHub Blog -->
 <!-- Processing: InfoQ -->
 <!-- Processing: Martin Fowler -->
 <!-- Processing: The Pragmatic Engineer -->
-<!-- Processing: Lifehacker -->
-<!-- Processing: Krebs on Security -->
-<!-- Processing: Schneier on Security -->
-<!-- Generated 6 new posts out of 27 feeds processed -->
+<!-- Processing: Gizmodo -->
+<!-- Generated 8 new posts out of 27 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">The RSS Reporter</h1>
-    <div class="newspaper-date">Sunday, December 20, 2026 - 07:18 UTC</div>
+    <h1 class="newspaper-title">Digital Dispatch</h1>
+    <div class="newspaper-date">Sunday, December 20, 2026 - 13:54 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -45,6 +45,33 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-globe"></span>
+                <span class="title"><a href="https://www.aljazeera.com/sports/liveblog/2026/12/20/arsenal-vs-manchester-united-live-english-premier-league?traffic_source=rss" target="_blank">Arsenal vs Manchester United LIVE: Premier League</a></span>
+                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
+                <span class="time">2026-12-20 13:24</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://s.abcnews.com/images/Politics/vance-gty-jt-261219_1797713657559_hpMain_4x3t_384.jpg" alt="Intended as rallying cry, Vance&#x27;s Turning Point USA speech derailed by boos" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-tv"></span>
+                <span class="title"><a href="https://abcnews.com/Politics/vance-spars-hecklers-addresses-turning-point-usa-crowd/story?id=139065474" target="_blank">Intended as rallying cry, Vance&#x27;s Turning Point USA speech derailed by boos</a></span>
+                <span class="feed">ABC News: Top Stories</span>
+                <span class="time">2026-12-20 11:17</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg" alt="Israeli PM Eisenkot says government &#x27;will not surrender&#x27; as protests turn violent" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-earth-americas"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss" target="_blank">Israeli PM Eisenkot says government &#x27;will not surrender&#x27; as protests turn violent</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-20 11:14</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -72,38 +99,29 @@
                 <span class="time">2026-12-20 01:12</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket" target="_blank">A U.S. soldier was convicted of fraud over Maduro raid bets. Here&#x27;s what to know</a></span>
-                <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-12-20 00:38</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797724040358_wnn_kod_vance_booed_speech_261219_S3_1920x1080-bpvj9d.jpg" alt="Vance heckled in speech before conservative activists" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-broadcast-tower"></span>
-                <span class="title"><a href="https://www.nbcnews.com/nightly-news/video/vance-heckled-in-speech-before-conservative-activists-275601989560" target="_blank">Vance heckled in speech before conservative activists</a></span>
-                <span class="feed">NBC News Top Stories</span>
-                <span class="time">2026-12-19 23:47</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss" target="_blank">Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests</a></span>
-                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-12-19 22:00</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">Technology</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://media.wired.com/photos/68cb83e86a7338e553645554/master/pass/iPhone%2017%20Sage%20SOURCE%20Julian%20Chokkattu.jpg" alt="The Best AT&amp;T iPhone Deals: Trade-Ins, Plans, and iPhone Models" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-bolt"></span>
+                <span class="title"><a href="https://www.wired.com/story/best-atandt-iphone-deal/" target="_blank">The Best AT&amp;T iPhone Deals: Trade-Ins, Plans, and iPhone Models</a></span>
+                <span class="feed">WIRED</span>
+                <span class="time">2026-12-20 12:30</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-500x500.jpg" alt="What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer." class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-cog"></span>
+                <span class="title"><a href="https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/" target="_blank">What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.</a></span>
+                <span class="feed">Ars Technica</span>
+                <span class="time">2026-12-20 12:05</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-500x500.jpg" alt="Review: With Dune Part III, we have a sci-fi trilogy for the ages" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -132,24 +150,6 @@
             </div>
         </div>
 <div class="story">
-            <img src="https://media.wired.com/photos/6b25bd962bdb6e6f9d6ba7c1/master/pass/Kernel-Panic-Data-Exposure-Risk-Security.jpg" alt="Celebrities Aren’t the Worst Part of the Border Control Data Exposures" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-bolt"></span>
-                <span class="title"><a href="https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/" target="_blank">Celebrities Aren’t the Worst Part of the Border Control Data Exposures</a></span>
-                <span class="feed">WIRED</span>
-                <span class="time">2026-12-19 13:00</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://cdn.arstechnica.net/wp-content/uploads/2017/10/GettyImages-506079846-500x500.jpg" alt="Trump aims to cement lax methane rules for oil and gas" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-cog"></span>
-                <span class="title"><a href="https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/" target="_blank">Trump aims to cement lax methane rules for oil and gas</a></span>
-                <span class="feed">Ars Technica</span>
-                <span class="time">2026-12-19 12:15</span>
-            </div>
-        </div>
-<div class="story">
             <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="New Bill Ending Daylight Saving Time Fails In US Senate" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-comments"></span>
@@ -163,6 +163,24 @@
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">Development</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-y"></span>
+                <span class="title"><a href="https://github.com/LEXUGE/robotic" target="_blank">Block Anthropic traffic from your websites</a></span>
+                <span class="feed">Hacker News</span>
+                <span class="time">2026-12-20 12:37</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-linux"></span>
+                <span class="title"><a href="https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling" target="_blank">Oxygen Labs Project Experimenting With New KDE Styling Concepts</a></span>
+                <span class="feed">Phoronix</span>
+                <span class="time">2026-12-20 11:35</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -199,29 +217,20 @@
                 <span class="time">2026-12-20 01:37</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-code"></span>
-                <span class="title"><a href="https://dev.to/worktoolkitlab/why-excel-pivot-tables-break-when-opened-in-google-sheets-and-how-to-rebuild-with-query-j1" target="_blank">Why Excel Pivot Tables Break When Opened in Google Sheets (And How to Rebuild with QUERY)</a></span>
-                <span class="feed">DEV Community</span>
-                <span class="time">2026-12-20 01:25</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-y"></span>
-                <span class="title"><a href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html" target="_blank">Don&#x27;t pay Claude API rates</a></span>
-                <span class="feed">Hacker News</span>
-                <span class="time">2026-12-19 22:47</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://gizmodo.com/app/uploads/2026/12/YIR_Authors_on_Authors-2-2-1280x853.jpg" alt="39 Sci-Fi, Fantasy, and Horror Authors Pick Their Favorite Sci-Fi, Fantasy, and Horror Books of 2026" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/39-sci-fi-fantasy-and-horror-authors-pick-their-favorite-sci-fi-fantasy-and-horror-books-of-2026-2000852016" target="_blank">39 Sci-Fi, Fantasy, and Horror Authors Pick Their Favorite Sci-Fi, Fantasy, and Horror Books of 2026</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2026-12-20 13:00</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://kotaku.com/app/uploads/2026/12/vampireparty.jpg" alt="The Vampire Survivors Go 3D In Free Surprise Party Game On Steam" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -267,15 +276,6 @@
                 <span class="time">2026-12-19 19:00</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://gizmodo.com/app/uploads/2026/12/bryan-bedford-faa-1280x853.jpg" alt="The Head of the FAA Reportedly Wants Human Traffic Control Decisions to Be the ‘Exception’" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-computer"></span>
-                <span class="title"><a href="https://gizmodo.com/the-head-of-the-faa-reportedly-wants-human-traffic-control-decisions-to-be-the-exception-2000854549" target="_blank">The Head of the FAA Reportedly Wants Human Traffic Control Decisions to Be the ‘Exception’</a></span>
-                <span class="feed">Gizmodo</span>
-                <span class="time">2026-12-19 18:07</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
@@ -295,8 +295,8 @@
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 25 | Last 24h: 38 | Total Sources: 41 | With Images: 271 |
-        Last Updated: 07:18 UTC
+        Displayed: 25 | Last 24h: 41 | Total Sources: 41 | With Images: 270 |
+        Last Updated: 13:54 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
