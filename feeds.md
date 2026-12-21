@@ -1,43 +1,37 @@
-<!-- Processing 54 RSS feeds at 2026-12-21 16:25:15 UTC -->
-<!-- Processing: XKCD -->
-<!-- Processing: Penny Arcade -->
+<!-- Processing 54 RSS feeds at 2026-12-21 23:20:19 UTC -->
+<!-- Processing: Saturday Morning Breakfast Cereal -->
+<!-- Processing: Poorly Drawn Lines -->
 <!-- Processing: Garfield -->
 <!-- Processing: Dilbert -->
 <!-- Processing: Cyanide & Happiness -->
-<!-- Processing: Girl Genius -->
+<!-- Processing: CNN Top Stories -->
 <!-- Processing: CNN Breaking News -->
 <!-- Processing: BBC Breaking News -->
-<!-- Processing: Al Jazeera Breaking News -->
 <!-- Processing: NPR News -->
-<!-- Processing: CBC News -->
-<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
 <!-- Processing: Reuters Top News -->
+<!-- Processing: Reuters World News -->
+<!-- Processing: Associated Press Breaking -->
 <!-- Processing: ABC News Breaking -->
 <!-- Processing: NBC News Breaking -->
-<!-- Processing: Guardian World News -->
 <!-- Processing: Sky News World -->
 <!-- Processing: TechCrunch -->
 <!-- Processing: The Verge -->
-<!-- Processing: O'Reilly Radar -->
+<!-- Processing: Ars Technica -->
 <!-- Processing: WIRED -->
-<!-- Processing: Hacker News -->
-<!-- Processing: Dev.to -->
+<!-- Processing: Slashdot -->
+<!-- Processing: Lobsters Python -->
 <!-- Processing: StackOverflow Blog -->
 <!-- Processing: Phoronix Linux News -->
-<!-- Processing: OMG! Ubuntu -->
-<!-- Processing: Red Hat Blog -->
-<!-- Processing: GitLab Blog -->
-<!-- Processing: InfoQ -->
-<!-- Processing: DZone -->
-<!-- Processing: The Pragmatic Engineer -->
+<!-- Processing: Linux.com -->
+<!-- Processing: GitHub Blog -->
+<!-- Processing: Coding Horror -->
 <!-- Processing: Lifehacker -->
-<!-- Processing: Gizmodo -->
+<!-- Processing: Kotaku -->
 <!-- Processing: Krebs on Security -->
-<!-- Processing: Schneier on Security -->
-<!-- Generated 19 new posts out of 34 feeds processed -->
+<!-- Generated 17 new posts out of 29 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">Feed & Fortune</h1>
-    <div class="newspaper-date">Monday, December 21, 2026 - 16:25 UTC</div>
+    <h1 class="newspaper-title">News Nugget Herald</h1>
+    <div class="newspaper-date">Monday, December 21, 2026 - 23:20 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -54,6 +48,51 @@
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
 <div class="story">
+            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797892476394_now_hallie_kapur_house_smuggling_261221_S3_1920x1080-n097rf.jpg" alt="House passes bill to curb AI chip smuggling amid Nvidia probe" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-broadcast-tower"></span>
+                <span class="title"><a href="https://www.nbcnews.com/video/house-passes-bill-to-curb-ai-chip-smuggling-amid-nvidia-probe-275679301719" target="_blank">House passes bill to curb AI chip smuggling amid Nvidia probe</a></span>
+                <span class="feed">NBC News Top Stories</span>
+                <span class="time">2026-12-21 22:34</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-radio"></span>
+                <span class="title"><a href="https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill" target="_blank">Congress just made it harder to sell Nvidia chips to China. Here&#x27;s what&#x27;s in the bill</a></span>
+                <span class="feed">NPR Topics: News</span>
+                <span class="time">2026-12-21 22:29</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://s.abcnews.com/images/US/Guantanamo-Bay-4-ht-gmh-261221_1797890142781_hpMain_4x3t_384.jpg" alt="Marines to be sent to Guantanamo Bay for training exercises amid US pressure campaign" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-tv"></span>
+                <span class="title"><a href="https://abcnews.com/Politics/marines-guantanamo-bay-training-exercises/story?id=139103652" target="_blank">Marines to be sent to Guantanamo Bay for training exercises amid US pressure campaign</a></span>
+                <span class="feed">ABC News: Top Stories</span>
+                <span class="time">2026-12-21 22:05</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8595/live/b150f280-fd71-11f1-83aa-1be806eb3ef7.jpg" alt="Joanne Young &#x27;hero of our time,&#x27; says judge as ex-husband sentenced to life" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-flag"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss" target="_blank">Joanne Young &#x27;hero of our time,&#x27; says judge as ex-husband sentenced to life</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-21 19:25</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://e3.365dm.com/26/12/1920x1080/skynews-netanyahu-israel_7439459.jpg?20261221170204" alt="Netanyahu says decision to cancel Iran strike has &#x27;dire ramifications&#x27; for Israel" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-satellite"></span>
+                <span class="title"><a href="https://news.sky.com/story/netanyahu-says-decision-to-cancel-iran-strike-has-dire-ramifications-for-israel-13626564" target="_blank">Netanyahu says decision to cancel Iran strike has &#x27;dire ramifications&#x27; for Israel</a></span>
+                <span class="feed">World News - Breaking international news and headlines | Sky News</span>
+                <span class="time">2026-12-21 16:51</span>
+            </div>
+        </div>
+<div class="story">
             
             <div class="story-content">
                 <span class="fa fa-fw fa-globe"></span>
@@ -62,56 +101,47 @@
                 <span class="time">2026-12-21 16:04</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://s.abcnews.com/images/Business/nadella-gty-jef-261221_1797859731476_hpMain_4x3t_384.jpg" alt="Microsoft CEO warns AI is &#x27;finding vulnerabilities everywhere&#x27;" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-tv"></span>
-                <span class="title"><a href="https://abcnews.com/Business/microsoft-ceo-warns-ai-finding-vulnerabilities/story?id=139089388" target="_blank">Microsoft CEO warns AI is &#x27;finding vulnerabilities everywhere&#x27;</a></span>
-                <span class="feed">ABC News: Top Stories</span>
-                <span class="time">2026-12-21 15:29</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer" target="_blank">U.S. Soccer names Roberto Martínez as head coach of the men&#x27;s national team</a></span>
-                <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-12-21 14:02</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/102e/live/90a0fa10-fd3c-11f1-b462-6bbda1ac84cb.jpg" alt="Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a &#x27;hostile threat&#x27;" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-flag"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss" target="_blank">Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a &#x27;hostile threat&#x27;</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-21 13:03</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/tdy_cln_weather-ayyxl8.jpg" alt="Severe storms across the country threaten holiday travel" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-broadcast-tower"></span>
-                <span class="title"><a href="https://www.today.com/video/severe-storms-across-the-country-threaten-holiday-travel-275642437610" target="_blank">Severe storms across the country threaten holiday travel</a></span>
-                <span class="feed">NBC News Top Stories</span>
-                <span class="time">2026-12-21 13:03</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-shield"></span>
-                <span class="title"><a href="https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies" target="_blank">King of Egyptian pop Mohamed Mounir dies aged 72</a></span>
-                <span class="feed">World news | The Guardian</span>
-                <span class="time">2026-12-21 11:31</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">Technology</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-laptop"></span>
+                <span class="title"><a href="https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia" target="_blank">Nvidia scandal propels Congress to crack down on chip exports</a></span>
+                <span class="feed">The Verge</span>
+                <span class="time">2026-12-21 23:05</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864-500x500.png" alt="EFF&#x27;s new browser extension strips Google and Bing down to Just the Links" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-cog"></span>
+                <span class="title"><a href="https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/" target="_blank">EFF&#x27;s new browser extension strips Google and Bing down to Just the Links</a></span>
+                <span class="feed">Ars Technica</span>
+                <span class="time">2026-12-21 22:11</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-microchip"></span>
+                <span class="title"><a href="https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/" target="_blank">Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it</a></span>
+                <span class="feed">TechCrunch</span>
+                <span class="time">2026-12-21 21:55</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/master/pass/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg" alt="Congress Just Took the AI Chip War Against China Into Its Own Hands" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-bolt"></span>
+                <span class="title"><a href="https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/" target="_blank">Congress Just Took the AI Chip War Against China Into Its Own Hands</a></span>
+                <span class="feed">WIRED</span>
+                <span class="time">2026-12-21 21:52</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -130,47 +160,38 @@
                 <span class="time">2026-12-21 14:56</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://media.wired.com/photos/6abeb0c6be4bdb85e3b4d7e4/master/pass/Artificial-NYFF-Screening-Culture.jpg" alt="‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-bolt"></span>
-                <span class="title"><a href="https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/" target="_blank">‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers</a></span>
-                <span class="feed">WIRED</span>
-                <span class="time">2026-12-21 12:00</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-microchip"></span>
-                <span class="title"><a href="https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/" target="_blank">In India, astrology apps have overtaken dating apps, with a boost from AI</a></span>
-                <span class="feed">TechCrunch</span>
-                <span class="time">2026-12-21 01:00</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-laptop"></span>
-                <span class="title"><a href="https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026" target="_blank">The Verge’s 2026 holiday gift guide</a></span>
-                <span class="feed">The Verge</span>
-                <span class="time">2026-12-20 18:00</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="The US Senate Just Passed Sweeping AI Chip Export Controls, Setting Up House Vote" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://hardware.slashdot.org/story/26/12/20/202244/the-us-senate-just-passed-sweeping-ai-chip-export-controls-setting-up-house-vote?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">The US Senate Just Passed Sweeping AI Chip Export Controls, Setting Up House Vote</a></span>
-                <span class="feed">Slashdot</span>
-                
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">Development</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-linux"></span>
+                <span class="title"><a href="https://www.phoronix.com/news/Linux-7.5-No-Zen-6-VMScape" target="_blank">Linux 7.5 Merges Change To Confirm AMD Zen 6 CPUs Not Affected By VMScape</a></span>
+                <span class="feed">Phoronix</span>
+                <span class="time">2026-12-21 22:42</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-github"></span>
+                <span class="title"><a href="https://blog.github.com/open-source/git/highlights-from-git-2-98/" target="_blank">Highlights from Git 2.98</a></span>
+                <span class="feed">The GitHub Blog</span>
+                <span class="time">2026-12-21 17:30</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-stack-overflow"></span>
+                <span class="title"><a href="https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/" target="_blank">So Your Agent Is Testing Its Own Assumptions</a></span>
+                <span class="feed">Stack Overflow Blog</span>
+                <span class="time">2026-12-21 17:17</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -198,38 +219,20 @@
                 <span class="time">2026-12-21 15:39</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-y"></span>
-                <span class="title"><a href="https://simmsreeve.com/blog/lucky/" target="_blank">Anthropic Wants to End Humanity&#x27;s Good Fortunes</a></span>
-                <span class="feed">Hacker News</span>
-                <span class="time">2026-12-21 14:47</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/review/nvdriver-benchmarks" target="_blank">Benchmarking The AI+Rust Created NVDRIVER Against Nouveau vs. NVIDIA R620 Linux GPU Drivers</a></span>
-                <span class="feed">Phoronix</span>
-                <span class="time">2026-12-21 14:40</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/news/GNU-Linux-Libre-7.4-gnu" target="_blank">GNU Linux-Libre 7.4 Released, &quot;Free The Firmware&quot; Call To Reverse Engineer More Firmware</a></span>
-                <span class="feed">Phoronix</span>
-                <span class="time">2026-12-21 01:17</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section security-news" id="security">
 <h2 class="section-header">Security</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-shield-halved"></span>
+                <span class="title"><a href="https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/" target="_blank">Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge</a></span>
+                <span class="feed">Krebs on Security</span>
+                <span class="time">2026-12-21 23:05</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -244,6 +247,24 @@
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://kotaku.com/app/uploads/2026/12/discs-1280x699.jpg" alt="PlayStation Deletes Christmas Tweet Referencing Physical Games As Backlash To Sony Killing Discs Shows No Signs Of Stopping" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://kotaku.com/playstation-deletes-christmas-tweet-referencing-physical-games-as-backlash-to-sony-killing-discs-shows-no-signs-of-stopping-2001011797" target="_blank">PlayStation Deletes Christmas Tweet Referencing Physical Games As Backlash To Sony Killing Discs Shows No Signs Of Stopping</a></span>
+                <span class="feed">Kotaku</span>
+                <span class="time">2026-12-21 23:19</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://lifehacker.com/imagery/articles/01MAD93RGZGA585GHZY30QFFSR/hero-image.jpg" alt="Apple&#x27;s Newest Security Update Patches a Serious Security Flaw Aimed at Specific Individuals" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-life-ring"></span>
+                <span class="title"><a href="https://lifehacker.com/tech/apples-newest-security-update-patches-an-actively-exploited-vulnerability?utm_medium=RSS" target="_blank">Apple&#x27;s Newest Security Update Patches a Serious Security Flaw Aimed at Specific Individuals</a></span>
+                <span class="feed">Lifehacker</span>
+                <span class="time">2026-12-21 21:55</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://gizmodo.com/app/uploads/2026/12/Lanternflies-on-a-tree-wide-shot-1280x853.jpg" alt="The Secret to Fighting Spotted Lanternflies May Be in Their Butts" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -280,29 +301,20 @@
                 <span class="time">2026-12-20 23:44</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://gizmodo.com/app/uploads/2026/12/nirvana-bleach-album-cover-1280x996.jpg" alt="Did the FDA Really Just Approve a Bleach-Injection Trial for Cancer Patients?" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-computer"></span>
-                <span class="title"><a href="https://gizmodo.com/did-the-fda-really-just-approve-a-bleach-injection-trial-for-cancer-patients-2000854597" target="_blank">Did the FDA Really Just Approve a Bleach-Injection Trial for Cancer Patients?</a></span>
-                <span class="feed">Gizmodo</span>
-                <span class="time">2026-12-20 22:12</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/Microsoft-Office-Professional-Plus-2019-for-Windows.jpg?fit=2250%2C1500&amp;quality=89&amp;ssl=1" alt="$16.97 puts Office 2019 on the family PC, no Microsoft account required" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-arrow-right"></span>
-                <span class="title"><a href="https://boingboing.net/2026/12/20/16-97-puts-office-2019-on-the-family-pc-no-microsoft-account-required.html" target="_blank">$16.97 puts Office 2019 on the family PC, no Microsoft account required</a></span>
-                <span class="feed">Boing Boing</span>
-                <span class="time">2026-12-20 22:00</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
 <h2 class="section-header">Daily Comics</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://www.smbc-comics.com/comics/1797819486-20261221.webp" alt="Saturday Morning Breakfast Cereal - Math" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-smile"></span>
+                <span class="title"><a href="https://www.smbc-comics.com/comic/math-6" target="_blank">Saturday Morning Breakfast Cereal - Math</a></span>
+                <span class="feed">Saturday Morning Breakfast Cereal</span>
+                <span class="time">2026-12-21 16:30</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -321,22 +333,13 @@
                 <span class="time">2026-12-21 05:00</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://www.questionablecontent.net/comics/5986.png" alt="DIRECTEMBER: Canadian pocket change" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-music"></span>
-                <span class="title"><a href="https://questionablecontent.net/view.php?comic=5986" target="_blank">DIRECTEMBER: Canadian pocket change</a></span>
-                <span class="feed">QC RSS v2</span>
-                <span class="time">2026-12-20 21:39</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 28 | Last 24h: 42 | Total Sources: 41 | With Images: 269 |
-        Last Updated: 16:25 UTC
+        Displayed: 29 | Last 24h: 47 | Total Sources: 41 | With Images: 269 |
+        Last Updated: 23:20 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
