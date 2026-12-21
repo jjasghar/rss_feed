@@ -1,36 +1,40 @@
-<!-- Processing 54 RSS feeds at 2026-12-21 00:55:48 UTC -->
-<!-- Processing: XKCD -->
-<!-- Processing: Poorly Drawn Lines -->
-<!-- Processing: Garfield -->
+<!-- Processing 54 RSS feeds at 2026-12-21 06:37:02 UTC -->
+<!-- Processing: Saturday Morning Breakfast Cereal -->
+<!-- Processing: Penny Arcade -->
 <!-- Processing: Dilbert -->
 <!-- Processing: Questionable Content -->
+<!-- Processing: Dinosaur Comics -->
 <!-- Processing: CNN Top Stories -->
+<!-- Processing: CNN Breaking News -->
+<!-- Processing: BBC World News -->
 <!-- Processing: Al Jazeera Breaking News -->
-<!-- Processing: NPR News -->
 <!-- Processing: CBC News -->
 <!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
-<!-- Processing: Associated Press Breaking -->
-<!-- Processing: Guardian World News -->
-<!-- Processing: Ars Technica -->
-<!-- Processing: O'Reilly Radar -->
-<!-- Processing: Slashdot -->
-<!-- Processing: Dev.to -->
-<!-- Processing: StackOverflow Blog -->
+<!-- Processing: Reuters Top News -->
+<!-- Processing: Reuters World News -->
+<!-- Processing: ABC News Breaking -->
+<!-- Processing: Sky News World -->
+<!-- Processing: TechCrunch -->
+<!-- Processing: WIRED -->
+<!-- Processing: Lobsters Python -->
+<!-- Processing: Hacker News -->
 <!-- Processing: Phoronix Linux News -->
-<!-- Processing: It's FOSS -->
+<!-- Processing: OMG! Ubuntu -->
 <!-- Processing: DistroWatch -->
-<!-- Processing: Ubuntu Blog -->
-<!-- Processing: GitLab Blog -->
+<!-- Processing: Red Hat Blog -->
+<!-- Processing: GitHub Blog -->
+<!-- Processing: InfoQ -->
 <!-- Processing: DZone -->
 <!-- Processing: Martin Fowler -->
-<!-- Processing: Lifehacker -->
+<!-- Processing: The Pragmatic Engineer -->
 <!-- Processing: Gizmodo -->
 <!-- Processing: Kotaku -->
-<!-- Processing: Boing Boing -->
-<!-- Generated 8 new posts out of 27 feeds processed -->
+<!-- Processing: Krebs on Security -->
+<!-- Processing: Schneier on Security -->
+<!-- Generated 10 new posts out of 31 feeds processed -->
 <div class="newspaper-header">
     <h1 class="newspaper-title">The Daily Scoop</h1>
-    <div class="newspaper-date">Monday, December 21, 2026 - 00:56 UTC</div>
+    <div class="newspaper-date">Monday, December 21, 2026 - 06:37 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -46,6 +50,33 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg" alt="Fresh strikes on Putin&#x27;s Crimean Bridge halt rail traffic, Ukraine says" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-earth-americas"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss" target="_blank">Fresh strikes on Putin&#x27;s Crimean Bridge halt rail traffic, Ukraine says</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-21 06:32</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-globe"></span>
+                <span class="title"><a href="https://www.aljazeera.com/features/2026/12/21/kashmirs-papier-mache-christmas-craft-caught-in-crossfire-of-distant-wars?traffic_source=rss" target="_blank">Kashmir’s papier-mache Christmas craft caught in crossfire of distant wars</a></span>
+                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
+                <span class="time">2026-12-21 06:15</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://s.abcnews.com/images/GMA/Frankie-Valli-1-ap-gmh-261214_1797273072482_hpMain_4x3t_384.jpg" alt="Frankie Valli, legendary Four Seasons singer, dies at 92" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-tv"></span>
+                <span class="title"><a href="https://abcnews.com/GMA/Culture/frankie-valli-legendary-seasons-singer-dies-92/story?id=138912762" target="_blank">Frankie Valli, legendary Four Seasons singer, dies at 92</a></span>
+                <span class="feed">ABC News: Top Stories</span>
+                <span class="time">2026-12-21 05:07</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -65,39 +96,12 @@
             </div>
         </div>
 <div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9cc8/live/56e765f0-fbf9-11f1-bd0a-d3140ebbd999.jpg" alt="Briefings against King over Lords plan must stop, says No 10" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://e3.365dm.com/26/12/1920x1080/skynews-crimea-reuters-bridge_7438246.jpg?20261220134409" alt="Fresh strikes on Crimea bridge have &#x27;cut off all connections&#x27; to Russia, Ukraine says" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
-                <span class="fa fa-fw fa-flag"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss" target="_blank">Briefings against King over Lords plan must stop, says No 10</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-20 19:08</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again" target="_blank">Struggling to restart an old habit? Sign up for Life Kit&#x27;s Guide to Trying Again</a></span>
-                <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-12-20 17:02</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797776213499_Mtp_clip_scottepstein_261220_S3_1920x1080-utbypq.jpg" alt="Tim Scott says ‘I can only speculate’ on why President Trump vetoed Epstein bill" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-broadcast-tower"></span>
-                <span class="title"><a href="https://www.nbcnews.com/meet-the-press/video/tim-scott-says-i-can-only-speculate-on-why-president-trump-vetoed-epstein-bill-275611717942" target="_blank">Tim Scott says ‘I can only speculate’ on why President Trump vetoed Epstein bill</a></span>
-                <span class="feed">NBC News Top Stories</span>
-                <span class="time">2026-12-20 14:16</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/sports/liveblog/2026/12/20/arsenal-vs-manchester-united-live-english-premier-league?traffic_source=rss" target="_blank">Arsenal vs Manchester United LIVE: Premier League</a></span>
-                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-12-20 13:24</span>
+                <span class="fa fa-fw fa-satellite"></span>
+                <span class="title"><a href="https://news.sky.com/story/fresh-strikes-on-crimea-bridge-have-cut-off-all-connections-to-russia-ukraine-says-13626347" target="_blank">Fresh strikes on Crimea bridge have &#x27;cut off all connections&#x27; to Russia, Ukraine says</a></span>
+                <span class="feed">World News - Breaking international news and headlines | Sky News</span>
+                <span class="time">2026-12-20 23:58</span>
             </div>
         </div>
 </div>
@@ -105,6 +109,15 @@
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">Technology</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-microchip"></span>
+                <span class="title"><a href="https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/" target="_blank">In India, astrology apps have overtaken dating apps, with a boost from AI</a></span>
+                <span class="feed">TechCrunch</span>
+                <span class="time">2026-12-21 01:00</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -150,15 +163,6 @@
                 
             </div>
         </div>
-<div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="New Bill Ending Daylight Saving Time Fails In US Senate" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://news.slashdot.org/story/26/12/19/0458246/new-bill-ending-daylight-saving-time-fails-in-us-senate?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">New Bill Ending Daylight Saving Time Fails In US Senate</a></span>
-                <span class="feed">Slashdot</span>
-                
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
@@ -167,10 +171,37 @@
 <div class="story">
             
             <div class="story-content">
+                <span class="fa fa-fw fa-linux"></span>
+                <span class="title"><a href="https://www.phoronix.com/news/GNU-Linux-Libre-7.4-gnu" target="_blank">GNU Linux-Libre 7.4 Released, &quot;Free The Firmware&quot; Call To Reverse Engineer More Firmware</a></span>
+                <span class="feed">Phoronix</span>
+                <span class="time">2026-12-21 01:17</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
                 <span class="fa fa-fw fa-code"></span>
                 <span class="title"><a href="https://dev.to/s_l_d1e1e748350b92d29c733/10-days-until-germanys-jan-2027-e-invoice-mandate-generating-hybrid-zugferd-23-pdfs-in-pure-1o3f" target="_blank">10 Days Until Germany&#x27;s Jan 2027 E-Invoice Mandate: Generating Hybrid ZUGFeRD 2.3 PDFs in Pure Node.js (Zero JVM)</a></span>
                 <span class="feed">DEV Community</span>
                 <span class="time">2026-12-21 00:51</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-y"></span>
+                <span class="title"><a href="https://verne.sh/goodbye-anthropic/" target="_blank">Goodbye, Anthropic</a></span>
+                <span class="feed">Hacker News</span>
+                <span class="time">2026-12-20 23:50</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2023/11/handbrake-logo-on-colourful-background.jpg?resize=406%2C232&amp;ssl=1" alt="HandBrake update adds 11 new audio filters, Intel VP9 encoder" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-ubuntu"></span>
+                <span class="title"><a href="https://www.omgubuntu.co.uk/2026/12/handbrake-1-12-update" target="_blank">HandBrake update adds 11 new audio filters, Intel VP9 encoder</a></span>
+                <span class="feed">OMG! Ubuntu</span>
+                <span class="time">2026-12-20 22:38</span>
             </div>
         </div>
 <div class="story">
@@ -191,38 +222,20 @@
                 <span class="time">2026-12-20 18:22</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-code"></span>
-                <span class="title"><a href="https://dev.to/jay_rerollmylife/how-the-rock-star-life-simulator-path-works-under-the-hood-in-rerollmylife-3297" target="_blank">How the rock star life simulator path works under the hood in RerollMyLife</a></span>
-                <span class="feed">DEV Community</span>
-                <span class="time">2026-12-20 18:00</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://res.infoq.com/news/2026/12/copilot-fusion-orchestration/en/headerimage/openssf-consumption-manifesto-1797787701353.jpeg" alt="Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-info-circle"></span>
-                <span class="title"><a href="https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs</a></span>
-                <span class="feed">InfoQ</span>
-                <span class="time">2026-12-20 18:00</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-y"></span>
-                <span class="title"><a href="https://github.com/LEXUGE/robotic" target="_blank">Block Anthropic traffic from your websites</a></span>
-                <span class="feed">Hacker News</span>
-                <span class="time">2026-12-20 12:37</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://kotaku.com/app/uploads/2026/12/hello.jpg" alt="Yakuza Boss Regrets How Recent Comments About Female Players Were Interpreted, Says Studio Will Continue Making Games ‘We Hope Will Resonate With Adult Men’" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://kotaku.com/yakuza-boss-regrets-how-recent-comments-about-female-players-were-interpreted-says-studio-will-continue-making-games-we-hope-will-resonate-with-adult-men-2001011432" target="_blank">Yakuza Boss Regrets How Recent Comments About Female Players Were Interpreted, Says Studio Will Continue Making Games ‘We Hope Will Resonate With Adult Men’</a></span>
+                <span class="feed">Kotaku</span>
+                <span class="time">2026-12-21 05:53</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://kotaku.com/app/uploads/2026/12/ntbtstmovie.jpg" alt="Nirvanna The Band The Show’s Next Plan: Bringing Back Interactive DVD Menus" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -296,8 +309,8 @@
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 25 | Last 24h: 34 | Total Sources: 41 | With Images: 269 |
-        Last Updated: 00:56 UTC
+        Displayed: 26 | Last 24h: 35 | Total Sources: 41 | With Images: 269 |
+        Last Updated: 06:37 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
