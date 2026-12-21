@@ -1,40 +1,43 @@
-<!-- Processing 54 RSS feeds at 2026-12-21 06:37:02 UTC -->
-<!-- Processing: Saturday Morning Breakfast Cereal -->
+<!-- Processing 54 RSS feeds at 2026-12-21 16:25:15 UTC -->
+<!-- Processing: XKCD -->
 <!-- Processing: Penny Arcade -->
+<!-- Processing: Garfield -->
 <!-- Processing: Dilbert -->
-<!-- Processing: Questionable Content -->
-<!-- Processing: Dinosaur Comics -->
-<!-- Processing: CNN Top Stories -->
+<!-- Processing: Cyanide & Happiness -->
+<!-- Processing: Girl Genius -->
 <!-- Processing: CNN Breaking News -->
-<!-- Processing: BBC World News -->
+<!-- Processing: BBC Breaking News -->
 <!-- Processing: Al Jazeera Breaking News -->
+<!-- Processing: NPR News -->
 <!-- Processing: CBC News -->
 <!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
 <!-- Processing: Reuters Top News -->
-<!-- Processing: Reuters World News -->
 <!-- Processing: ABC News Breaking -->
+<!-- Processing: NBC News Breaking -->
+<!-- Processing: Guardian World News -->
 <!-- Processing: Sky News World -->
 <!-- Processing: TechCrunch -->
+<!-- Processing: The Verge -->
+<!-- Processing: O'Reilly Radar -->
 <!-- Processing: WIRED -->
-<!-- Processing: Lobsters Python -->
 <!-- Processing: Hacker News -->
+<!-- Processing: Dev.to -->
+<!-- Processing: StackOverflow Blog -->
 <!-- Processing: Phoronix Linux News -->
 <!-- Processing: OMG! Ubuntu -->
-<!-- Processing: DistroWatch -->
 <!-- Processing: Red Hat Blog -->
-<!-- Processing: GitHub Blog -->
+<!-- Processing: GitLab Blog -->
 <!-- Processing: InfoQ -->
 <!-- Processing: DZone -->
-<!-- Processing: Martin Fowler -->
 <!-- Processing: The Pragmatic Engineer -->
+<!-- Processing: Lifehacker -->
 <!-- Processing: Gizmodo -->
-<!-- Processing: Kotaku -->
 <!-- Processing: Krebs on Security -->
 <!-- Processing: Schneier on Security -->
-<!-- Generated 10 new posts out of 31 feeds processed -->
+<!-- Generated 19 new posts out of 34 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">The Daily Scoop</h1>
-    <div class="newspaper-date">Monday, December 21, 2026 - 06:37 UTC</div>
+    <h1 class="newspaper-title">Feed & Fortune</h1>
+    <div class="newspaper-date">Monday, December 21, 2026 - 16:25 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -51,57 +54,57 @@
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
 <div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg" alt="Fresh strikes on Putin&#x27;s Crimean Bridge halt rail traffic, Ukraine says" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-earth-americas"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss" target="_blank">Fresh strikes on Putin&#x27;s Crimean Bridge halt rail traffic, Ukraine says</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-21 06:32</span>
-            </div>
-        </div>
-<div class="story">
             
             <div class="story-content">
                 <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/features/2026/12/21/kashmirs-papier-mache-christmas-craft-caught-in-crossfire-of-distant-wars?traffic_source=rss" target="_blank">Kashmir’s papier-mache Christmas craft caught in crossfire of distant wars</a></span>
+                <span class="title"><a href="https://www.aljazeera.com/video/newsfeed/2026/12/21/is-uk-pm-andy-burnham-on-track-to-end-homelessness?traffic_source=rss" target="_blank">Is UK PM Andy Burnham on track to end homelessness?</a></span>
                 <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-12-21 06:15</span>
+                <span class="time">2026-12-21 16:04</span>
             </div>
         </div>
 <div class="story">
-            <img src="https://s.abcnews.com/images/GMA/Frankie-Valli-1-ap-gmh-261214_1797273072482_hpMain_4x3t_384.jpg" alt="Frankie Valli, legendary Four Seasons singer, dies at 92" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://s.abcnews.com/images/Business/nadella-gty-jef-261221_1797859731476_hpMain_4x3t_384.jpg" alt="Microsoft CEO warns AI is &#x27;finding vulnerabilities everywhere&#x27;" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-tv"></span>
-                <span class="title"><a href="https://abcnews.com/GMA/Culture/frankie-valli-legendary-seasons-singer-dies-92/story?id=138912762" target="_blank">Frankie Valli, legendary Four Seasons singer, dies at 92</a></span>
+                <span class="title"><a href="https://abcnews.com/Business/microsoft-ceo-warns-ai-finding-vulnerabilities/story?id=139089388" target="_blank">Microsoft CEO warns AI is &#x27;finding vulnerabilities everywhere&#x27;</a></span>
                 <span class="feed">ABC News: Top Stories</span>
-                <span class="time">2026-12-21 05:07</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss" target="_blank">Cyberattack targets Libya’s government websites, disrupts services</a></span>
-                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-12-21 00:37</span>
+                <span class="time">2026-12-21 15:29</span>
             </div>
         </div>
 <div class="story">
             
             <div class="story-content">
                 <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai" target="_blank">Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them</a></span>
+                <span class="title"><a href="https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer" target="_blank">U.S. Soccer names Roberto Martínez as head coach of the men&#x27;s national team</a></span>
                 <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-12-21 00:08</span>
+                <span class="time">2026-12-21 14:02</span>
             </div>
         </div>
 <div class="story">
-            <img src="https://e3.365dm.com/26/12/1920x1080/skynews-crimea-reuters-bridge_7438246.jpg?20261220134409" alt="Fresh strikes on Crimea bridge have &#x27;cut off all connections&#x27; to Russia, Ukraine says" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/102e/live/90a0fa10-fd3c-11f1-b462-6bbda1ac84cb.jpg" alt="Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a &#x27;hostile threat&#x27;" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
-                <span class="fa fa-fw fa-satellite"></span>
-                <span class="title"><a href="https://news.sky.com/story/fresh-strikes-on-crimea-bridge-have-cut-off-all-connections-to-russia-ukraine-says-13626347" target="_blank">Fresh strikes on Crimea bridge have &#x27;cut off all connections&#x27; to Russia, Ukraine says</a></span>
-                <span class="feed">World News - Breaking international news and headlines | Sky News</span>
-                <span class="time">2026-12-20 23:58</span>
+                <span class="fa fa-fw fa-flag"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss" target="_blank">Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a &#x27;hostile threat&#x27;</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-21 13:03</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/tdy_cln_weather-ayyxl8.jpg" alt="Severe storms across the country threaten holiday travel" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-broadcast-tower"></span>
+                <span class="title"><a href="https://www.today.com/video/severe-storms-across-the-country-threaten-holiday-travel-275642437610" target="_blank">Severe storms across the country threaten holiday travel</a></span>
+                <span class="feed">NBC News Top Stories</span>
+                <span class="time">2026-12-21 13:03</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-shield"></span>
+                <span class="title"><a href="https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies" target="_blank">King of Egyptian pop Mohamed Mounir dies aged 72</a></span>
+                <span class="feed">World news | The Guardian</span>
+                <span class="time">2026-12-21 11:31</span>
             </div>
         </div>
 </div>
@@ -109,6 +112,33 @@
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">Technology</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-laptop"></span>
+                <span class="title"><a href="https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate" target="_blank">More Xbox Elite 3 controller leaks reveal customizable faceplates</a></span>
+                <span class="feed">The Verge</span>
+                <span class="time">2026-12-21 15:45</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-microchip"></span>
+                <span class="title"><a href="https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/" target="_blank">US states secure $59M from AT&amp;T after dual breaches exposed millions of customers’ data</a></span>
+                <span class="feed">TechCrunch</span>
+                <span class="time">2026-12-21 14:56</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://media.wired.com/photos/6abeb0c6be4bdb85e3b4d7e4/master/pass/Artificial-NYFF-Screening-Culture.jpg" alt="‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-bolt"></span>
+                <span class="title"><a href="https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/" target="_blank">‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers</a></span>
+                <span class="feed">WIRED</span>
+                <span class="time">2026-12-21 12:00</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -128,37 +158,10 @@
             </div>
         </div>
 <div class="story">
-            <img src="https://media.wired.com/photos/68cb83e86a7338e553645554/master/pass/iPhone%2017%20Sage%20SOURCE%20Julian%20Chokkattu.jpg" alt="The Best AT&amp;T iPhone Deals: Trade-Ins, Plans, and iPhone Models" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-bolt"></span>
-                <span class="title"><a href="https://www.wired.com/story/best-atandt-iphone-deal/" target="_blank">The Best AT&amp;T iPhone Deals: Trade-Ins, Plans, and iPhone Models</a></span>
-                <span class="feed">WIRED</span>
-                <span class="time">2026-12-20 12:30</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-500x500.jpg" alt="What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer." class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-cog"></span>
-                <span class="title"><a href="https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/" target="_blank">What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.</a></span>
-                <span class="feed">Ars Technica</span>
-                <span class="time">2026-12-20 12:05</span>
-            </div>
-        </div>
-<div class="story">
             <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="The US Senate Just Passed Sweeping AI Chip Export Controls, Setting Up House Vote" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-comments"></span>
                 <span class="title"><a href="https://hardware.slashdot.org/story/26/12/20/202244/the-us-senate-just-passed-sweeping-ai-chip-export-controls-setting-up-house-vote?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">The US Senate Just Passed Sweeping AI Chip Export Controls, Setting Up House Vote</a></span>
-                <span class="feed">Slashdot</span>
-                
-            </div>
-        </div>
-<div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Dune Director, Actor Criticize AI as &#x27;Dunesday&#x27; Smashes Box Office Records" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://entertainment.slashdot.org/story/26/12/20/2150221/dune-director-actor-criticize-ai-as-dunesday-smashes-box-office-records?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Dune Director, Actor Criticize AI as &#x27;Dunesday&#x27; Smashes Box Office Records</a></span>
                 <span class="feed">Slashdot</span>
                 
             </div>
@@ -171,55 +174,69 @@
 <div class="story">
             
             <div class="story-content">
+                <span class="fa fa-fw fa-code"></span>
+                <span class="title"><a href="https://dev.to/muthu_kumarkoodalingam/your-karate-api-tests-are-passing-but-would-they-catch-a-broken-api-29jj" target="_blank">Your Karate API Tests Are Passing. But Would They Catch a Broken API?</a></span>
+                <span class="feed">DEV Community</span>
+                <span class="time">2026-12-21 16:23</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-stack-overflow"></span>
+                <span class="title"><a href="https://stackoverflow.blog/2026/12/21/getting-ready-for-2026-results-a-look-back-on-developer-survey-findings/" target="_blank">Getting ready for 2026 results: A look back on Developer Survey findings</a></span>
+                <span class="feed">Stack Overflow Blog</span>
+                <span class="time">2026-12-21 16:07</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://res.infoq.com/news/2026/12/storybook-11-agent-skills/en/headerimage/generatedHeaderImage-1797856844919.jpg" alt="Storybook Releases Version 11 with Agent Skills, CSF 4 Factories and a Headless CLI" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-info-circle"></span>
+                <span class="title"><a href="https://www.infoq.com/news/2026/12/storybook-11-agent-skills/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">Storybook Releases Version 11 with Agent Skills, CSF 4 Factories and a Headless CLI</a></span>
+                <span class="feed">InfoQ</span>
+                <span class="time">2026-12-21 15:39</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-y"></span>
+                <span class="title"><a href="https://simmsreeve.com/blog/lucky/" target="_blank">Anthropic Wants to End Humanity&#x27;s Good Fortunes</a></span>
+                <span class="feed">Hacker News</span>
+                <span class="time">2026-12-21 14:47</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-linux"></span>
+                <span class="title"><a href="https://www.phoronix.com/review/nvdriver-benchmarks" target="_blank">Benchmarking The AI+Rust Created NVDRIVER Against Nouveau vs. NVIDIA R620 Linux GPU Drivers</a></span>
+                <span class="feed">Phoronix</span>
+                <span class="time">2026-12-21 14:40</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
                 <span class="fa fa-fw fa-linux"></span>
                 <span class="title"><a href="https://www.phoronix.com/news/GNU-Linux-Libre-7.4-gnu" target="_blank">GNU Linux-Libre 7.4 Released, &quot;Free The Firmware&quot; Call To Reverse Engineer More Firmware</a></span>
                 <span class="feed">Phoronix</span>
                 <span class="time">2026-12-21 01:17</span>
             </div>
         </div>
+</div>
+</div>
+<div class="news-section security-news" id="security">
+<h2 class="section-header">Security</h2>
+<div class="stories-container">
 <div class="story">
             
             <div class="story-content">
-                <span class="fa fa-fw fa-code"></span>
-                <span class="title"><a href="https://dev.to/s_l_d1e1e748350b92d29c733/10-days-until-germanys-jan-2027-e-invoice-mandate-generating-hybrid-zugferd-23-pdfs-in-pure-1o3f" target="_blank">10 Days Until Germany&#x27;s Jan 2027 E-Invoice Mandate: Generating Hybrid ZUGFeRD 2.3 PDFs in Pure Node.js (Zero JVM)</a></span>
-                <span class="feed">DEV Community</span>
-                <span class="time">2026-12-21 00:51</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-y"></span>
-                <span class="title"><a href="https://verne.sh/goodbye-anthropic/" target="_blank">Goodbye, Anthropic</a></span>
-                <span class="feed">Hacker News</span>
-                <span class="time">2026-12-20 23:50</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2023/11/handbrake-logo-on-colourful-background.jpg?resize=406%2C232&amp;ssl=1" alt="HandBrake update adds 11 new audio filters, Intel VP9 encoder" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-ubuntu"></span>
-                <span class="title"><a href="https://www.omgubuntu.co.uk/2026/12/handbrake-1-12-update" target="_blank">HandBrake update adds 11 new audio filters, Intel VP9 encoder</a></span>
-                <span class="feed">OMG! Ubuntu</span>
-                <span class="time">2026-12-20 22:38</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/news/Linux-7.4-Released" target="_blank">Linux 7.4 Released With Greater Performance, AMD HDMI 2.1 By Default &amp; New Hardware</a></span>
-                <span class="feed">Phoronix</span>
-                <span class="time">2026-12-20 20:53</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-y"></span>
-                <span class="title"><a href="https://github.com/deepseek-ai/3fs" target="_blank">3FS: High Performance Distributed Filesystem</a></span>
-                <span class="feed">Hacker News</span>
-                <span class="time">2026-12-20 18:22</span>
+                <span class="fa fa-fw fa-lock"></span>
+                <span class="title"><a href="https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html" target="_blank">Meta Spies on Muse Conversations</a></span>
+                <span class="feed">Schneier on Security</span>
+                <span class="time">2026-12-21 12:02</span>
             </div>
         </div>
 </div>
@@ -227,6 +244,24 @@
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://gizmodo.com/app/uploads/2026/12/Lanternflies-on-a-tree-wide-shot-1280x853.jpg" alt="The Secret to Fighting Spotted Lanternflies May Be in Their Butts" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/the-secret-to-fighting-spotted-lanternflies-may-be-in-their-butts-2000854674" target="_blank">The Secret to Fighting Spotted Lanternflies May Be in Their Butts</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2026-12-21 16:10</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://lifehacker.com/imagery/articles/01KWGVTW7HMQ9EVCQY7HM4M9JG/hero-image.jpg" alt="The Bose QuietComfort Headphones Are 53% Off Right Now" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-life-ring"></span>
+                <span class="title"><a href="https://lifehacker.com/tech/bose-quietcomfort-anc-headphones-sale-december-2026?utm_medium=RSS" target="_blank">The Bose QuietComfort Headphones Are 53% Off Right Now</a></span>
+                <span class="feed">Lifehacker</span>
+                <span class="time">2026-12-21 14:00</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://kotaku.com/app/uploads/2026/12/hello.jpg" alt="Yakuza Boss Regrets How Recent Comments About Female Players Were Interpreted, Says Studio Will Continue Making Games ‘We Hope Will Resonate With Adult Men’" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -263,29 +298,29 @@
                 <span class="time">2026-12-20 22:00</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://kotaku.com/app/uploads/2026/12/dunetimothee.jpeg" alt="Dune Star Timothée Chalamet Ends SNL With Plea To Regulate AI: ‘Because We Don’t All Want To Fucking Die’" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://kotaku.com/dune-star-timothee-chalamet-ends-snl-with-plea-to-regulate-ai-because-we-dont-all-want-to-fucking-die-2001011409" target="_blank">Dune Star Timothée Chalamet Ends SNL With Plea To Regulate AI: ‘Because We Don’t All Want To Fucking Die’</a></span>
-                <span class="feed">Kotaku</span>
-                <span class="time">2026-12-20 15:23</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://gizmodo.com/app/uploads/2026/12/YIR_Authors_on_Authors-2-2-1280x853.jpg" alt="39 Sci-Fi, Fantasy, and Horror Authors Pick Their Favorite Sci-Fi, Fantasy, and Horror Books of 2026" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-computer"></span>
-                <span class="title"><a href="https://gizmodo.com/39-sci-fi-fantasy-and-horror-authors-pick-their-favorite-sci-fi-fantasy-and-horror-books-of-2026-2000852016" target="_blank">39 Sci-Fi, Fantasy, and Horror Authors Pick Their Favorite Sci-Fi, Fantasy, and Horror Books of 2026</a></span>
-                <span class="feed">Gizmodo</span>
-                <span class="time">2026-12-20 13:00</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
 <h2 class="section-header">Daily Comics</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://www.penny-arcade.com/comic/2026/12/21/speelycaptors" target="_blank">Speelycaptors</a></span>
+                <span class="feed">Penny Arcade</span>
+                <span class="time">2026-12-21 08:01</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://imgs.xkcd.com/comics/landing_rockets.png" alt="Landing Rockets" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-laugh"></span>
+                <span class="title"><a href="https://xkcd.com/3340/" target="_blank">Landing Rockets</a></span>
+                <span class="feed">xkcd.com</span>
+                <span class="time">2026-12-21 05:00</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://www.questionablecontent.net/comics/5986.png" alt="DIRECTEMBER: Canadian pocket change" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -295,22 +330,13 @@
                 <span class="time">2026-12-20 21:39</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://www.smbc-comics.com/comics/1797738316-20261220.webp" alt="Saturday Morning Breakfast Cereal - Fact" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-smile"></span>
-                <span class="title"><a href="https://www.smbc-comics.com/comic/fact" target="_blank">Saturday Morning Breakfast Cereal - Fact</a></span>
-                <span class="feed">Saturday Morning Breakfast Cereal</span>
-                <span class="time">2026-12-20 16:20</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 26 | Last 24h: 35 | Total Sources: 41 | With Images: 269 |
-        Last Updated: 06:37 UTC
+        Displayed: 28 | Last 24h: 42 | Total Sources: 41 | With Images: 269 |
+        Last Updated: 16:25 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
