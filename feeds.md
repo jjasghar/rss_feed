@@ -1,37 +1,32 @@
-<!-- Processing 54 RSS feeds at 2026-12-21 23:20:19 UTC -->
+<!-- Processing 54 RSS feeds at 2026-12-22 04:43:05 UTC -->
 <!-- Processing: Saturday Morning Breakfast Cereal -->
+<!-- Processing: Penny Arcade -->
 <!-- Processing: Poorly Drawn Lines -->
-<!-- Processing: Garfield -->
-<!-- Processing: Dilbert -->
-<!-- Processing: Cyanide & Happiness -->
-<!-- Processing: CNN Top Stories -->
-<!-- Processing: CNN Breaking News -->
+<!-- Processing: Questionable Content -->
+<!-- Processing: Girl Genius -->
+<!-- Processing: Dinosaur Comics -->
 <!-- Processing: BBC Breaking News -->
-<!-- Processing: NPR News -->
-<!-- Processing: Reuters Top News -->
-<!-- Processing: Reuters World News -->
-<!-- Processing: Associated Press Breaking -->
+<!-- Processing: CBC News -->
+<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
 <!-- Processing: ABC News Breaking -->
 <!-- Processing: NBC News Breaking -->
-<!-- Processing: Sky News World -->
-<!-- Processing: TechCrunch -->
-<!-- Processing: The Verge -->
 <!-- Processing: Ars Technica -->
-<!-- Processing: WIRED -->
 <!-- Processing: Slashdot -->
 <!-- Processing: Lobsters Python -->
 <!-- Processing: StackOverflow Blog -->
-<!-- Processing: Phoronix Linux News -->
-<!-- Processing: Linux.com -->
+<!-- Processing: OMG! Ubuntu -->
 <!-- Processing: GitHub Blog -->
+<!-- Processing: InfoQ -->
+<!-- Processing: DZone -->
+<!-- Processing: Martin Fowler -->
 <!-- Processing: Coding Horror -->
-<!-- Processing: Lifehacker -->
+<!-- Processing: Gizmodo -->
 <!-- Processing: Kotaku -->
-<!-- Processing: Krebs on Security -->
-<!-- Generated 17 new posts out of 29 feeds processed -->
+<!-- Processing: Boing Boing -->
+<!-- Generated 9 new posts out of 23 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">News Nugget Herald</h1>
-    <div class="newspaper-date">Monday, December 21, 2026 - 23:20 UTC</div>
+    <h1 class="newspaper-title">Morning Brew News</h1>
+    <div class="newspaper-date">Tuesday, December 22, 2026 - 04:43 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -166,12 +161,30 @@
 <h2 class="section-header">Development</h2>
 <div class="stories-container">
 <div class="story">
+            <img src="https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2026/12/linux-74.webp?resize=406%2C232&amp;ssl=1" alt="Linux 7.4 is out with HDMI 2.1 for AMD, Apple M4 support + more" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-ubuntu"></span>
+                <span class="title"><a href="https://www.omgubuntu.co.uk/2026/12/linux-7-4-kernel-features" target="_blank">Linux 7.4 is out with HDMI 2.1 for AMD, Apple M4 support + more</a></span>
+                <span class="feed">OMG! Ubuntu</span>
+                <span class="time">2026-12-21 23:29</span>
+            </div>
+        </div>
+<div class="story">
             
             <div class="story-content">
                 <span class="fa fa-fw fa-linux"></span>
                 <span class="title"><a href="https://www.phoronix.com/news/Linux-7.5-No-Zen-6-VMScape" target="_blank">Linux 7.5 Merges Change To Confirm AMD Zen 6 CPUs Not Affected By VMScape</a></span>
                 <span class="feed">Phoronix</span>
                 <span class="time">2026-12-21 22:42</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://res.infoq.com/news/2026/12/groundcover-investigations/en/headerimage/header-1797718731815.jpeg" alt="groundcover Launches Investigations for On-Call Engineers and AI Agents" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-info-circle"></span>
+                <span class="title"><a href="https://www.infoq.com/news/2026/12/groundcover-investigations/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">groundcover Launches Investigations for On-Call Engineers and AI Agents</a></span>
+                <span class="feed">InfoQ</span>
+                <span class="time">2026-12-21 22:12</span>
             </div>
         </div>
 <div class="story">
@@ -199,24 +212,6 @@
                 <span class="title"><a href="https://dev.to/muthu_kumarkoodalingam/your-karate-api-tests-are-passing-but-would-they-catch-a-broken-api-29jj" target="_blank">Your Karate API Tests Are Passing. But Would They Catch a Broken API?</a></span>
                 <span class="feed">DEV Community</span>
                 <span class="time">2026-12-21 16:23</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-stack-overflow"></span>
-                <span class="title"><a href="https://stackoverflow.blog/2026/12/21/getting-ready-for-2026-results-a-look-back-on-developer-survey-findings/" target="_blank">Getting ready for 2026 results: A look back on Developer Survey findings</a></span>
-                <span class="feed">Stack Overflow Blog</span>
-                <span class="time">2026-12-21 16:07</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://res.infoq.com/news/2026/12/storybook-11-agent-skills/en/headerimage/generatedHeaderImage-1797856844919.jpg" alt="Storybook Releases Version 11 with Agent Skills, CSF 4 Factories and a Headless CLI" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-info-circle"></span>
-                <span class="title"><a href="https://www.infoq.com/news/2026/12/storybook-11-agent-skills/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">Storybook Releases Version 11 with Agent Skills, CSF 4 Factories and a Headless CLI</a></span>
-                <span class="feed">InfoQ</span>
-                <span class="time">2026-12-21 15:39</span>
             </div>
         </div>
 </div>
@@ -248,12 +243,39 @@
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
 <div class="story">
+            <img src="https://gizmodo.com/app/uploads/2026/12/Anthropic-1280x853.jpeg" alt="Cryptography Group Calls for ‘Fair and Non-Discriminatory’ AI Access" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/cryptography-group-calls-for-fair-and-non-discriminatory-ai-access-2000855048" target="_blank">Cryptography Group Calls for ‘Fair and Non-Discriminatory’ AI Access</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2026-12-22 02:00</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://kotaku.com/app/uploads/2025/09/Perfect-Dark-1280x720.jpg" alt="Doom Maker Id Software Confirms It Explored Making A Perfect Dark Reboot" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://kotaku.com/doom-maker-id-software-confirms-it-explored-making-a-perfect-dark-reboot-2001011804" target="_blank">Doom Maker Id Software Confirms It Explored Making A Perfect Dark Reboot</a></span>
+                <span class="feed">Kotaku</span>
+                <span class="time">2026-12-21 23:45</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://kotaku.com/app/uploads/2026/12/discs-1280x699.jpg" alt="PlayStation Deletes Christmas Tweet Referencing Physical Games As Backlash To Sony Killing Discs Shows No Signs Of Stopping" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-gamepad"></span>
                 <span class="title"><a href="https://kotaku.com/playstation-deletes-christmas-tweet-referencing-physical-games-as-backlash-to-sony-killing-discs-shows-no-signs-of-stopping-2001011797" target="_blank">PlayStation Deletes Christmas Tweet Referencing Physical Games As Backlash To Sony Killing Discs Shows No Signs Of Stopping</a></span>
                 <span class="feed">Kotaku</span>
                 <span class="time">2026-12-21 23:19</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/Microsoft-Windows-11-Pro-1.jpg?fit=1200%2C800&amp;quality=89&amp;ssl=1" alt="The $10 upgrade your PC needs" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-arrow-right"></span>
+                <span class="title"><a href="https://boingboing.net/2026/12/21/the-10-upgrade-your-pc-needs.html" target="_blank">The $10 upgrade your PC needs</a></span>
+                <span class="feed">Boing Boing</span>
+                <span class="time">2026-12-21 22:00</span>
             </div>
         </div>
 <div class="story">
@@ -274,38 +296,29 @@
                 <span class="time">2026-12-21 16:10</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://lifehacker.com/imagery/articles/01KWGVTW7HMQ9EVCQY7HM4M9JG/hero-image.jpg" alt="The Bose QuietComfort Headphones Are 53% Off Right Now" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-life-ring"></span>
-                <span class="title"><a href="https://lifehacker.com/tech/bose-quietcomfort-anc-headphones-sale-december-2026?utm_medium=RSS" target="_blank">The Bose QuietComfort Headphones Are 53% Off Right Now</a></span>
-                <span class="feed">Lifehacker</span>
-                <span class="time">2026-12-21 14:00</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://kotaku.com/app/uploads/2026/12/hello.jpg" alt="Yakuza Boss Regrets How Recent Comments About Female Players Were Interpreted, Says Studio Will Continue Making Games ‘We Hope Will Resonate With Adult Men’" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://kotaku.com/yakuza-boss-regrets-how-recent-comments-about-female-players-were-interpreted-says-studio-will-continue-making-games-we-hope-will-resonate-with-adult-men-2001011432" target="_blank">Yakuza Boss Regrets How Recent Comments About Female Players Were Interpreted, Says Studio Will Continue Making Games ‘We Hope Will Resonate With Adult Men’</a></span>
-                <span class="feed">Kotaku</span>
-                <span class="time">2026-12-21 05:53</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://kotaku.com/app/uploads/2026/12/ntbtstmovie.jpg" alt="Nirvanna The Band The Show’s Next Plan: Bringing Back Interactive DVD Menus" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://kotaku.com/nirvanna-the-band-the-shows-next-plan-bringing-back-interactive-dvd-menus-2001011426" target="_blank">Nirvanna The Band The Show’s Next Plan: Bringing Back Interactive DVD Menus</a></span>
-                <span class="feed">Kotaku</span>
-                <span class="time">2026-12-20 23:44</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
 <h2 class="section-header">Daily Comics</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://www.penny-arcade.com/news/post/2026/12/22/speelycaptors" target="_blank">Speelycaptors</a></span>
+                <span class="feed">Penny Arcade</span>
+                <span class="time">2026-12-22 01:10</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://www.questionablecontent.net/comics/5987.png" alt="DIRECTEMBER: absf!" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-music"></span>
+                <span class="title"><a href="https://questionablecontent.net/view.php?comic=5987" target="_blank">DIRECTEMBER: absf!</a></span>
+                <span class="feed">QC RSS v2</span>
+                <span class="time">2026-12-21 21:06</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://www.smbc-comics.com/comics/1797819486-20261221.webp" alt="Saturday Morning Breakfast Cereal - Math" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -338,8 +351,8 @@
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 29 | Last 24h: 47 | Total Sources: 41 | With Images: 269 |
-        Last Updated: 23:20 UTC
+        Displayed: 31 | Last 24h: 46 | Total Sources: 41 | With Images: 271 |
+        Last Updated: 04:43 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
