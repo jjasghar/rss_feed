@@ -1,32 +1,33 @@
-<!-- Processing 54 RSS feeds at 2026-12-22 04:43:05 UTC -->
-<!-- Processing: Saturday Morning Breakfast Cereal -->
+<!-- Processing 54 RSS feeds at 2026-12-22 12:16:31 UTC -->
 <!-- Processing: Penny Arcade -->
-<!-- Processing: Poorly Drawn Lines -->
-<!-- Processing: Questionable Content -->
+<!-- Processing: Cyanide & Happiness -->
 <!-- Processing: Girl Genius -->
-<!-- Processing: Dinosaur Comics -->
-<!-- Processing: BBC Breaking News -->
-<!-- Processing: CBC News -->
-<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
+<!-- Processing: BBC World News -->
+<!-- Processing: Reuters World News -->
+<!-- Processing: Associated Press Breaking -->
 <!-- Processing: ABC News Breaking -->
-<!-- Processing: NBC News Breaking -->
+<!-- Processing: Guardian World News -->
+<!-- Processing: TechCrunch -->
+<!-- Processing: The Verge -->
 <!-- Processing: Ars Technica -->
-<!-- Processing: Slashdot -->
 <!-- Processing: Lobsters Python -->
-<!-- Processing: StackOverflow Blog -->
-<!-- Processing: OMG! Ubuntu -->
+<!-- Processing: Dev.to -->
+<!-- Processing: It's FOSS -->
+<!-- Processing: Red Hat Blog -->
+<!-- Processing: Ubuntu Blog -->
 <!-- Processing: GitHub Blog -->
 <!-- Processing: InfoQ -->
-<!-- Processing: DZone -->
-<!-- Processing: Martin Fowler -->
 <!-- Processing: Coding Horror -->
+<!-- Processing: The Pragmatic Engineer -->
+<!-- Processing: Lifehacker -->
 <!-- Processing: Gizmodo -->
 <!-- Processing: Kotaku -->
-<!-- Processing: Boing Boing -->
-<!-- Generated 9 new posts out of 23 feeds processed -->
+<!-- Processing: Krebs on Security -->
+<!-- Processing: Schneier on Security -->
+<!-- Generated 10 new posts out of 25 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">Morning Brew News</h1>
-    <div class="newspaper-date">Tuesday, December 22, 2026 - 04:43 UTC</div>
+    <h1 class="newspaper-title">The Link Ledger</h1>
+    <div class="newspaper-date">Tuesday, December 22, 2026 - 12:16 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -42,6 +43,33 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://s.abcnews.com/images/International/Iran-Iraq-DB-261222_1797939017743_hpMain_4x3t_384.jpg" alt="Iran live updates: 3 Iranians killed in US strike in Iraq, Tehran says" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-tv"></span>
+                <span class="title"><a href="https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063" target="_blank">Iran live updates: 3 Iranians killed in US strike in Iraq, Tehran says</a></span>
+                <span class="feed">ABC News: Top Stories</span>
+                <span class="time">2026-12-22 12:08</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg" alt="US Congress passes AI chip export restrictions in wake of Nvidia scandal" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-earth-americas"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss" target="_blank">US Congress passes AI chip export restrictions in wake of Nvidia scandal</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-22 11:42</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-shield"></span>
+                <span class="title"><a href="https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting" target="_blank">Ethiopian refugees fleeing fighting told to leave school shelters in Kenya</a></span>
+                <span class="feed">World news | The Guardian</span>
+                <span class="time">2026-12-22 05:00</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797892476394_now_hallie_kapur_house_smuggling_261221_S3_1920x1080-n097rf.jpg" alt="House passes bill to curb AI chip smuggling amid Nvidia probe" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -69,38 +97,29 @@
                 <span class="time">2026-12-21 22:05</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8595/live/b150f280-fd71-11f1-83aa-1be806eb3ef7.jpg" alt="Joanne Young &#x27;hero of our time,&#x27; says judge as ex-husband sentenced to life" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-flag"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss" target="_blank">Joanne Young &#x27;hero of our time,&#x27; says judge as ex-husband sentenced to life</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-21 19:25</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://e3.365dm.com/26/12/1920x1080/skynews-netanyahu-israel_7439459.jpg?20261221170204" alt="Netanyahu says decision to cancel Iran strike has &#x27;dire ramifications&#x27; for Israel" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-satellite"></span>
-                <span class="title"><a href="https://news.sky.com/story/netanyahu-says-decision-to-cancel-iran-strike-has-dire-ramifications-for-israel-13626564" target="_blank">Netanyahu says decision to cancel Iran strike has &#x27;dire ramifications&#x27; for Israel</a></span>
-                <span class="feed">World News - Breaking international news and headlines | Sky News</span>
-                <span class="time">2026-12-21 16:51</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/video/newsfeed/2026/12/21/is-uk-pm-andy-burnham-on-track-to-end-homelessness?traffic_source=rss" target="_blank">Is UK PM Andy Burnham on track to end homelessness?</a></span>
-                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-12-21 16:04</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">Technology</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-laptop"></span>
+                <span class="title"><a href="https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk" target="_blank">The smart home in 2026 was all talk</a></span>
+                <span class="feed">The Verge</span>
+                <span class="time">2026-12-22 12:00</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311127293-500x500.jpg" alt="Is SpaceX&#x27;s Starship finally &quot;operational&quot;? Yes, with a few caveats." class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-cog"></span>
+                <span class="title"><a href="https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/" target="_blank">Is SpaceX&#x27;s Starship finally &quot;operational&quot;? Yes, with a few caveats.</a></span>
+                <span class="feed">Ars Technica</span>
+                <span class="time">2026-12-22 03:49</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -137,29 +156,38 @@
                 <span class="time">2026-12-21 21:52</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-laptop"></span>
-                <span class="title"><a href="https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate" target="_blank">More Xbox Elite 3 controller leaks reveal customizable faceplates</a></span>
-                <span class="feed">The Verge</span>
-                <span class="time">2026-12-21 15:45</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-microchip"></span>
-                <span class="title"><a href="https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/" target="_blank">US states secure $59M from AT&amp;T after dual breaches exposed millions of customers’ data</a></span>
-                <span class="feed">TechCrunch</span>
-                <span class="time">2026-12-21 14:56</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">Development</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-code"></span>
+                <span class="title"><a href="https://dev.to/calemanurquiza/who-owns-the-code-your-ai-wrote-you-your-client-or-no-one-4bm0" target="_blank">Who owns the code your AI wrote — you, your client, or no one?</a></span>
+                <span class="feed">DEV Community</span>
+                <span class="time">2026-12-22 12:06</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://res.infoq.com/articles/ai-legacy-system-discovery-ofbiz/en/headerimage/ai-legacy-system-discovery-ofbiz-header-1797590268396.jpg" alt="Article: AI-Assisted Discovery of Legacy Systems: Recovering Business Context and System Structure in Apache OFBiz" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-info-circle"></span>
+                <span class="title"><a href="https://www.infoq.com/articles/ai-legacy-system-discovery-ofbiz/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">Article: AI-Assisted Discovery of Legacy Systems: Recovering Business Context and System Structure in Apache OFBiz</a></span>
+                <span class="feed">InfoQ</span>
+                <span class="time">2026-12-22 09:00</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-ubuntu"></span>
+                <span class="title"><a href="https://feed.itsfoss.com/link/24361/17574827/document-foundation-statutes-update" target="_blank">LibreOffice Says It&#x27;s Still Open Source After &quot;Free of Charge&quot; Wording Sparks Freeware Fears</a></span>
+                <span class="feed">It's FOSS</span>
+                <span class="time">2026-12-22 06:10</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2026/12/linux-74.webp?resize=406%2C232&amp;ssl=1" alt="Linux 7.4 is out with HDMI 2.1 for AMD, Apple M4 support + more" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -187,33 +215,6 @@
                 <span class="time">2026-12-21 22:12</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-github"></span>
-                <span class="title"><a href="https://blog.github.com/open-source/git/highlights-from-git-2-98/" target="_blank">Highlights from Git 2.98</a></span>
-                <span class="feed">The GitHub Blog</span>
-                <span class="time">2026-12-21 17:30</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-stack-overflow"></span>
-                <span class="title"><a href="https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/" target="_blank">So Your Agent Is Testing Its Own Assumptions</a></span>
-                <span class="feed">Stack Overflow Blog</span>
-                <span class="time">2026-12-21 17:17</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-code"></span>
-                <span class="title"><a href="https://dev.to/muthu_kumarkoodalingam/your-karate-api-tests-are-passing-but-would-they-catch-a-broken-api-29jj" target="_blank">Your Karate API Tests Are Passing. But Would They Catch a Broken API?</a></span>
-                <span class="feed">DEV Community</span>
-                <span class="time">2026-12-21 16:23</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section security-news" id="security">
@@ -228,20 +229,29 @@
                 <span class="time">2026-12-21 23:05</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-lock"></span>
-                <span class="title"><a href="https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html" target="_blank">Meta Spies on Muse Conversations</a></span>
-                <span class="feed">Schneier on Security</span>
-                <span class="time">2026-12-21 12:02</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://gizmodo.com/app/uploads/2026/12/Avengers-Doomsday-Doctor-Doom-1-1280x853.jpg" alt="Every ‘Avengers: Doomsday’ Screening Will Now Have the Post-Credits Scene" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/every-avengers-doomsday-screening-will-now-have-the-post-credits-scene-2000855093" target="_blank">Every ‘Avengers: Doomsday’ Screening Will Now Have the Post-Credits Scene</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2026-12-22 12:00</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://kotaku.com/app/uploads/2026/12/XQCs-vibecoded-version-of-Basement-To-The-Sky-Twitch-1280x720.jpg" alt="Twitch Streamer xQc Accused Of Vibe-Coding Rip-Off Of Unreleased Indie Game After Playing Its Steam Demo" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://kotaku.com/twitch-streamer-xqc-accused-of-vibe-coding-rip-off-indie-game-steam-demo-2001012132" target="_blank">Twitch Streamer xQc Accused Of Vibe-Coding Rip-Off Of Unreleased Indie Game After Playing Its Steam Demo</a></span>
+                <span class="feed">Kotaku</span>
+                <span class="time">2026-12-22 11:38</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://gizmodo.com/app/uploads/2026/12/Anthropic-1280x853.jpeg" alt="Cryptography Group Calls for ‘Fair and Non-Discriminatory’ AI Access" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -278,24 +288,6 @@
                 <span class="time">2026-12-21 22:00</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://lifehacker.com/imagery/articles/01MAD93RGZGA585GHZY30QFFSR/hero-image.jpg" alt="Apple&#x27;s Newest Security Update Patches a Serious Security Flaw Aimed at Specific Individuals" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-life-ring"></span>
-                <span class="title"><a href="https://lifehacker.com/tech/apples-newest-security-update-patches-an-actively-exploited-vulnerability?utm_medium=RSS" target="_blank">Apple&#x27;s Newest Security Update Patches a Serious Security Flaw Aimed at Specific Individuals</a></span>
-                <span class="feed">Lifehacker</span>
-                <span class="time">2026-12-21 21:55</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://gizmodo.com/app/uploads/2026/12/Lanternflies-on-a-tree-wide-shot-1280x853.jpg" alt="The Secret to Fighting Spotted Lanternflies May Be in Their Butts" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-computer"></span>
-                <span class="title"><a href="https://gizmodo.com/the-secret-to-fighting-spotted-lanternflies-may-be-in-their-butts-2000854674" target="_blank">The Secret to Fighting Spotted Lanternflies May Be in Their Butts</a></span>
-                <span class="feed">Gizmodo</span>
-                <span class="time">2026-12-21 16:10</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
@@ -328,31 +320,13 @@
                 <span class="time">2026-12-21 16:30</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://www.penny-arcade.com/comic/2026/12/21/speelycaptors" target="_blank">Speelycaptors</a></span>
-                <span class="feed">Penny Arcade</span>
-                <span class="time">2026-12-21 08:01</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://imgs.xkcd.com/comics/landing_rockets.png" alt="Landing Rockets" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-laugh"></span>
-                <span class="title"><a href="https://xkcd.com/3340/" target="_blank">Landing Rockets</a></span>
-                <span class="feed">xkcd.com</span>
-                <span class="time">2026-12-21 05:00</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 31 | Last 24h: 46 | Total Sources: 41 | With Images: 271 |
-        Last Updated: 04:43 UTC
+        Displayed: 28 | Last 24h: 47 | Total Sources: 41 | With Images: 273 |
+        Last Updated: 12:16 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
