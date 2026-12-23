@@ -1,36 +1,31 @@
-<!-- Processing 54 RSS feeds at 2026-12-23 14:29:06 UTC -->
+<!-- Processing 54 RSS feeds at 2026-12-23 20:17:18 UTC -->
 <!-- Processing: XKCD -->
-<!-- Processing: Penny Arcade -->
+<!-- Processing: Saturday Morning Breakfast Cereal -->
 <!-- Processing: Poorly Drawn Lines -->
 <!-- Processing: Garfield -->
 <!-- Processing: Cyanide & Happiness -->
 <!-- Processing: Questionable Content -->
 <!-- Processing: Girl Genius -->
-<!-- Processing: CBC News -->
-<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
-<!-- Processing: Reuters Top News -->
-<!-- Processing: Associated Press Breaking -->
+<!-- Processing: CNN Breaking News -->
+<!-- Processing: BBC World News -->
+<!-- Processing: Al Jazeera Breaking News -->
+<!-- Processing: Reuters World News -->
+<!-- Processing: ABC News Breaking -->
 <!-- Processing: Guardian World News -->
-<!-- Processing: The Verge -->
+<!-- Processing: Sky News World -->
 <!-- Processing: Ars Technica -->
-<!-- Processing: O'Reilly Radar -->
 <!-- Processing: WIRED -->
 <!-- Processing: Lobsters Python -->
-<!-- Processing: OMG! Ubuntu -->
-<!-- Processing: DistroWatch -->
-<!-- Processing: Linux.com -->
 <!-- Processing: Red Hat Blog -->
-<!-- Processing: Ubuntu Blog -->
 <!-- Processing: GitHub Blog -->
-<!-- Processing: InfoQ -->
-<!-- Processing: Martin Fowler -->
-<!-- Processing: Gizmodo -->
+<!-- Processing: Coding Horror -->
 <!-- Processing: Boing Boing -->
+<!-- Processing: Krebs on Security -->
 <!-- Processing: Schneier on Security -->
-<!-- Generated 11 new posts out of 27 feeds processed -->
+<!-- Generated 9 new posts out of 23 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">The Update Universe</h1>
-    <div class="newspaper-date">Wednesday, December 23, 2026 - 14:29 UTC</div>
+    <h1 class="newspaper-title">Feed Forward Times</h1>
+    <div class="newspaper-date">Wednesday, December 23, 2026 - 20:17 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -50,54 +45,54 @@
             
             <div class="story-content">
                 <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely?traffic_source=rss" target="_blank">Syria wants Assad regime to face justice, but returns from Russia unlikely</a></span>
+                <span class="title"><a href="https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss" target="_blank">‘Toyflation’ hits Christmas gift prices in US</a></span>
                 <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-12-23 06:18</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot" target="_blank">Trump says he and Israel&#x27;s Eisenkot have &#x27;no immediate plan&#x27; for new military action against Iran</a></span>
-                <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-12-23 06:11</span>
+                <span class="time">2026-12-23 20:01</span>
             </div>
         </div>
 <div class="story">
             
             <div class="story-content">
                 <span class="fa fa-fw fa-shield"></span>
-                <span class="title"><a href="https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics" target="_blank">A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics</a></span>
+                <span class="title"><a href="https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump" target="_blank">Trump administration blocked from deporting Somali immigrants admitted as refugees</a></span>
                 <span class="feed">World news | The Guardian</span>
-                <span class="time">2026-12-23 06:00</span>
+                <span class="time">2026-12-23 19:33</span>
             </div>
         </div>
 <div class="story">
-            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2023-05/230525-clint-eastwood-good-bad-ugly-al-1101-864daa.jpg" alt="Clint Eastwood, Hollywood icon turned political leading man, dies at 96" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-broadcast-tower"></span>
-                <span class="title"><a href="https://www.nbcnews.com/news/obituaries/clint-eastwood-dies-96-rcna42300" target="_blank">Clint Eastwood, Hollywood icon turned political leading man, dies at 96</a></span>
-                <span class="feed">NBC News Top Stories</span>
-                <span class="time">2026-12-23 01:54</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg" alt="Trump confirms deal to sell historic property near White House to his library foundation" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-earth-americas"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss" target="_blank">Trump confirms deal to sell historic property near White House to his library foundation</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-23 01:08</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://s.abcnews.com/images/US/donald-trump-4-gty-gmh-261222_1797979108221_hpMain_4x3t_384.jpg" alt="&#x27;We&#x27;ll see&#x27;: Trump noncommittal on signing chip export control bill" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://s.abcnews.com/images/Politics/moran-gty-jef-261223_1798044377390_hpMain_4x3t_384.jpg" alt="Republican senator says Congress would have to authorize military action against Cuba" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-tv"></span>
-                <span class="title"><a href="https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170" target="_blank">&#x27;We&#x27;ll see&#x27;: Trump noncommittal on signing chip export control bill</a></span>
+                <span class="title"><a href="https://abcnews.com/Politics/republican-senator-congress-authorize-military-action-cuba-amid/story?id=139148685" target="_blank">Republican senator says Congress would have to authorize military action against Cuba</a></span>
                 <span class="feed">ABC News: Top Stories</span>
-                <span class="time">2026-12-22 23:59</span>
+                <span class="time">2026-12-23 19:15</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg" alt="Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-earth-americas"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss" target="_blank">Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-23 18:43</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://e3.365dm.com/26/12/1920x1080/skynews-china-hong-kong-jimmy-lai_7440272.jpg?20261223075658" alt="UK calls for release of Jimmy Lai after pro-democracy activist &#x27;taken to hospital in Hong Kong&#x27;" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-satellite"></span>
+                <span class="title"><a href="https://news.sky.com/story/uk-calls-for-release-of-jimmy-lai-after-pro-democracy-activist-taken-to-hospital-in-hong-kong-13626962" target="_blank">UK calls for release of Jimmy Lai after pro-democracy activist &#x27;taken to hospital in Hong Kong&#x27;</a></span>
+                <span class="feed">World News - Breaking international news and headlines | Sky News</span>
+                <span class="time">2026-12-23 07:07</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-globe"></span>
+                <span class="title"><a href="https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely?traffic_source=rss" target="_blank">Syria wants Assad regime to face justice, but returns from Russia unlikely</a></span>
+                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
+                <span class="time">2026-12-23 06:18</span>
             </div>
         </div>
 </div>
@@ -105,6 +100,15 @@
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">Technology</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sunshield_integration-1-500x500.jpg" alt="One of the most intricate planetary missions ever stung by its own complexity" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-cog"></span>
+                <span class="title"><a href="https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/" target="_blank">One of the most intricate planetary missions ever stung by its own complexity</a></span>
+                <span class="feed">Ars Technica</span>
+                <span class="time">2026-12-23 19:00</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -148,15 +152,6 @@
                 <span class="title"><a href="https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement" target="_blank">Grammarly settles lawsuit from authors over its AI ‘expert review’ feature</a></span>
                 <span class="feed">The Verge</span>
                 <span class="time">2026-12-22 22:54</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-microchip"></span>
-                <span class="title"><a href="https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/" target="_blank">Friend’s AI pendant now does errands — for a whopping $999 a month</a></span>
-                <span class="feed">TechCrunch</span>
-                <span class="time">2026-12-22 21:13</span>
             </div>
         </div>
 </div>
@@ -238,6 +233,15 @@
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
 <div class="story">
+            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/fountain-pen-bee-feed-sterols.jpg?fit=1600%2C900&amp;quality=89&amp;ssl=1" alt="Better bee food cuts winter colony deaths by nearly half" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-arrow-right"></span>
+                <span class="title"><a href="https://boingboing.net/2026/12/23/bee-feed-sterols.html" target="_blank">Better bee food cuts winter colony deaths by nearly half</a></span>
+                <span class="feed">Boing Boing</span>
+                <span class="time">2026-12-23 19:24</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://gizmodo.com/app/uploads/2026/12/Feige-Downey-Doomsday-premiere-1280x853.jpg" alt="Kevin Feige Promises the MCU Will Be Simple Again Post-‘Secret Wars’" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-computer"></span>
@@ -282,20 +286,20 @@
                 <span class="time">2026-12-22 23:20</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://kotaku.com/app/uploads/2026/12/GTa-6-best-needle-drops-1280x720.jpg" alt="Let’s All Jam Out To The 10 Best Needle-Drop Moments In GTA 6" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://kotaku.com/lets-all-jam-out-to-the-10-best-needle-drop-moments-in-gta-6-2001012296" target="_blank">Let’s All Jam Out To The 10 Best Needle-Drop Moments In GTA 6</a></span>
-                <span class="feed">Kotaku</span>
-                <span class="time">2026-12-22 19:35</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
 <h2 class="section-header">Daily Comics</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://www.questionablecontent.net/comics/5989.png" alt="DIRECTEMBER: gordon freemannelore" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-music"></span>
+                <span class="title"><a href="https://questionablecontent.net/view.php?comic=5989" target="_blank">DIRECTEMBER: gordon freemannelore</a></span>
+                <span class="feed">QC RSS v2</span>
+                <span class="time">2026-12-23 20:03</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -303,6 +307,15 @@
                 <span class="title"><a href="https://www.penny-arcade.com/comic/2026/12/23/carahdras" target="_blank">Carahdras</a></span>
                 <span class="feed">Penny Arcade</span>
                 <span class="time">2026-12-23 08:01</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://imgs.xkcd.com/comics/observatory.png" alt="Observatory" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-laugh"></span>
+                <span class="title"><a href="https://xkcd.com/3341/" target="_blank">Observatory</a></span>
+                <span class="feed">xkcd.com</span>
+                <span class="time">2026-12-23 05:00</span>
             </div>
         </div>
 <div class="story">
@@ -314,22 +327,13 @@
                 <span class="time">2026-12-22 20:58</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://www.smbc-comics.com/comics/1797902881-20261222.webp" alt="Saturday Morning Breakfast Cereal - Rex" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-smile"></span>
-                <span class="title"><a href="https://www.smbc-comics.com/comic/rex" target="_blank">Saturday Morning Breakfast Cereal - Rex</a></span>
-                <span class="feed">Saturday Morning Breakfast Cereal</span>
-                <span class="time">2026-12-22 16:20</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 28 | Last 24h: 41 | Total Sources: 41 | With Images: 277 |
-        Last Updated: 14:29 UTC
+        Displayed: 29 | Last 24h: 36 | Total Sources: 40 | With Images: 279 |
+        Last Updated: 20:17 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
