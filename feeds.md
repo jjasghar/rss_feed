@@ -1,36 +1,36 @@
-<!-- Processing 54 RSS feeds at 2026-12-23 06:42:40 UTC -->
-<!-- Processing: Saturday Morning Breakfast Cereal -->
+<!-- Processing 54 RSS feeds at 2026-12-23 14:29:06 UTC -->
+<!-- Processing: XKCD -->
 <!-- Processing: Penny Arcade -->
 <!-- Processing: Poorly Drawn Lines -->
-<!-- Processing: Dilbert -->
+<!-- Processing: Garfield -->
 <!-- Processing: Cyanide & Happiness -->
-<!-- Processing: BBC World News -->
-<!-- Processing: Al Jazeera Breaking News -->
-<!-- Processing: NPR News -->
-<!-- Processing: NBC News Breaking -->
-<!-- Processing: TechCrunch -->
+<!-- Processing: Questionable Content -->
+<!-- Processing: Girl Genius -->
+<!-- Processing: CBC News -->
+<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
+<!-- Processing: Reuters Top News -->
+<!-- Processing: Associated Press Breaking -->
+<!-- Processing: Guardian World News -->
 <!-- Processing: The Verge -->
+<!-- Processing: Ars Technica -->
+<!-- Processing: O'Reilly Radar -->
 <!-- Processing: WIRED -->
-<!-- Processing: Slashdot -->
-<!-- Processing: Hacker News -->
-<!-- Processing: Dev.to -->
-<!-- Processing: Phoronix Linux News -->
+<!-- Processing: Lobsters Python -->
 <!-- Processing: OMG! Ubuntu -->
 <!-- Processing: DistroWatch -->
+<!-- Processing: Linux.com -->
 <!-- Processing: Red Hat Blog -->
 <!-- Processing: Ubuntu Blog -->
 <!-- Processing: GitHub Blog -->
 <!-- Processing: InfoQ -->
-<!-- Processing: DZone -->
-<!-- Processing: Coding Horror -->
-<!-- Processing: The Pragmatic Engineer -->
+<!-- Processing: Martin Fowler -->
 <!-- Processing: Gizmodo -->
-<!-- Processing: Kotaku -->
+<!-- Processing: Boing Boing -->
 <!-- Processing: Schneier on Security -->
-<!-- Generated 12 new posts out of 28 feeds processed -->
+<!-- Generated 11 new posts out of 27 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">News Nugget Herald</h1>
-    <div class="newspaper-date">Wednesday, December 23, 2026 - 06:42 UTC</div>
+    <h1 class="newspaper-title">The Update Universe</h1>
+    <div class="newspaper-date">Wednesday, December 23, 2026 - 14:29 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -65,6 +65,15 @@
             </div>
         </div>
 <div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-shield"></span>
+                <span class="title"><a href="https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics" target="_blank">A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics</a></span>
+                <span class="feed">World news | The Guardian</span>
+                <span class="time">2026-12-23 06:00</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2023-05/230525-clint-eastwood-good-bad-ugly-al-1101-864daa.jpg" alt="Clint Eastwood, Hollywood icon turned political leading man, dies at 96" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-broadcast-tower"></span>
@@ -91,20 +100,38 @@
                 <span class="time">2026-12-22 23:59</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg" alt="Trump confirms deal to sell historic building near White House to his library foundation" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-earth-americas"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss" target="_blank">Trump confirms deal to sell historic building near White House to his library foundation</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-22 23:41</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">Technology</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-laptop"></span>
+                <span class="title"><a href="https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999" target="_blank">Friend’s AI pendant is now $999 per month</a></span>
+                <span class="feed">The Verge</span>
+                <span class="time">2026-12-23 14:03</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Permitting_Bill_Protest_Section106Coaltion-500x500.jpg" alt="Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-cog"></span>
+                <span class="title"><a href="https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/" target="_blank">Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit</a></span>
+                <span class="feed">Ars Technica</span>
+                <span class="time">2026-12-23 12:00</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://media.wired.com/photos/6b240f31e90cf63e839cac51/master/pass/DSC_0713.jpg" alt="Craighill’s Swingtop Lighter Is Pure Mechanical Joy" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-bolt"></span>
+                <span class="title"><a href="https://www.wired.com/story/craighill-swingtop-lighter-is-pure-mechanical-joy/" target="_blank">Craighill’s Swingtop Lighter Is Pure Mechanical Joy</a></span>
+                <span class="feed">WIRED</span>
+                <span class="time">2026-12-23 12:00</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447-500x500.jpg" alt="NASA schedules emergency spacewalks for space station due to thermal issue" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -132,38 +159,20 @@
                 <span class="time">2026-12-22 21:13</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-laptop"></span>
-                <span class="title"><a href="https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize" target="_blank">Mathematicians challenge OpenAI to show their receipts</a></span>
-                <span class="feed">The Verge</span>
-                <span class="time">2026-12-22 19:43</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://media.wired.com/photos/6b296a6cc60b182103d62d2b/master/pass/Security_Exclusive-Anthropic.gif" alt="There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-bolt"></span>
-                <span class="title"><a href="https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/" target="_blank">There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report</a></span>
-                <span class="feed">WIRED</span>
-                <span class="time">2026-12-22 18:00</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-laptop"></span>
-                <span class="title"><a href="https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk" target="_blank">The smart home in 2026 was all talk</a></span>
-                <span class="feed">The Verge</span>
-                <span class="time">2026-12-22 12:00</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">Development</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://res.infoq.com/news/2026/12/claude-code-playbook/en/headerimage/generatedHeaderImage-1798026589820.jpg" alt="Anthropic Shifts Claude Code Best Practices From Prompt Tuning to Automated Harness Controls" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-info-circle"></span>
+                <span class="title"><a href="https://www.infoq.com/news/2026/12/claude-code-playbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">Anthropic Shifts Claude Code Best Practices From Prompt Tuning to Automated Harness Controls</a></span>
+                <span class="feed">InfoQ</span>
+                <span class="time">2026-12-23 12:12</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fs.wordpress.com%2Fmshots%2Fv1%2Fhttps%253A%252F%252Fchordmidi.com%252F%3Fw%3D1200" alt="I Stopped Guessing the Key: How I Turn a Hummed Melody Into Editable MIDI" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -209,13 +218,18 @@
                 <span class="time">2026-12-22 21:32</span>
             </div>
         </div>
+</div>
+</div>
+<div class="news-section security-news" id="security">
+<h2 class="section-header">Security</h2>
+<div class="stories-container">
 <div class="story">
             
             <div class="story-content">
-                <span class="fa fa-fw fa-github"></span>
-                <span class="title"><a href="https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/" target="_blank">What if your data analytics agent can learn in between requests?</a></span>
-                <span class="feed">The GitHub Blog</span>
-                <span class="time">2026-12-22 16:00</span>
+                <span class="fa fa-fw fa-lock"></span>
+                <span class="title"><a href="https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html" target="_blank">Anthropic’s Offer to Fund Biology Research</a></span>
+                <span class="feed">Schneier on Security</span>
+                <span class="time">2026-12-23 12:01</span>
             </div>
         </div>
 </div>
@@ -223,6 +237,15 @@
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://gizmodo.com/app/uploads/2026/12/Feige-Downey-Doomsday-premiere-1280x853.jpg" alt="Kevin Feige Promises the MCU Will Be Simple Again Post-‘Secret Wars’" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/kevin-feige-promises-the-mcu-will-be-simple-again-post-secret-wars-2000855774" target="_blank">Kevin Feige Promises the MCU Will Be Simple Again Post-‘Secret Wars’</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2026-12-23 13:30</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://gizmodo.com/app/uploads/2026/11/TrumpandHuang-1280x853.jpg" alt="Trump May Veto Unanimously-Passed AI Chip Export Control Bill, Because That Worked With the Epstein Files, Right?" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -239,6 +262,15 @@
                 <span class="title"><a href="https://gizmodo.com/lauren-boebert-says-shes-not-making-foot-fetish-content-after-resigning-from-congress-2000855638" target="_blank">Lauren Boebert Says She’s Not Making Foot Fetish Content After Resigning From Congress</a></span>
                 <span class="feed">Gizmodo</span>
                 <span class="time">2026-12-22 23:52</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/Charlie-the-Unicorn.jpg?fit=1280%2C703&amp;quality=89&amp;ssl=1" alt="Charlie the Unicorn delivers uplifting message to trans youngsters" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-arrow-right"></span>
+                <span class="title"><a href="https://boingboing.net/2026/12/22/charlie-the-unicorn-delivers-uplifting-message-to-trans-youngsters.html" target="_blank">Charlie the Unicorn delivers uplifting message to trans youngsters</a></span>
+                <span class="feed">Boing Boing</span>
+                <span class="time">2026-12-22 23:30</span>
             </div>
         </div>
 <div class="story">
@@ -259,29 +291,29 @@
                 <span class="time">2026-12-22 19:35</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://gizmodo.com/app/uploads/2026/06/Anthropic-1280x853.jpg" alt="Anthropic Issues Heartfelt Apology—to Its Own AI Model" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-computer"></span>
-                <span class="title"><a href="https://gizmodo.com/anthropic-issues-heartfelt-apology-to-its-own-ai-model-2000855383" target="_blank">Anthropic Issues Heartfelt Apology—to Its Own AI Model</a></span>
-                <span class="feed">Gizmodo</span>
-                <span class="time">2026-12-22 19:30</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/playstation-deletes-christmas-nostalgia-tweet-after-fans-rev.jpg?fit=1200%2C800&amp;quality=89&amp;ssl=1" alt="PlayStation deletes Christmas nostalgia tweet after fans revolt" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-arrow-right"></span>
-                <span class="title"><a href="https://boingboing.net/2026/12/22/playstation-deletes-christmas-nostalgia-tweet-after-fans-revolt.html" target="_blank">PlayStation deletes Christmas nostalgia tweet after fans revolt</a></span>
-                <span class="feed">Boing Boing</span>
-                <span class="time">2026-12-22 17:31</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
 <h2 class="section-header">Daily Comics</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://www.penny-arcade.com/comic/2026/12/23/carahdras" target="_blank">Carahdras</a></span>
+                <span class="feed">Penny Arcade</span>
+                <span class="time">2026-12-23 08:01</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://www.questionablecontent.net/comics/5988.png" alt="DIRECTEMBER: lol, lmao" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-music"></span>
+                <span class="title"><a href="https://questionablecontent.net/view.php?comic=5988" target="_blank">DIRECTEMBER: lol, lmao</a></span>
+                <span class="feed">QC RSS v2</span>
+                <span class="time">2026-12-22 20:58</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://www.smbc-comics.com/comics/1797902881-20261222.webp" alt="Saturday Morning Breakfast Cereal - Rex" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -296,8 +328,8 @@
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 25 | Last 24h: 40 | Total Sources: 41 | With Images: 276 |
-        Last Updated: 06:42 UTC
+        Displayed: 28 | Last 24h: 41 | Total Sources: 41 | With Images: 277 |
+        Last Updated: 14:29 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
