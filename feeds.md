@@ -1,39 +1,36 @@
-<!-- Processing 54 RSS feeds at 2026-12-23 00:00:45 UTC -->
-<!-- Processing: XKCD -->
+<!-- Processing 54 RSS feeds at 2026-12-23 06:42:40 UTC -->
+<!-- Processing: Saturday Morning Breakfast Cereal -->
+<!-- Processing: Penny Arcade -->
 <!-- Processing: Poorly Drawn Lines -->
 <!-- Processing: Dilbert -->
 <!-- Processing: Cyanide & Happiness -->
-<!-- Processing: Dinosaur Comics -->
-<!-- Processing: CNN Top Stories -->
-<!-- Processing: CNN Breaking News -->
 <!-- Processing: BBC World News -->
-<!-- Processing: CBC News -->
-<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
-<!-- Processing: Reuters Top News -->
-<!-- Processing: Associated Press Breaking -->
-<!-- Processing: ABC News Breaking -->
-<!-- Processing: Guardian World News -->
-<!-- Processing: Sky News World -->
+<!-- Processing: Al Jazeera Breaking News -->
+<!-- Processing: NPR News -->
+<!-- Processing: NBC News Breaking -->
 <!-- Processing: TechCrunch -->
 <!-- Processing: The Verge -->
-<!-- Processing: Ars Technica -->
-<!-- Processing: O'Reilly Radar -->
 <!-- Processing: WIRED -->
-<!-- Processing: StackOverflow Blog -->
+<!-- Processing: Slashdot -->
+<!-- Processing: Hacker News -->
+<!-- Processing: Dev.to -->
+<!-- Processing: Phoronix Linux News -->
 <!-- Processing: OMG! Ubuntu -->
+<!-- Processing: DistroWatch -->
 <!-- Processing: Red Hat Blog -->
 <!-- Processing: Ubuntu Blog -->
-<!-- Processing: GitLab Blog -->
+<!-- Processing: GitHub Blog -->
 <!-- Processing: InfoQ -->
 <!-- Processing: DZone -->
-<!-- Processing: Martin Fowler -->
+<!-- Processing: Coding Horror -->
+<!-- Processing: The Pragmatic Engineer -->
 <!-- Processing: Gizmodo -->
 <!-- Processing: Kotaku -->
 <!-- Processing: Schneier on Security -->
-<!-- Generated 10 new posts out of 30 feeds processed -->
+<!-- Generated 12 new posts out of 28 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">The Link Ledger</h1>
-    <div class="newspaper-date">Wednesday, December 23, 2026 - 00:01 UTC</div>
+    <h1 class="newspaper-title">News Nugget Herald</h1>
+    <div class="newspaper-date">Wednesday, December 23, 2026 - 06:42 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -50,6 +47,42 @@
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
 <div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-globe"></span>
+                <span class="title"><a href="https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely?traffic_source=rss" target="_blank">Syria wants Assad regime to face justice, but returns from Russia unlikely</a></span>
+                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
+                <span class="time">2026-12-23 06:18</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-radio"></span>
+                <span class="title"><a href="https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot" target="_blank">Trump says he and Israel&#x27;s Eisenkot have &#x27;no immediate plan&#x27; for new military action against Iran</a></span>
+                <span class="feed">NPR Topics: News</span>
+                <span class="time">2026-12-23 06:11</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2023-05/230525-clint-eastwood-good-bad-ugly-al-1101-864daa.jpg" alt="Clint Eastwood, Hollywood icon turned political leading man, dies at 96" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-broadcast-tower"></span>
+                <span class="title"><a href="https://www.nbcnews.com/news/obituaries/clint-eastwood-dies-96-rcna42300" target="_blank">Clint Eastwood, Hollywood icon turned political leading man, dies at 96</a></span>
+                <span class="feed">NBC News Top Stories</span>
+                <span class="time">2026-12-23 01:54</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg" alt="Trump confirms deal to sell historic property near White House to his library foundation" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-earth-americas"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss" target="_blank">Trump confirms deal to sell historic property near White House to his library foundation</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-23 01:08</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://s.abcnews.com/images/US/donald-trump-4-gty-gmh-261222_1797979108221_hpMain_4x3t_384.jpg" alt="&#x27;We&#x27;ll see&#x27;: Trump noncommittal on signing chip export control bill" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-tv"></span>
@@ -65,42 +98,6 @@
                 <span class="title"><a href="https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss" target="_blank">Trump confirms deal to sell historic building near White House to his library foundation</a></span>
                 <span class="feed">BBC News</span>
                 <span class="time">2026-12-22 23:41</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate?traffic_source=rss" target="_blank">Israeli student says he’d rather be a Nazi than an Arab in school debate</a></span>
-                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-12-22 19:30</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/38da/live/d85f3800-fe25-11f1-8a12-ff4890b186c7.jpg" alt="Police hunt seventh suspect in Joanne Young case" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-flag"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss" target="_blank">Police hunt seventh suspect in Joanne Young case</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-22 19:01</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://s.abcnews.com/images/US/lutnick-25-gty-gmh-261217_1797520046618_hpMain_4x3t_384.jpg" alt="Democratic Sen. Jack Reed calls Hegseth to testify on Iran war" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-tv"></span>
-                <span class="title"><a href="https://abcnews.com/Politics/democratic-sen-jack-reed-incoming-armed-services-chairman/story?id=139121433" target="_blank">Democratic Sen. Jack Reed calls Hegseth to testify on Iran war</a></span>
-                <span class="feed">ABC News: Top Stories</span>
-                <span class="time">2026-12-22 18:00</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/712f/live/882bfd80-fe27-11f1-83aa-1be806eb3ef7.jpg" alt="Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-earth-americas"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss" target="_blank">Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-22 15:18</span>
             </div>
         </div>
 </div>
@@ -168,6 +165,42 @@
 <h2 class="section-header">Development</h2>
 <div class="stories-container">
 <div class="story">
+            <img src="https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fs.wordpress.com%2Fmshots%2Fv1%2Fhttps%253A%252F%252Fchordmidi.com%252F%3Fw%3D1200" alt="I Stopped Guessing the Key: How I Turn a Hummed Melody Into Editable MIDI" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-code"></span>
+                <span class="title"><a href="https://dev.to/otyk_hey/i-stopped-guessing-the-key-how-i-turn-a-hummed-melody-into-editable-midi-4mld" target="_blank">I Stopped Guessing the Key: How I Turn a Hummed Melody Into Editable MIDI</a></span>
+                <span class="feed">DEV Community</span>
+                <span class="time">2026-12-23 06:37</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-y"></span>
+                <span class="title"><a href="https://github.com/utmapp/UTM/releases/tag/v5.0.8" target="_blank">UTM 5 brings snapshots and disposable VMs to Apple Virtualization</a></span>
+                <span class="feed">Hacker News</span>
+                <span class="time">2026-12-23 04:44</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2026/12/eolie-browser-back-1.jpg?resize=406%2C232&amp;ssl=1" alt="Eolie web browser is back from the dead – thanks to AI" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-ubuntu"></span>
+                <span class="title"><a href="https://www.omgubuntu.co.uk/2026/12/eolie-web-browser-is-back-from-the-dead-thanks-to-ai" target="_blank">Eolie web browser is back from the dead – thanks to AI</a></span>
+                <span class="feed">OMG! Ubuntu</span>
+                <span class="time">2026-12-23 03:29</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-linux"></span>
+                <span class="title"><a href="https://www.phoronix.com/news/Linux-7.5-Scheduler-Win" target="_blank">AMD EPYC Squeezing More Performance With Linux 7.5 Scheduler Update</a></span>
+                <span class="feed">Phoronix</span>
+                <span class="time">2026-12-23 01:32</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2024/03/linux-email.jpg?resize=406%2C232&amp;ssl=1" alt="Geary mail client is back from the dead – no AI involved" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-ubuntu"></span>
@@ -179,46 +212,10 @@
 <div class="story">
             
             <div class="story-content">
-                <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/review/apple-m4-amd-nvidia-linux" target="_blank">Apple M4 Linux Performance vs. AMD Ryzen AI vs. NVIDIA GB10 Benchmarks</a></span>
-                <span class="feed">Phoronix</span>
-                <span class="time">2026-12-22 15:55</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://substackcdn.com/image/fetch/$s_!xMvD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fac3c42d3-5a39-4c70-b49a-b91174d500d9_1600x852.png" alt="The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-wrench"></span>
-                <span class="title"><a href="https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2" target="_blank">The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)</a></span>
-                <span class="feed">The Pragmatic Engineer</span>
-                <span class="time">2026-12-22 15:35</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-stack-overflow"></span>
-                <span class="title"><a href="https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/" target="_blank">Coding agents are giving everyone decision fatigue</a></span>
-                <span class="feed">Stack Overflow Blog</span>
-                <span class="time">2026-12-22 15:14</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://res.infoq.com/news/2026/12/ai-code-review/en/headerimage/generatedHeaderImage-1797945627209.jpg" alt="Anthropic Scales Code Review with Outcome-Driven Policies, Cutting Reverts by Two-Thirds" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-info-circle"></span>
-                <span class="title"><a href="https://www.infoq.com/news/2026/12/ai-code-review/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">Anthropic Scales Code Review with Outcome-Driven Policies, Cutting Reverts by Two-Thirds</a></span>
-                <span class="feed">InfoQ</span>
-                <span class="time">2026-12-22 14:14</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-code"></span>
-                <span class="title"><a href="https://dev.to/calemanurquiza/who-owns-the-code-your-ai-wrote-you-your-client-or-no-one-4bm0" target="_blank">Who owns the code your AI wrote — you, your client, or no one?</a></span>
-                <span class="feed">DEV Community</span>
-                <span class="time">2026-12-22 12:06</span>
+                <span class="fa fa-fw fa-github"></span>
+                <span class="title"><a href="https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/" target="_blank">What if your data analytics agent can learn in between requests?</a></span>
+                <span class="feed">The GitHub Blog</span>
+                <span class="time">2026-12-22 16:00</span>
             </div>
         </div>
 </div>
@@ -226,6 +223,15 @@
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://gizmodo.com/app/uploads/2026/11/TrumpandHuang-1280x853.jpg" alt="Trump May Veto Unanimously-Passed AI Chip Export Control Bill, Because That Worked With the Epstein Files, Right?" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/trump-may-veto-unanimously-passed-ai-chip-export-control-bill-because-that-worked-with-the-epstein-files-right-2000855840" target="_blank">Trump May Veto Unanimously-Passed AI Chip Export Control Bill, Because That Worked With the Epstein Files, Right?</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2026-12-23 05:27</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://gizmodo.com/app/uploads/2026/12/lauren-boebert-makeup-cameo-1280x853.jpg" alt="Lauren Boebert Says She’s Not Making Foot Fetish Content After Resigning From Congress" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -271,15 +277,6 @@
                 <span class="time">2026-12-22 17:31</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://gizmodo.com/app/uploads/2026/12/Avengers-Doomsday-Doctor-Doom-1-1280x853.jpg" alt="Every ‘Avengers: Doomsday’ Screening Will Now Have the Post-Credits Scene" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-computer"></span>
-                <span class="title"><a href="https://gizmodo.com/every-avengers-doomsday-screening-will-now-have-the-post-credits-scene-2000855093" target="_blank">Every ‘Avengers: Doomsday’ Screening Will Now Have the Post-Credits Scene</a></span>
-                <span class="feed">Gizmodo</span>
-                <span class="time">2026-12-22 12:00</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
@@ -294,22 +291,13 @@
                 <span class="time">2026-12-22 16:20</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://www.penny-arcade.com/news/post/2026/12/22/speelycaptors" target="_blank">Speelycaptors</a></span>
-                <span class="feed">Penny Arcade</span>
-                <span class="time">2026-12-22 01:10</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 26 | Last 24h: 35 | Total Sources: 41 | With Images: 275 |
-        Last Updated: 00:01 UTC
+        Displayed: 25 | Last 24h: 40 | Total Sources: 41 | With Images: 276 |
+        Last Updated: 06:42 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
