@@ -1,38 +1,39 @@
-<!-- Processing 54 RSS feeds at 2026-12-22 19:43:37 UTC -->
+<!-- Processing 54 RSS feeds at 2026-12-23 00:00:45 UTC -->
 <!-- Processing: XKCD -->
-<!-- Processing: Saturday Morning Breakfast Cereal -->
 <!-- Processing: Poorly Drawn Lines -->
-<!-- Processing: Garfield -->
 <!-- Processing: Dilbert -->
 <!-- Processing: Cyanide & Happiness -->
+<!-- Processing: Dinosaur Comics -->
+<!-- Processing: CNN Top Stories -->
+<!-- Processing: CNN Breaking News -->
 <!-- Processing: BBC World News -->
-<!-- Processing: BBC Breaking News -->
-<!-- Processing: Al Jazeera Breaking News -->
 <!-- Processing: CBC News -->
 <!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
 <!-- Processing: Reuters Top News -->
 <!-- Processing: Associated Press Breaking -->
 <!-- Processing: ABC News Breaking -->
 <!-- Processing: Guardian World News -->
+<!-- Processing: Sky News World -->
+<!-- Processing: TechCrunch -->
 <!-- Processing: The Verge -->
+<!-- Processing: Ars Technica -->
+<!-- Processing: O'Reilly Radar -->
 <!-- Processing: WIRED -->
-<!-- Processing: Slashdot -->
 <!-- Processing: StackOverflow Blog -->
-<!-- Processing: Phoronix Linux News -->
 <!-- Processing: OMG! Ubuntu -->
 <!-- Processing: Red Hat Blog -->
+<!-- Processing: Ubuntu Blog -->
+<!-- Processing: GitLab Blog -->
 <!-- Processing: InfoQ -->
+<!-- Processing: DZone -->
 <!-- Processing: Martin Fowler -->
-<!-- Processing: The Pragmatic Engineer -->
 <!-- Processing: Gizmodo -->
 <!-- Processing: Kotaku -->
-<!-- Processing: Boing Boing -->
-<!-- Processing: Krebs on Security -->
 <!-- Processing: Schneier on Security -->
-<!-- Generated 16 new posts out of 29 feeds processed -->
+<!-- Generated 10 new posts out of 30 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">The RSS Reporter</h1>
-    <div class="newspaper-date">Tuesday, December 22, 2026 - 19:43 UTC</div>
+    <h1 class="newspaper-title">The Link Ledger</h1>
+    <div class="newspaper-date">Wednesday, December 23, 2026 - 00:01 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -48,6 +49,24 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://s.abcnews.com/images/US/donald-trump-4-gty-gmh-261222_1797979108221_hpMain_4x3t_384.jpg" alt="&#x27;We&#x27;ll see&#x27;: Trump noncommittal on signing chip export control bill" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-tv"></span>
+                <span class="title"><a href="https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170" target="_blank">&#x27;We&#x27;ll see&#x27;: Trump noncommittal on signing chip export control bill</a></span>
+                <span class="feed">ABC News: Top Stories</span>
+                <span class="time">2026-12-22 23:59</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg" alt="Trump confirms deal to sell historic building near White House to his library foundation" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-earth-americas"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss" target="_blank">Trump confirms deal to sell historic building near White House to his library foundation</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-22 23:41</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -84,29 +103,38 @@
                 <span class="time">2026-12-22 15:18</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://s.abcnews.com/images/International/Iran-Iraq-DB-261222_1797939017743_hpMain_4x3t_384.jpg" alt="Iran live updates: 3 Iranians killed in US strike in Iraq, Tehran says" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-tv"></span>
-                <span class="title"><a href="https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063" target="_blank">Iran live updates: 3 Iranians killed in US strike in Iraq, Tehran says</a></span>
-                <span class="feed">ABC News: Top Stories</span>
-                <span class="time">2026-12-22 12:08</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg" alt="US Congress passes AI chip export restrictions in wake of Nvidia scandal" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-earth-americas"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss" target="_blank">US Congress passes AI chip export restrictions in wake of Nvidia scandal</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-22 11:42</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">Technology</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447-500x500.jpg" alt="NASA schedules emergency spacewalks for space station due to thermal issue" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-cog"></span>
+                <span class="title"><a href="https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/" target="_blank">NASA schedules emergency spacewalks for space station due to thermal issue</a></span>
+                <span class="feed">Ars Technica</span>
+                <span class="time">2026-12-22 23:14</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-laptop"></span>
+                <span class="title"><a href="https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement" target="_blank">Grammarly settles lawsuit from authors over its AI ‘expert review’ feature</a></span>
+                <span class="feed">The Verge</span>
+                <span class="time">2026-12-22 22:54</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-microchip"></span>
+                <span class="title"><a href="https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/" target="_blank">Friend’s AI pendant now does errands — for a whopping $999 a month</a></span>
+                <span class="feed">TechCrunch</span>
+                <span class="time">2026-12-22 21:13</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -134,38 +162,20 @@
                 <span class="time">2026-12-22 12:00</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311127293-500x500.jpg" alt="Is SpaceX&#x27;s Starship finally &quot;operational&quot;? Yes, with a few caveats." class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-cog"></span>
-                <span class="title"><a href="https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/" target="_blank">Is SpaceX&#x27;s Starship finally &quot;operational&quot;? Yes, with a few caveats.</a></span>
-                <span class="feed">Ars Technica</span>
-                <span class="time">2026-12-22 03:49</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-laptop"></span>
-                <span class="title"><a href="https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia" target="_blank">Nvidia scandal propels Congress to crack down on chip exports</a></span>
-                <span class="feed">The Verge</span>
-                <span class="time">2026-12-21 23:05</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864-500x500.png" alt="EFF&#x27;s new browser extension strips Google and Bing down to Just the Links" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-cog"></span>
-                <span class="title"><a href="https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/" target="_blank">EFF&#x27;s new browser extension strips Google and Bing down to Just the Links</a></span>
-                <span class="feed">Ars Technica</span>
-                <span class="time">2026-12-21 22:11</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">Development</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2024/03/linux-email.jpg?resize=406%2C232&amp;ssl=1" alt="Geary mail client is back from the dead – no AI involved" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-ubuntu"></span>
+                <span class="title"><a href="https://www.omgubuntu.co.uk/2026/12/geary-51-update-back-from-the-dead" target="_blank">Geary mail client is back from the dead – no AI involved</a></span>
+                <span class="feed">OMG! Ubuntu</span>
+                <span class="time">2026-12-22 21:32</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -211,34 +221,29 @@
                 <span class="time">2026-12-22 12:06</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://res.infoq.com/articles/ai-legacy-system-discovery-ofbiz/en/headerimage/ai-legacy-system-discovery-ofbiz-header-1797590268396.jpg" alt="Article: AI-Assisted Discovery of Legacy Systems: Recovering Business Context and System Structure in Apache OFBiz" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-info-circle"></span>
-                <span class="title"><a href="https://www.infoq.com/articles/ai-legacy-system-discovery-ofbiz/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">Article: AI-Assisted Discovery of Legacy Systems: Recovering Business Context and System Structure in Apache OFBiz</a></span>
-                <span class="feed">InfoQ</span>
-                <span class="time">2026-12-22 09:00</span>
-            </div>
-        </div>
-</div>
-</div>
-<div class="news-section security-news" id="security">
-<h2 class="section-header">Security</h2>
-<div class="stories-container">
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-shield-halved"></span>
-                <span class="title"><a href="https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/" target="_blank">Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge</a></span>
-                <span class="feed">Krebs on Security</span>
-                <span class="time">2026-12-21 23:05</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://gizmodo.com/app/uploads/2026/12/lauren-boebert-makeup-cameo-1280x853.jpg" alt="Lauren Boebert Says She’s Not Making Foot Fetish Content After Resigning From Congress" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/lauren-boebert-says-shes-not-making-foot-fetish-content-after-resigning-from-congress-2000855638" target="_blank">Lauren Boebert Says She’s Not Making Foot Fetish Content After Resigning From Congress</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2026-12-22 23:52</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://kotaku.com/app/uploads/2026/03/Official-Fortnite-promo-image-1280x720.jpeg" alt="Tim Sweeney, Whose AI-Forward Company Saw Severe Layoffs In 2026, Warns Developers Of Severe Layoffs If They Don’t Use AI In 2027" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://kotaku.com/tim-sweeney-whose-ai-forward-company-saw-severe-layoffs-in-2026-warns-developers-of-severe-layoffs-if-they-dont-use-ai-in-2027-2001012383" target="_blank">Tim Sweeney, Whose AI-Forward Company Saw Severe Layoffs In 2026, Warns Developers Of Severe Layoffs If They Don’t Use AI In 2027</a></span>
+                <span class="feed">Kotaku</span>
+                <span class="time">2026-12-22 23:20</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://kotaku.com/app/uploads/2026/12/GTa-6-best-needle-drops-1280x720.jpg" alt="Let’s All Jam Out To The 10 Best Needle-Drop Moments In GTA 6" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -275,24 +280,6 @@
                 <span class="time">2026-12-22 12:00</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://kotaku.com/app/uploads/2026/12/XQCs-vibecoded-version-of-Basement-To-The-Sky-Twitch-1280x720.jpg" alt="Twitch Streamer xQc Accused Of Vibe-Coding Rip-Off Of Unreleased Indie Game After Playing Its Steam Demo" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://kotaku.com/twitch-streamer-xqc-accused-of-vibe-coding-rip-off-indie-game-steam-demo-2001012132" target="_blank">Twitch Streamer xQc Accused Of Vibe-Coding Rip-Off Of Unreleased Indie Game After Playing Its Steam Demo</a></span>
-                <span class="feed">Kotaku</span>
-                <span class="time">2026-12-22 11:38</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://gizmodo.com/app/uploads/2026/12/Anthropic-1280x853.jpeg" alt="Cryptography Group Calls for ‘Fair and Non-Discriminatory’ AI Access" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-computer"></span>
-                <span class="title"><a href="https://gizmodo.com/cryptography-group-calls-for-fair-and-non-discriminatory-ai-access-2000855048" target="_blank">Cryptography Group Calls for ‘Fair and Non-Discriminatory’ AI Access</a></span>
-                <span class="feed">Gizmodo</span>
-                <span class="time">2026-12-22 02:00</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
@@ -316,22 +303,13 @@
                 <span class="time">2026-12-22 01:10</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://www.questionablecontent.net/comics/5987.png" alt="DIRECTEMBER: absf!" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-music"></span>
-                <span class="title"><a href="https://questionablecontent.net/view.php?comic=5987" target="_blank">DIRECTEMBER: absf!</a></span>
-                <span class="feed">QC RSS v2</span>
-                <span class="time">2026-12-21 21:06</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 28 | Last 24h: 43 | Total Sources: 41 | With Images: 274 |
-        Last Updated: 19:43 UTC
+        Displayed: 26 | Last 24h: 35 | Total Sources: 41 | With Images: 275 |
+        Last Updated: 00:01 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
