@@ -1,28 +1,37 @@
-<!-- Processing 54 RSS feeds at 2026-12-24 00:59:03 UTC -->
+<!-- Processing 54 RSS feeds at 2026-12-24 07:02:57 UTC -->
+<!-- Processing: XKCD -->
+<!-- Processing: Saturday Morning Breakfast Cereal -->
 <!-- Processing: Penny Arcade -->
-<!-- Processing: Dinosaur Comics -->
-<!-- Processing: CNN Top Stories -->
+<!-- Processing: Dilbert -->
+<!-- Processing: Cyanide & Happiness -->
+<!-- Processing: Questionable Content -->
+<!-- Processing: BBC World News -->
 <!-- Processing: BBC Breaking News -->
-<!-- Processing: NPR News -->
+<!-- Processing: Al Jazeera Breaking News -->
 <!-- Processing: CBC News -->
 <!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
-<!-- Processing: ABC News Breaking -->
-<!-- Processing: The Verge -->
-<!-- Processing: O'Reilly Radar -->
-<!-- Processing: WIRED -->
-<!-- Processing: Lobsters Python -->
-<!-- Processing: Dev.to -->
+<!-- Processing: Reuters Top News -->
+<!-- Processing: Reuters World News -->
+<!-- Processing: TechCrunch -->
+<!-- Processing: Ars Technica -->
+<!-- Processing: Slashdot -->
+<!-- Processing: Hacker News -->
 <!-- Processing: Phoronix Linux News -->
 <!-- Processing: OMG! Ubuntu -->
 <!-- Processing: DistroWatch -->
 <!-- Processing: Linux.com -->
+<!-- Processing: GitLab Blog -->
 <!-- Processing: InfoQ -->
+<!-- Processing: Coding Horror -->
 <!-- Processing: The Pragmatic Engineer -->
+<!-- Processing: Gizmodo -->
 <!-- Processing: Kotaku -->
-<!-- Generated 9 new posts out of 19 feeds processed -->
+<!-- Processing: Krebs on Security -->
+<!-- Processing: Schneier on Security -->
+<!-- Generated 12 new posts out of 28 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">Info Ink Daily</h1>
-    <div class="newspaper-date">Thursday, December 24, 2026 - 00:59 UTC</div>
+    <h1 class="newspaper-title">The Link Ledger</h1>
+    <div class="newspaper-date">Thursday, December 24, 2026 - 07:03 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -38,6 +47,24 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-globe"></span>
+                <span class="title"><a href="https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss" target="_blank">Chilean police clash with protestors over copper mine spill</a></span>
+                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
+                <span class="time">2026-12-24 06:55</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg" alt="Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-earth-americas"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss" target="_blank">Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-24 05:21</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/266f/live/cae860f0-ff1c-11f1-83c0-314a3fe5de18.jpg" alt="Drone restrictions introduced at over 150 UK defence sites" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -74,29 +101,29 @@
                 <span class="time">2026-12-23 19:15</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg" alt="Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-earth-americas"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss" target="_blank">Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-23 18:43</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel" target="_blank">Snow and heavy rains are making a mess of Christmas holiday travel</a></span>
-                <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-12-23 17:19</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">Technology</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-500x500-1798053299.jpg" alt="In Memoriam: Clint Eastwood" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-cog"></span>
+                <span class="title"><a href="https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/" target="_blank">In Memoriam: Clint Eastwood</a></span>
+                <span class="feed">Ars Technica</span>
+                <span class="time">2026-12-23 23:10</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-microchip"></span>
+                <span class="title"><a href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/" target="_blank">Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’</a></span>
+                <span class="feed">TechCrunch</span>
+                <span class="time">2026-12-23 22:19</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -133,29 +160,38 @@
                 <span class="time">2026-12-23 12:00</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://media.wired.com/photos/6b240f31e90cf63e839cac51/master/pass/DSC_0713.jpg" alt="Craighill’s Swingtop Lighter Is Pure Mechanical Joy" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-bolt"></span>
-                <span class="title"><a href="https://www.wired.com/story/craighill-swingtop-lighter-is-pure-mechanical-joy/" target="_blank">Craighill’s Swingtop Lighter Is Pure Mechanical Joy</a></span>
-                <span class="feed">WIRED</span>
-                <span class="time">2026-12-23 12:00</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Chinese Satellite Weapon Test Marks &#x27;Sputnik Moment&#x27; In New Space Race" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://tech.slashdot.org/story/26/12/23/0459205/chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Chinese Satellite Weapon Test Marks &#x27;Sputnik Moment&#x27; In New Space Race</a></span>
-                <span class="feed">Slashdot</span>
-                
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">Development</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-y"></span>
+                <span class="title"><a href="https://www.fermionresearch.com/research/neutrino-2/" target="_blank">Neutrino-2: Frontier 26B Reasoning in 4.8 GB</a></span>
+                <span class="feed">Hacker News</span>
+                <span class="time">2026-12-24 06:01</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-linux"></span>
+                <span class="title"><a href="https://www.phoronix.com/news/Linux-7.5-SoC" target="_blank">Linux 7.5 Drops Most ARM32 Board Files, Adds Apple M4 Pro/Max + M5 &amp; Qualcomm Maili</a></span>
+                <span class="feed">Phoronix</span>
+                <span class="time">2026-12-24 01:43</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2026/12/firefox-bug.webp?resize=406%2C232&amp;ssl=1" alt="Firefox crashes on launch in Ubuntu 26.10 after kernel update" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-ubuntu"></span>
+                <span class="title"><a href="https://www.omgubuntu.co.uk/2026/12/firefox-crash-on-launch-ubuntu" target="_blank">Firefox crashes on launch in Ubuntu 26.10 after kernel update</a></span>
+                <span class="feed">OMG! Ubuntu</span>
+                <span class="time">2026-12-24 01:09</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -181,33 +217,6 @@
                 <span class="title"><a href="https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org</a></span>
                 <span class="feed">InfoQ</span>
                 <span class="time">2026-12-23 22:00</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://substack-post-media.s3.amazonaws.com/public/images/fa009ad4-5689-4953-a31d-0ad3621bfeb4_2048x1152.png" alt="The Pragmatic Engineer in 2026" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-wrench"></span>
-                <span class="title"><a href="https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026" target="_blank">The Pragmatic Engineer in 2026</a></span>
-                <span class="feed">The Pragmatic Engineer</span>
-                <span class="time">2026-12-23 13:02</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://res.infoq.com/news/2026/12/claude-code-playbook/en/headerimage/generatedHeaderImage-1798026589820.jpg" alt="Anthropic Shifts Claude Code Best Practices From Prompt Tuning to Automated Harness Controls" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-info-circle"></span>
-                <span class="title"><a href="https://www.infoq.com/news/2026/12/claude-code-playbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">Anthropic Shifts Claude Code Best Practices From Prompt Tuning to Automated Harness Controls</a></span>
-                <span class="feed">InfoQ</span>
-                <span class="time">2026-12-23 12:12</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fs.wordpress.com%2Fmshots%2Fv1%2Fhttps%253A%252F%252Fchordmidi.com%252F%3Fw%3D1200" alt="I Stopped Guessing the Key: How I Turn a Hummed Melody Into Editable MIDI" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-code"></span>
-                <span class="title"><a href="https://dev.to/otyk_hey/i-stopped-guessing-the-key-how-i-turn-a-hummed-melody-into-editable-midi-4mld" target="_blank">I Stopped Guessing the Key: How I Turn a Hummed Melody Into Editable MIDI</a></span>
-                <span class="feed">DEV Community</span>
-                <span class="time">2026-12-23 06:37</span>
             </div>
         </div>
 </div>
@@ -239,6 +248,15 @@
             </div>
         </div>
 <div class="story">
+            <img src="https://gizmodo.com/app/uploads/2026/12/Sonic-The-Hedgehog-Anime-2-1280x853.jpg" alt="The ’90s ‘Sonic the Hedgehog’ OVA Is a Perfect Introduction to Metal Sonic" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/the-90s-sonic-the-hedgehog-ova-is-a-perfect-introduction-to-metal-sonic-2000856517" target="_blank">The ’90s ‘Sonic the Hedgehog’ OVA Is a Perfect Introduction to Metal Sonic</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2026-12-23 23:30</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/fountain-pen-bee-feed-sterols.jpg?fit=1600%2C900&amp;quality=89&amp;ssl=1" alt="Better bee food cuts winter colony deaths by nearly half" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-arrow-right"></span>
@@ -256,20 +274,20 @@
                 <span class="time">2026-12-23 13:30</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://gizmodo.com/app/uploads/2026/11/TrumpandHuang-1280x853.jpg" alt="Trump May Veto Unanimously-Passed AI Chip Export Control Bill, Because That Worked With the Epstein Files, Right?" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-computer"></span>
-                <span class="title"><a href="https://gizmodo.com/trump-may-veto-unanimously-passed-ai-chip-export-control-bill-because-that-worked-with-the-epstein-files-right-2000855840" target="_blank">Trump May Veto Unanimously-Passed AI Chip Export Control Bill, Because That Worked With the Epstein Files, Right?</a></span>
-                <span class="feed">Gizmodo</span>
-                <span class="time">2026-12-23 05:27</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
 <h2 class="section-header">Daily Comics</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://www.smbc-comics.com/comics/1798061726-20261224.webp" alt="Saturday Morning Breakfast Cereal - Mime" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-smile"></span>
+                <span class="title"><a href="https://www.smbc-comics.com/comic/mime-3" target="_blank">Saturday Morning Breakfast Cereal - Mime</a></span>
+                <span class="feed">Saturday Morning Breakfast Cereal</span>
+                <span class="time">2026-12-23 22:00</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://www.questionablecontent.net/comics/5989.png" alt="DIRECTEMBER: gordon freemannelore" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -297,22 +315,13 @@
                 <span class="time">2026-12-23 08:01</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://imgs.xkcd.com/comics/observatory.png" alt="Observatory" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-laugh"></span>
-                <span class="title"><a href="https://xkcd.com/3341/" target="_blank">Observatory</a></span>
-                <span class="feed">xkcd.com</span>
-                <span class="time">2026-12-23 05:00</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 27 | Last 24h: 35 | Total Sources: 40 | With Images: 278 |
-        Last Updated: 00:59 UTC
+        Displayed: 27 | Last 24h: 33 | Total Sources: 41 | With Images: 278 |
+        Last Updated: 07:03 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
