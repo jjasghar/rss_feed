@@ -1,36 +1,36 @@
-<!-- Processing 54 RSS feeds at 2026-12-24 15:12:15 UTC -->
-<!-- Processing: XKCD -->
+<!-- Processing 54 RSS feeds at 2026-12-24 20:55:34 UTC -->
 <!-- Processing: Saturday Morning Breakfast Cereal -->
-<!-- Processing: Penny Arcade -->
+<!-- Processing: Poorly Drawn Lines -->
 <!-- Processing: Dilbert -->
+<!-- Processing: Cyanide & Happiness -->
 <!-- Processing: Questionable Content -->
 <!-- Processing: Girl Genius -->
 <!-- Processing: Dinosaur Comics -->
-<!-- Processing: BBC World News -->
+<!-- Processing: CNN Top Stories -->
+<!-- Processing: CNN Breaking News -->
 <!-- Processing: BBC Breaking News -->
-<!-- Processing: NPR News -->
-<!-- Processing: CBC News -->
-<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
-<!-- Processing: ABC News Breaking -->
+<!-- Processing: Associated Press Breaking -->
 <!-- Processing: NBC News Breaking -->
-<!-- Processing: Sky News World -->
+<!-- Processing: Guardian World News -->
 <!-- Processing: TechCrunch -->
-<!-- Processing: Ars Technica -->
-<!-- Processing: O'Reilly Radar -->
-<!-- Processing: Lobsters Python -->
-<!-- Processing: Phoronix Linux News -->
+<!-- Processing: The Verge -->
+<!-- Processing: WIRED -->
+<!-- Processing: Dev.to -->
 <!-- Processing: It's FOSS -->
-<!-- Processing: Red Hat Blog -->
-<!-- Processing: GitLab Blog -->
-<!-- Processing: Martin Fowler -->
-<!-- Processing: Coding Horror -->
+<!-- Processing: DistroWatch -->
+<!-- Processing: Linux.com -->
+<!-- Processing: Ubuntu Blog -->
+<!-- Processing: GitHub Blog -->
+<!-- Processing: InfoQ -->
+<!-- Processing: DZone -->
 <!-- Processing: The Pragmatic Engineer -->
-<!-- Processing: Gizmodo -->
+<!-- Processing: Lifehacker -->
+<!-- Processing: Kotaku -->
 <!-- Processing: Schneier on Security -->
-<!-- Generated 13 new posts out of 27 feeds processed -->
+<!-- Generated 9 new posts out of 28 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">Digital Dispatch</h1>
-    <div class="newspaper-date">Thursday, December 24, 2026 - 15:12 UTC</div>
+    <h1 class="newspaper-title">Fresh Feed Times</h1>
+    <div class="newspaper-date">Thursday, December 24, 2026 - 20:55 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -46,6 +46,15 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798137948603_now_daily_a_trump_exclusive_chips_261224_S3_1920x1080-22czv7.jpg" alt="Trump tells NBC News he won&#x27;t veto chip export controls bill" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-broadcast-tower"></span>
+                <span class="title"><a href="https://www.nbcnews.com/now/video/trump-tells-nbc-news-he-won-t-veto-chip-export-controls-bill-275849797917" target="_blank">Trump tells NBC News he won&#x27;t veto chip export controls bill</a></span>
+                <span class="feed">NBC News Top Stories</span>
+                <span class="time">2026-12-24 18:45</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -91,20 +100,29 @@
                 <span class="time">2026-12-24 07:18</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss" target="_blank">Chilean police clash with protestors over copper mine spill</a></span>
-                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-12-24 06:55</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">Technology</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-laptop"></span>
+                <span class="title"><a href="https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update" target="_blank">Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul</a></span>
+                <span class="feed">The Verge</span>
+                <span class="time">2026-12-24 18:00</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-microchip"></span>
+                <span class="title"><a href="https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/" target="_blank">Maven Pet tracks your dog’s vitals so you can chew them over with AI</a></span>
+                <span class="feed">TechCrunch</span>
+                <span class="time">2026-12-24 16:38</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp-500x500.jpeg" alt="A spacecraft looked back at Earth to see how to spot oceans on exoplanets" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -124,39 +142,21 @@
             </div>
         </div>
 <div class="story">
+            <img src="https://media.wired.com/photos/6a19b8c5ab5c174f58020ca3/master/pass/Best%20Prepaid%20Phone%20Plans%20052026%20closeup%20of%20hands%20using%20phone%20SOURCE%20Unsplash-Gilles%20Lambert.jpg" alt="6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-bolt"></span>
+                <span class="title"><a href="https://www.wired.com/gallery/best-prepaid-phone-plans/" target="_blank">6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More</a></span>
+                <span class="feed">WIRED</span>
+                <span class="time">2026-12-24 11:30</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-500x500-1798053299.jpg" alt="In Memoriam: Clint Eastwood" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-cog"></span>
                 <span class="title"><a href="https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/" target="_blank">In Memoriam: Clint Eastwood</a></span>
                 <span class="feed">Ars Technica</span>
                 <span class="time">2026-12-23 23:10</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-microchip"></span>
-                <span class="title"><a href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/" target="_blank">Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’</a></span>
-                <span class="feed">TechCrunch</span>
-                <span class="time">2026-12-23 22:19</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-laptop"></span>
-                <span class="title"><a href="https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown" target="_blank">SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’</a></span>
-                <span class="feed">The Verge</span>
-                <span class="time">2026-12-23 21:40</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sunshield_integration-1-500x500.jpg" alt="One of the most intricate planetary missions ever stung by its own complexity" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-cog"></span>
-                <span class="title"><a href="https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/" target="_blank">One of the most intricate planetary missions ever stung by its own complexity</a></span>
-                <span class="feed">Ars Technica</span>
-                <span class="time">2026-12-23 19:00</span>
             </div>
         </div>
 </div>
@@ -171,6 +171,15 @@
                 <span class="title"><a href="https://www.redhat.com/en/blog/friday-five-december-25-2026-red-hat" target="_blank">Friday Five — December 25, 2026 | Red Hat</a></span>
                 <span class="feed">Red Hat Blog</span>
                 <span class="time">2026-12-25 00:00</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-code"></span>
+                <span class="title"><a href="https://dev.to/isaac_golan/model-verdict-by-isaac-golan-your-dax-is-lying-when-filter-context-hides-rows-3b17" target="_blank">Model Verdict by Isaac Golan: Your DAX Is Lying When Filter Context Hides Rows</a></span>
+                <span class="feed">DEV Community</span>
+                <span class="time">2026-12-24 20:54</span>
             </div>
         </div>
 <div class="story">
@@ -192,30 +201,21 @@
             </div>
         </div>
 <div class="story">
+            <img src="https://res.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/en/headerimage/generatedHeaderImage-1797333856340.jpg" alt="HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-info-circle"></span>
+                <span class="title"><a href="https://www.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action</a></span>
+                <span class="feed">InfoQ</span>
+                <span class="time">2026-12-24 12:00</span>
+            </div>
+        </div>
+<div class="story">
             
             <div class="story-content">
                 <span class="fa fa-fw fa-y"></span>
                 <span class="title"><a href="https://www.fermionresearch.com/research/neutrino-2/" target="_blank">Neutrino-2: Frontier 26B Reasoning in 4.8 GB</a></span>
                 <span class="feed">Hacker News</span>
                 <span class="time">2026-12-24 06:01</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-staff-snake"></span>
-                <span class="title"><a href="https://www.paulox.net/2026/12/23/standing-on-the-shoulders-of-giants/" target="_blank">Standing on the shoulders of giants</a></span>
-                <span class="feed">Lobsters: python - Python programming</span>
-                <span class="time">2026-12-24 01:45</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/news/Linux-7.5-SoC" target="_blank">Linux 7.5 Drops Most ARM32 Board Files, Adds Apple M4 Pro/Max + M5 &amp; Qualcomm Maili</a></span>
-                <span class="feed">Phoronix</span>
-                <span class="time">2026-12-24 01:43</span>
             </div>
         </div>
 </div>
@@ -237,6 +237,15 @@
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://kotaku.com/app/uploads/2026/12/Best-non-game-stuff-FINAL-2026-1280x720.jpg" alt="Everything We Loved In 2026 (That Wasn’t A Video Game)" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://kotaku.com/everything-we-loved-in-2026-that-wasnt-video-games-2001013011" target="_blank">Everything We Loved In 2026 (That Wasn’t A Video Game)</a></span>
+                <span class="feed">Kotaku</span>
+                <span class="time">2026-12-24 19:00</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://gizmodo.com/app/uploads/2026/12/Characters_YIR_2026-1280x853.jpg" alt="The Characters Who Helped Us Survive 2026" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -265,12 +274,12 @@
             </div>
         </div>
 <div class="story">
-            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/fountain-pen-bee-feed-sterols.jpg?fit=1600%2C900&amp;quality=89&amp;ssl=1" alt="Better bee food cuts winter colony deaths by nearly half" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://lifehacker.com/imagery/articles/01MAFQHYZCJCZQKHECT1EFQW65/hero-image.jpg" alt="The Out-of-Touch Adults&#x27; Guide to Kid Culture: The Roblox Vaping Sisters" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
-                <span class="fa fa-fw fa-arrow-right"></span>
-                <span class="title"><a href="https://boingboing.net/2026/12/23/bee-feed-sterols.html" target="_blank">Better bee food cuts winter colony deaths by nearly half</a></span>
-                <span class="feed">Boing Boing</span>
-                <span class="time">2026-12-23 19:24</span>
+                <span class="fa fa-fw fa-life-ring"></span>
+                <span class="title"><a href="https://lifehacker.com/entertainment/the-out-of-touch-adults-guide-to-kid-culture-roblox-vaping-sisters?utm_medium=RSS" target="_blank">The Out-of-Touch Adults&#x27; Guide to Kid Culture: The Roblox Vaping Sisters</a></span>
+                <span class="feed">Lifehacker</span>
+                <span class="time">2026-12-23 22:00</span>
             </div>
         </div>
 </div>
@@ -278,6 +287,15 @@
 <div class="news-section webcomics-section" id="webcomics">
 <h2 class="section-header">Daily Comics</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://www.smbc-comics.com/comics/1798095490-20261223.webp" alt="Saturday Morning Breakfast Cereal - Fly" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-smile"></span>
+                <span class="title"><a href="https://www.smbc-comics.com/comic/fly" target="_blank">Saturday Morning Breakfast Cereal - Fly</a></span>
+                <span class="feed">Saturday Morning Breakfast Cereal</span>
+                <span class="time">2026-12-24 16:20</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://www.smbc-comics.com/comics/1798061726-20261224.webp" alt="Saturday Morning Breakfast Cereal - Mime" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -287,31 +305,13 @@
                 <span class="time">2026-12-23 22:00</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://www.questionablecontent.net/comics/5989.png" alt="DIRECTEMBER: gordon freemannelore" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-music"></span>
-                <span class="title"><a href="https://questionablecontent.net/view.php?comic=5989" target="_blank">DIRECTEMBER: gordon freemannelore</a></span>
-                <span class="feed">QC RSS v2</span>
-                <span class="time">2026-12-23 20:03</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://www.penny-arcade.com/news/post/2026/12/23/carahdras" target="_blank">Carahdras</a></span>
-                <span class="feed">Penny Arcade</span>
-                <span class="time">2026-12-23 19:00</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 26 | Last 24h: 37 | Total Sources: 41 | With Images: 278 |
-        Last Updated: 15:12 UTC
+        Displayed: 26 | Last 24h: 37 | Total Sources: 41 | With Images: 279 |
+        Last Updated: 20:55 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
