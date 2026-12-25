@@ -1,37 +1,40 @@
-<!-- Processing 54 RSS feeds at 2026-12-25 07:17:34 UTC -->
+<!-- Processing 54 RSS feeds at 2026-12-25 15:18:17 UTC -->
 <!-- Processing: XKCD -->
 <!-- Processing: Penny Arcade -->
 <!-- Processing: Poorly Drawn Lines -->
+<!-- Processing: Garfield -->
 <!-- Processing: Dilbert -->
 <!-- Processing: Cyanide & Happiness -->
-<!-- Processing: Dinosaur Comics -->
+<!-- Processing: Questionable Content -->
+<!-- Processing: Girl Genius -->
 <!-- Processing: CNN Top Stories -->
-<!-- Processing: CNN Breaking News -->
+<!-- Processing: BBC World News -->
 <!-- Processing: BBC Breaking News -->
 <!-- Processing: NPR News -->
-<!-- Processing: CBC News -->
-<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
+<!-- Processing: Reuters Top News -->
 <!-- Processing: Reuters World News -->
-<!-- Processing: ABC News Breaking -->
+<!-- Processing: NBC News Breaking -->
 <!-- Processing: Guardian World News -->
+<!-- Processing: Sky News World -->
 <!-- Processing: The Verge -->
-<!-- Processing: WIRED -->
+<!-- Processing: Slashdot -->
 <!-- Processing: Hacker News -->
-<!-- Processing: Dev.to -->
 <!-- Processing: StackOverflow Blog -->
-<!-- Processing: Phoronix Linux News -->
 <!-- Processing: OMG! Ubuntu -->
-<!-- Processing: DistroWatch -->
-<!-- Processing: Ubuntu Blog -->
+<!-- Processing: Red Hat Blog -->
 <!-- Processing: GitHub Blog -->
+<!-- Processing: GitLab Blog -->
+<!-- Processing: InfoQ -->
 <!-- Processing: DZone -->
-<!-- Processing: Lifehacker -->
-<!-- Processing: Gizmodo -->
+<!-- Processing: The Pragmatic Engineer -->
+<!-- Processing: Kotaku -->
 <!-- Processing: Boing Boing -->
-<!-- Generated 8 new posts out of 28 feeds processed -->
+<!-- Processing: Krebs on Security -->
+<!-- Processing: Schneier on Security -->
+<!-- Generated 11 new posts out of 32 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">The Link Ledger</h1>
-    <div class="newspaper-date">Friday, December 25, 2026 - 07:17 UTC</div>
+    <h1 class="newspaper-title">Feed Forward Times</h1>
+    <div class="newspaper-date">Friday, December 25, 2026 - 15:18 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -47,6 +50,42 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e398/live/00d95250-0076-11f2-857b-116d6e26972c.jpg" alt="Technology must never eclipse light of humanity, King says in Christmas broadcast" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-flag"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss" target="_blank">Technology must never eclipse light of humanity, King says in Christmas broadcast</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-25 15:15</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/972d/live/811d0a00-0059-11f2-a018-bd4753dcd909.png" alt="Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-earth-americas"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss" target="_blank">Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-25 13:03</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-radio"></span>
+                <span class="title"><a href="https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message" target="_blank">Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message</a></span>
+                <span class="feed">NPR Topics: News</span>
+                <span class="time">2026-12-25 12:21</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798201278731_tdy_news_7a_thompson_papal_yearender_261225_S3_1920x1080-os94pv.jpg" alt="Pope Leo XIV&#x27;s 2026: A Look at His Year of Trials and Triumphs" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-broadcast-tower"></span>
+                <span class="title"><a href="https://www.today.com/video/pope-leo-xiv-s-2026-a-look-at-his-year-of-trials-and-triumphs-275884101827" target="_blank">Pope Leo XIV&#x27;s 2026: A Look at His Year of Trials and Triumphs</a></span>
+                <span class="feed">NBC News Top Stories</span>
+                <span class="time">2026-12-25 12:21</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -65,47 +104,20 @@
                 <span class="time">2026-12-25 01:59</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://s.abcnews.com/images/Politics/trump-santa-norad-20261224-ap-jh_1798157010334_hpMain_4x3t_384.jpg" alt="Trump says he&#x27;ll sign chip export control bill that Congress passed unanimously" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-tv"></span>
-                <span class="title"><a href="https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009" target="_blank">Trump says he&#x27;ll sign chip export control bill that Congress passed unanimously</a></span>
-                <span class="feed">ABC News: Top Stories</span>
-                <span class="time">2026-12-25 00:50</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e59/live/7802c5b0-ffe4-11f1-857b-116d6e26972c.jpg" alt="&#x27;Best Christmas present&#x27;: Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-flag"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss" target="_blank">&#x27;Best Christmas present&#x27;: Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-24 22:28</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel" target="_blank">Greetings from Nairobi&#x27;s Machakos &#x27;airport,&#x27; a hub for holiday travel</a></span>
-                <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-12-24 21:27</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798137948603_now_daily_a_trump_exclusive_chips_261224_S3_1920x1080-22czv7.jpg" alt="Trump tells NBC News he won&#x27;t veto chip export controls bill" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-broadcast-tower"></span>
-                <span class="title"><a href="https://www.nbcnews.com/now/video/trump-tells-nbc-news-he-won-t-veto-chip-export-controls-bill-275849797917" target="_blank">Trump tells NBC News he won&#x27;t veto chip export controls bill</a></span>
-                <span class="feed">NBC News Top Stories</span>
-                <span class="time">2026-12-24 18:45</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">Technology</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-laptop"></span>
+                <span class="title"><a href="https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni" target="_blank">I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good</a></span>
+                <span class="feed">The Verge</span>
+                <span class="time">2026-12-25 13:00</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -143,21 +155,12 @@
             </div>
         </div>
 <div class="story">
-            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp-500x500.jpeg" alt="A spacecraft looked back at Earth to see how to spot oceans on exoplanets" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Scientists Make Recyclable Plastic From CO2 In Double Advance" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
-                <span class="fa fa-fw fa-cog"></span>
-                <span class="title"><a href="https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/" target="_blank">A spacecraft looked back at Earth to see how to spot oceans on exoplanets</a></span>
-                <span class="feed">Ars Technica</span>
-                <span class="time">2026-12-24 15:00</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-microchip"></span>
-                <span class="title"><a href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/" target="_blank">Popular to-do app Things now works with ChatGPT and Claude</a></span>
-                <span class="feed">TechCrunch</span>
-                <span class="time">2026-12-24 15:00</span>
+                <span class="fa fa-fw fa-comments"></span>
+                <span class="title"><a href="https://science.slashdot.org/story/26/12/22/004239/scientists-make-recyclable-plastic-from-co2-in-double-advance?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Scientists Make Recyclable Plastic From CO2 In Double Advance</a></span>
+                <span class="feed">Slashdot</span>
+                
             </div>
         </div>
 </div>
@@ -165,6 +168,24 @@
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">Development</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-y"></span>
+                <span class="title"><a href="https://grugbrain.dev/" target="_blank">The Grug Brained Developer</a></span>
+                <span class="feed">Hacker News</span>
+                <span class="time">2026-12-25 13:35</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://res.infoq.com/presentations/prioritizing-technical-debt-business-case/en/mediumimage/medium-1795610109924.jpeg" alt="Presentation: All Tech Debt is NOT Created Equal" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-info-circle"></span>
+                <span class="title"><a href="https://www.infoq.com/presentations/prioritizing-technical-debt-business-case/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">Presentation: All Tech Debt is NOT Created Equal</a></span>
+                <span class="feed">InfoQ</span>
+                <span class="time">2026-12-25 11:00</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fijh0k135qm097j1mmv9h.png" alt="Cách sử dụng Claude Code và Codex trong cùng một dự án" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -199,38 +220,6 @@
                 <span class="title"><a href="https://dev.to/ref_vid/show-an-overlay-on-pointerdown-and-iphone-safari-drops-the-click-142-iphone-sessions-11-presses-3jlh" target="_blank">Show an overlay on pointerdown and iPhone Safari drops the click. 142 iPhone sessions, 11 presses.</a></span>
                 <span class="feed">DEV Community</span>
                 <span class="time">2026-12-25 00:49</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/news/LZ4-1.12-Released" target="_blank">LZ4 Faces A Deluge Of AI Changes: Big Performance Gains But Big Long-Term Concerns</a></span>
-                <span class="feed">Phoronix</span>
-                <span class="time">2026-12-25 00:27</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-hat-cowboy"></span>
-                <span class="title"><a href="https://www.redhat.com/en/blog/friday-five-december-25-2026-red-hat" target="_blank">Friday Five — December 25, 2026 | Red Hat</a></span>
-                <span class="feed">Red Hat Blog</span>
-                <span class="time">2026-12-25 00:00</span>
-            </div>
-        </div>
-</div>
-</div>
-<div class="news-section security-news" id="security">
-<h2 class="section-header">Security</h2>
-<div class="stories-container">
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-lock"></span>
-                <span class="title"><a href="https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html" target="_blank">Anthropic’s 222 Cryptography Research Results</a></span>
-                <span class="feed">Schneier on Security</span>
-                <span class="time">2026-12-24 12:07</span>
             </div>
         </div>
 </div>
@@ -283,20 +272,29 @@
                 <span class="time">2026-12-24 19:00</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://gizmodo.com/app/uploads/2026/12/Characters_YIR_2026-1280x853.jpg" alt="The Characters Who Helped Us Survive 2026" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-computer"></span>
-                <span class="title"><a href="https://gizmodo.com/the-characters-who-helped-us-survive-2026-2000855290" target="_blank">The Characters Who Helped Us Survive 2026</a></span>
-                <span class="feed">Gizmodo</span>
-                <span class="time">2026-12-24 14:00</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
 <h2 class="section-header">Daily Comics</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://www.penny-arcade.com/comic/2026/12/25/le-boite-de-bad-times" target="_blank">Le Boite De Bad Times :(</a></span>
+                <span class="feed">Penny Arcade</span>
+                <span class="time">2026-12-25 08:01</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://imgs.xkcd.com/comics/triple_slit_experiment.png" alt="Triple Slit Experiment" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-laugh"></span>
+                <span class="title"><a href="https://xkcd.com/3342/" target="_blank">Triple Slit Experiment</a></span>
+                <span class="feed">xkcd.com</span>
+                <span class="time">2026-12-25 05:00</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://www.questionablecontent.net/comics/5990.png" alt="DIRECTEMBER: a terminal case of you-know-whats disease" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -329,8 +327,8 @@
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 28 | Last 24h: 40 | Total Sources: 41 | With Images: 278 |
-        Last Updated: 07:17 UTC
+        Displayed: 28 | Last 24h: 37 | Total Sources: 41 | With Images: 278 |
+        Last Updated: 15:18 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
