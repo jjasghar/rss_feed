@@ -1,35 +1,37 @@
-<!-- Processing 54 RSS feeds at 2026-12-25 00:57:09 UTC -->
+<!-- Processing 54 RSS feeds at 2026-12-25 07:17:34 UTC -->
+<!-- Processing: XKCD -->
 <!-- Processing: Penny Arcade -->
-<!-- Processing: Garfield -->
+<!-- Processing: Poorly Drawn Lines -->
 <!-- Processing: Dilbert -->
 <!-- Processing: Cyanide & Happiness -->
-<!-- Processing: Questionable Content -->
+<!-- Processing: Dinosaur Comics -->
 <!-- Processing: CNN Top Stories -->
+<!-- Processing: CNN Breaking News -->
 <!-- Processing: BBC Breaking News -->
 <!-- Processing: NPR News -->
-<!-- Processing: Associated Press Breaking -->
+<!-- Processing: CBC News -->
+<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
+<!-- Processing: Reuters World News -->
 <!-- Processing: ABC News Breaking -->
-<!-- Processing: Sky News World -->
-<!-- Processing: TechCrunch -->
-<!-- Processing: Ars Technica -->
-<!-- Processing: O'Reilly Radar -->
+<!-- Processing: Guardian World News -->
+<!-- Processing: The Verge -->
 <!-- Processing: WIRED -->
-<!-- Processing: Slashdot -->
 <!-- Processing: Hacker News -->
 <!-- Processing: Dev.to -->
+<!-- Processing: StackOverflow Blog -->
 <!-- Processing: Phoronix Linux News -->
-<!-- Processing: Linux.com -->
-<!-- Processing: Red Hat Blog -->
+<!-- Processing: OMG! Ubuntu -->
+<!-- Processing: DistroWatch -->
+<!-- Processing: Ubuntu Blog -->
 <!-- Processing: GitHub Blog -->
-<!-- Processing: GitLab Blog -->
-<!-- Processing: InfoQ -->
+<!-- Processing: DZone -->
+<!-- Processing: Lifehacker -->
 <!-- Processing: Gizmodo -->
 <!-- Processing: Boing Boing -->
-<!-- Processing: Schneier on Security -->
-<!-- Generated 15 new posts out of 27 feeds processed -->
+<!-- Generated 8 new posts out of 28 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">Feed Forward Times</h1>
-    <div class="newspaper-date">Friday, December 25, 2026 - 00:57 UTC</div>
+    <h1 class="newspaper-title">The Link Ledger</h1>
+    <div class="newspaper-date">Friday, December 25, 2026 - 07:17 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -45,6 +47,24 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-radio"></span>
+                <span class="title"><a href="https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis" target="_blank">California encourages Colorado River states to follow its lead</a></span>
+                <span class="feed">NPR Topics: News</span>
+                <span class="time">2026-12-25 05:01</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e766/live/7429c120-ffab-11f1-942a-a1fbc94268d0.jpg" alt="Royal Family to attend traditional Christmas service at Sandringham" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-flag"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss" target="_blank">Royal Family to attend traditional Christmas service at Sandringham</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-25 01:59</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://s.abcnews.com/images/Politics/trump-santa-norad-20261224-ap-jh_1798157010334_hpMain_4x3t_384.jpg" alt="Trump says he&#x27;ll sign chip export control bill that Congress passed unanimously" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -79,24 +99,6 @@
                 <span class="title"><a href="https://www.nbcnews.com/now/video/trump-tells-nbc-news-he-won-t-veto-chip-export-controls-bill-275849797917" target="_blank">Trump tells NBC News he won&#x27;t veto chip export controls bill</a></span>
                 <span class="feed">NBC News Top Stories</span>
                 <span class="time">2026-12-24 18:45</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://e3.365dm.com/26/12/1920x1080/skynews-kyiv-ukraine_7441102.jpg?20261224213431" alt="Putin says ceasefire between Russia and Ukraine &#x27;generally being observed&#x27;" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-satellite"></span>
-                <span class="title"><a href="https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326" target="_blank">Putin says ceasefire between Russia and Ukraine &#x27;generally being observed&#x27;</a></span>
-                <span class="feed">World News - Breaking international news and headlines | Sky News</span>
-                <span class="time">2026-12-24 18:25</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire" target="_blank">Russia and Ukraine accuse each other of violating Christmas ceasefire</a></span>
-                <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-12-24 14:40</span>
             </div>
         </div>
 </div>
@@ -164,6 +166,33 @@
 <h2 class="section-header">Development</h2>
 <div class="stories-container">
 <div class="story">
+            <img src="https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fijh0k135qm097j1mmv9h.png" alt="Cách sử dụng Claude Code và Codex trong cùng một dự án" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-code"></span>
+                <span class="title"><a href="https://dev.to/sebbasstian/cach-su-dung-claude-code-va-codex-trong-cung-mot-du-an-4k28" target="_blank">Cách sử dụng Claude Code và Codex trong cùng một dự án</a></span>
+                <span class="feed">DEV Community</span>
+                <span class="time">2026-12-25 07:11</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-linux"></span>
+                <span class="title"><a href="https://www.phoronix.com/news/SVT-AV2-0.1" target="_blank">SVT-AV2 v0.1 Tagged As First Official Release</a></span>
+                <span class="feed">Phoronix</span>
+                <span class="time">2026-12-25 07:00</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-stack-overflow"></span>
+                <span class="title"><a href="https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/" target="_blank">A Markdown file isn’t a guardrail</a></span>
+                <span class="feed">Stack Overflow Blog</span>
+                <span class="time">2026-12-25 05:40</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqyt1ttaqgady4nrr8ijj.png" alt="Show an overlay on pointerdown and iPhone Safari drops the click. 142 iPhone sessions, 11 presses." class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-code"></span>
@@ -190,33 +219,6 @@
                 <span class="time">2026-12-25 00:00</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://res.infoq.com/news/2026/12/openfrognano-4b-coding-agent/en/headerimage/openfrognano-4b-1798142675192.jpeg" alt="OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-info-circle"></span>
-                <span class="title"><a href="https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio</a></span>
-                <span class="feed">InfoQ</span>
-                <span class="time">2026-12-24 21:00</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-code"></span>
-                <span class="title"><a href="https://dev.to/isaac_golan/model-verdict-by-isaac-golan-your-dax-is-lying-when-filter-context-hides-rows-3b17" target="_blank">Model Verdict by Isaac Golan: Your DAX Is Lying When Filter Context Hides Rows</a></span>
-                <span class="feed">DEV Community</span>
-                <span class="time">2026-12-24 20:54</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/news/Rust-1.101" target="_blank">Rust 1.101 Released With Per-Function Configurable Optimizations</a></span>
-                <span class="feed">Phoronix</span>
-                <span class="time">2026-12-24 14:25</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section security-news" id="security">
@@ -236,6 +238,24 @@
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://gizmodo.com/app/uploads/2026/12/OpenAI-Agent-Wedding-1280x853.jpg" alt="OpenAI Shares Images From Its AI Agents’ Big Polyamorous Wedding, Where 71 Couples Got Hitched" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/openai-shares-images-from-its-ai-agents-big-polyamorous-wedding-where-71-couples-got-hitched-2000856680" target="_blank">OpenAI Shares Images From Its AI Agents’ Big Polyamorous Wedding, Where 71 Couples Got Hitched</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2026-12-25 06:46</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/1_Voyager_artist_concept.jpg?fit=2000%2C1125&amp;quality=89&amp;ssl=1" alt="Voyager 1, a light day from Earth, begins sending science data again" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-arrow-right"></span>
+                <span class="title"><a href="https://boingboing.net/2026/12/24/voyager-1-a-light-day-from-earth-begins-sending-science-data-again.html" target="_blank">Voyager 1, a light day from Earth, begins sending science data again</a></span>
+                <span class="feed">Boing Boing</span>
+                <span class="time">2026-12-25 02:01</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://gizmodo.com/app/uploads/2026/12/kathy-hochul-1280x854.jpg" alt="Hochul Signs One of Nation’s Most Stringent Data Center Regulations Into Law" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -270,15 +290,6 @@
                 <span class="title"><a href="https://gizmodo.com/the-characters-who-helped-us-survive-2026-2000855290" target="_blank">The Characters Who Helped Us Survive 2026</a></span>
                 <span class="feed">Gizmodo</span>
                 <span class="time">2026-12-24 14:00</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://kotaku.com/app/uploads/2026/12/pazuzu-1280x720.jpg" alt="Pazuzu, King Of The Wind Demons’ Head Found In Luggage, So It’s Definitely The End Times" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://kotaku.com/ancient-wind-demon-head-pazuzu-found-in-luggage-end-times-2001013091" target="_blank">Pazuzu, King Of The Wind Demons’ Head Found In Luggage, So It’s Definitely The End Times</a></span>
-                <span class="feed">Kotaku</span>
-                <span class="time">2026-12-24 00:58</span>
             </div>
         </div>
 </div>
@@ -318,8 +329,8 @@
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 27 | Last 24h: 40 | Total Sources: 41 | With Images: 279 |
-        Last Updated: 00:57 UTC
+        Displayed: 28 | Last 24h: 40 | Total Sources: 41 | With Images: 278 |
+        Last Updated: 07:17 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
