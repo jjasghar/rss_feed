@@ -1,43 +1,35 @@
-<!-- Processing 54 RSS feeds at 2026-12-26 06:51:12 UTC -->
+<!-- Processing 54 RSS feeds at 2026-12-26 13:51:56 UTC -->
 <!-- Processing: XKCD -->
-<!-- Processing: Penny Arcade -->
-<!-- Processing: Garfield -->
-<!-- Processing: Dilbert -->
+<!-- Processing: Poorly Drawn Lines -->
+<!-- Processing: Girl Genius -->
 <!-- Processing: Dinosaur Comics -->
-<!-- Processing: CNN Top Stories -->
 <!-- Processing: CNN Breaking News -->
 <!-- Processing: BBC World News -->
+<!-- Processing: BBC Breaking News -->
 <!-- Processing: Al Jazeera Breaking News -->
 <!-- Processing: NPR News -->
-<!-- Processing: Reuters Top News -->
 <!-- Processing: Reuters World News -->
-<!-- Processing: NBC News Breaking -->
+<!-- Processing: Associated Press Breaking -->
 <!-- Processing: Sky News World -->
+<!-- Processing: TechCrunch -->
 <!-- Processing: The Verge -->
 <!-- Processing: Ars Technica -->
-<!-- Processing: O'Reilly Radar -->
-<!-- Processing: WIRED -->
-<!-- Processing: Slashdot -->
-<!-- Processing: Lobsters Python -->
 <!-- Processing: Hacker News -->
-<!-- Processing: Dev.to -->
-<!-- Processing: StackOverflow Blog -->
+<!-- Processing: Phoronix Linux News -->
+<!-- Processing: It's FOSS -->
 <!-- Processing: DistroWatch -->
-<!-- Processing: Red Hat Blog -->
+<!-- Processing: Linux.com -->
 <!-- Processing: Ubuntu Blog -->
 <!-- Processing: GitLab Blog -->
 <!-- Processing: InfoQ -->
-<!-- Processing: DZone -->
 <!-- Processing: Martin Fowler -->
+<!-- Processing: Coding Horror -->
 <!-- Processing: Lifehacker -->
 <!-- Processing: Gizmodo -->
-<!-- Processing: Kotaku -->
-<!-- Processing: Krebs on Security -->
-<!-- Processing: Schneier on Security -->
-<!-- Generated 12 new posts out of 35 feeds processed -->
+<!-- Generated 13 new posts out of 27 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">The Info Gazette</h1>
-    <div class="newspaper-date">Saturday, December 26, 2026 - 06:51 UTC</div>
+    <h1 class="newspaper-title">Feed & Fortune</h1>
+    <div class="newspaper-date">Saturday, December 26, 2026 - 13:52 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -54,57 +46,57 @@
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
 <div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbdd/live/3ea6cdd0-90b7-11f1-b8ee-9b3c26ad07bb.jpg" alt="Police investigating double murderer Simon Levy over new sexual assault reports" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-flag"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss" target="_blank">Police investigating double murderer Simon Levy over new sexual assault reports</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-26 13:35</span>
+            </div>
+        </div>
+<div class="story">
             
             <div class="story-content">
                 <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss" target="_blank">War and inflation define uncertain future prospects for Iranians</a></span>
+                <span class="title"><a href="https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss" target="_blank">Israeli attacks on Gaza kill at least four Palestinians, wound girl</a></span>
                 <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-12-26 06:26</span>
+                <span class="time">2026-12-26 13:13</span>
             </div>
         </div>
 <div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg" alt="Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg" alt="Russia resumes strikes across Ukraine after ceasefire ends" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-earth-americas"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss" target="_blank">Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor</a></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss" target="_blank">Russia resumes strikes across Ukraine after ceasefire ends</a></span>
                 <span class="feed">BBC News</span>
-                <span class="time">2026-12-26 04:59</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://e3.365dm.com/26/12/1920x1080/skynews-ecuador-landslides_7441463.jpg?20261226051912" alt="Ecuador landslides triggered by heavy rain leave 17 dead" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-satellite"></span>
-                <span class="title"><a href="https://news.sky.com/story/ecuador-landslides-triggered-by-heavy-rain-leave-17-dead-13627434" target="_blank">Ecuador landslides triggered by heavy rain leave 17 dead</a></span>
-                <span class="feed">World News - Breaking international news and headlines | Sky News</span>
-                <span class="time">2026-12-26 04:55</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798241803634_nn_sb_christmas_day_flooding_261225_S3_1920x1080-24nstu.jpg" alt="Severe flooding hits Northeast and South Georgia" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-broadcast-tower"></span>
-                <span class="title"><a href="https://www.nbcnews.com/nightly-news/video/severe-flooding-hits-northeast-and-south-georgia-275897925942" target="_blank">Severe flooding hits Northeast and South Georgia</a></span>
-                <span class="feed">NBC News Top Stories</span>
-                <span class="time">2026-12-25 23:36</span>
+                <span class="time">2026-12-26 13:05</span>
             </div>
         </div>
 <div class="story">
             
             <div class="story-content">
                 <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence" target="_blank">Faith leaders warn AI personhood would harm society</a></span>
+                <span class="title"><a href="https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit" target="_blank">Perspective: Another year, another chat with the man in the big red suit</a></span>
                 <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-12-25 22:23</span>
+                <span class="time">2026-12-26 13:00</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://e3.365dm.com/26/11/1920x1080/skynews-ebola-congo_7397090.jpg?20261104162933" alt="More than 7,000 dead in DR Congo Ebola outbreak, government data shows" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-satellite"></span>
+                <span class="title"><a href="https://news.sky.com/story/more-than-7000-dead-in-dr-congo-ebola-outbreak-government-data-shows-13627472" target="_blank">More than 7,000 dead in DR Congo Ebola outbreak, government data shows</a></span>
+                <span class="feed">World News - Breaking international news and headlines | Sky News</span>
+                <span class="time">2026-12-26 10:42</span>
             </div>
         </div>
 <div class="story">
             
             <div class="story-content">
                 <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss" target="_blank">Ukrainians fear renewed attacks as Christmas ceasefire ends</a></span>
+                <span class="title"><a href="https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss" target="_blank">War and inflation define uncertain future prospects for Iranians</a></span>
                 <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-12-25 20:18</span>
+                <span class="time">2026-12-26 06:26</span>
             </div>
         </div>
 </div>
@@ -116,27 +108,18 @@
             
             <div class="story-content">
                 <span class="fa fa-fw fa-laptop"></span>
-                <span class="title"><a href="https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni" target="_blank">I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good</a></span>
+                <span class="title"><a href="https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit" target="_blank">One company says Congress just gave it a green light for deep-sea mining</a></span>
                 <span class="feed">The Verge</span>
-                <span class="time">2026-12-25 13:00</span>
+                <span class="time">2026-12-26 13:00</span>
             </div>
         </div>
 <div class="story">
-            <img src="https://media.wired.com/photos/6b21c8a015c134591680d428/master/pass/02-display.jpg" alt="4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            
             <div class="story-content">
-                <span class="fa fa-fw fa-bolt"></span>
-                <span class="title"><a href="https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/" target="_blank">4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro</a></span>
-                <span class="feed">WIRED</span>
-                <span class="time">2026-12-25 12:00</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-500x500.jpg" alt="My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-cog"></span>
-                <span class="title"><a href="https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/" target="_blank">My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to</a></span>
-                <span class="feed">Ars Technica</span>
-                <span class="time">2026-12-25 11:00</span>
+                <span class="fa fa-fw fa-microchip"></span>
+                <span class="title"><a href="https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/" target="_blank">A look back at the European unicorns of 2026</a></span>
+                <span class="feed">TechCrunch</span>
+                <span class="time">2026-12-25 23:45</span>
             </div>
         </div>
 <div class="story">
@@ -166,11 +149,56 @@
                 
             </div>
         </div>
+<div class="story">
+            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="FDA Will Decide Next Year Whether To Approve the First Psychedelic Medicine" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-comments"></span>
+                <span class="title"><a href="https://science.slashdot.org/story/26/12/24/016256/fda-will-decide-next-year-whether-to-approve-the-first-psychedelic-medicine?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">FDA Will Decide Next Year Whether To Approve the First Psychedelic Medicine</a></span>
+                <span class="feed">Slashdot</span>
+                
+            </div>
+        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">Development</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-linux"></span>
+                <span class="title"><a href="https://www.phoronix.com/news/Linux-7.5-Crypto" target="_blank">Linux 7.5 Crypto Improvements For Modern Intel &amp; AMD CPUs</a></span>
+                <span class="feed">Phoronix</span>
+                <span class="time">2026-12-26 13:16</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-ubuntu"></span>
+                <span class="title"><a href="https://feed.itsfoss.com/link/24361/17577156/discontinued-open-source-projects-26" target="_blank">8 Open Source Projects That Were Discontinued in 2026</a></span>
+                <span class="feed">It's FOSS</span>
+                <span class="time">2026-12-26 13:00</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-y"></span>
+                <span class="title"><a href="https://github.com/MaxGramser/homeassistant_espscreen" target="_blank">Show HN: Touch screens for Home Assistant – esphome / lvgl</a></span>
+                <span class="feed">Hacker News</span>
+                <span class="time">2026-12-26 10:26</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://res.infoq.com/news/2026/12/cloudflare-infire-rust-inference/en/headerimage/claude-code-creator-workflow-1798278977502.jpeg" alt="Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-info-circle"></span>
+                <span class="title"><a href="https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization</a></span>
+                <span class="feed">InfoQ</span>
+                <span class="time">2026-12-26 10:00</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -187,42 +215,6 @@
                 <span class="title"><a href="https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes</a></span>
                 <span class="feed">InfoQ</span>
                 <span class="time">2026-12-26 05:09</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/news/Mesa-27.0-Drops-GFXSTREAM" target="_blank">Google&#x27;s GFXSTREAM For Vulkan In VMs Removed For Mesa 27.0 To Focus On Venus</a></span>
-                <span class="feed">Phoronix</span>
-                <span class="time">2026-12-25 20:45</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-y"></span>
-                <span class="title"><a href="https://freenet.org/about/news/freenet-1-0/" target="_blank">Freenet 1.0</a></span>
-                <span class="feed">Hacker News</span>
-                <span class="time">2026-12-25 18:01</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-stack-overflow"></span>
-                <span class="title"><a href="https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/" target="_blank">AI is becoming a second brain at the expense of your first one</a></span>
-                <span class="feed">Stack Overflow Blog</span>
-                <span class="time">2026-12-25 15:00</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-y"></span>
-                <span class="title"><a href="https://grugbrain.dev/" target="_blank">The Grug Brained Developer</a></span>
-                <span class="feed">Hacker News</span>
-                <span class="time">2026-12-25 13:35</span>
             </div>
         </div>
 </div>
@@ -244,6 +236,15 @@
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://gizmodo.com/app/uploads/2026/11/Unionize-AI-Safety-Workers-1280x853.jpg" alt="The People Building AI Fear It Could Kill Us All. Quitting Isn’t Their Only Option" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/the-people-building-ai-fear-it-could-kill-us-all-quitting-isnt-their-only-option-2000844528" target="_blank">The People Building AI Fear It Could Kill Us All. Quitting Isn’t Their Only Option</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2026-12-26 13:00</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://gizmodo.com/app/uploads/2026/12/Anthropic-China-Nuclear-Test-1968-Photo-1280x853.jpg" alt="Did AI Just Help Find a Chinese Nuclear Bomb Test in Apollo 8 Photos From 1968?" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -285,22 +286,13 @@
                 <span class="time">2026-12-25 16:20</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://www.penny-arcade.com/comic/2026/12/25/le-boite-de-bad-times" target="_blank">Le Boite De Bad Times :(</a></span>
-                <span class="feed">Penny Arcade</span>
-                <span class="time">2026-12-25 08:01</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 24 | Last 24h: 30 | Total Sources: 40 | With Images: 278 |
-        Last Updated: 06:51 UTC
+        Displayed: 24 | Last 24h: 29 | Total Sources: 41 | With Images: 276 |
+        Last Updated: 13:52 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
