@@ -1,34 +1,43 @@
-<!-- Processing 54 RSS feeds at 2026-12-26 00:54:04 UTC -->
+<!-- Processing 54 RSS feeds at 2026-12-26 06:51:12 UTC -->
 <!-- Processing: XKCD -->
-<!-- Processing: Saturday Morning Breakfast Cereal -->
+<!-- Processing: Penny Arcade -->
 <!-- Processing: Garfield -->
 <!-- Processing: Dilbert -->
-<!-- Processing: Cyanide & Happiness -->
-<!-- Processing: Questionable Content -->
+<!-- Processing: Dinosaur Comics -->
 <!-- Processing: CNN Top Stories -->
 <!-- Processing: CNN Breaking News -->
-<!-- Processing: CBC News -->
-<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
+<!-- Processing: BBC World News -->
+<!-- Processing: Al Jazeera Breaking News -->
+<!-- Processing: NPR News -->
+<!-- Processing: Reuters Top News -->
 <!-- Processing: Reuters World News -->
-<!-- Processing: Associated Press Breaking -->
 <!-- Processing: NBC News Breaking -->
 <!-- Processing: Sky News World -->
 <!-- Processing: The Verge -->
+<!-- Processing: Ars Technica -->
 <!-- Processing: O'Reilly Radar -->
+<!-- Processing: WIRED -->
+<!-- Processing: Slashdot -->
 <!-- Processing: Lobsters Python -->
-<!-- Processing: Phoronix Linux News -->
-<!-- Processing: It's FOSS -->
-<!-- Processing: OMG! Ubuntu -->
-<!-- Processing: Linux.com -->
+<!-- Processing: Hacker News -->
+<!-- Processing: Dev.to -->
+<!-- Processing: StackOverflow Blog -->
+<!-- Processing: DistroWatch -->
 <!-- Processing: Red Hat Blog -->
 <!-- Processing: Ubuntu Blog -->
-<!-- Processing: GitHub Blog -->
-<!-- Processing: The Pragmatic Engineer -->
+<!-- Processing: GitLab Blog -->
+<!-- Processing: InfoQ -->
+<!-- Processing: DZone -->
+<!-- Processing: Martin Fowler -->
+<!-- Processing: Lifehacker -->
+<!-- Processing: Gizmodo -->
+<!-- Processing: Kotaku -->
+<!-- Processing: Krebs on Security -->
 <!-- Processing: Schneier on Security -->
-<!-- Generated 4 new posts out of 25 feeds processed -->
+<!-- Generated 12 new posts out of 35 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">Feed & Fortune</h1>
-    <div class="newspaper-date">Saturday, December 26, 2026 - 00:54 UTC</div>
+    <h1 class="newspaper-title">The Info Gazette</h1>
+    <div class="newspaper-date">Saturday, December 26, 2026 - 06:51 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -48,54 +57,54 @@
             
             <div class="story-content">
                 <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss" target="_blank">Ukrainians fear renewed attacks as Christmas ceasefire ends</a></span>
+                <span class="title"><a href="https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss" target="_blank">War and inflation define uncertain future prospects for Iranians</a></span>
                 <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-12-25 20:18</span>
+                <span class="time">2026-12-26 06:26</span>
             </div>
         </div>
 <div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e398/live/00d95250-0076-11f2-857b-116d6e26972c.jpg" alt="Technology must never eclipse light of humanity, King says in Christmas broadcast" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-flag"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss" target="_blank">Technology must never eclipse light of humanity, King says in Christmas broadcast</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-25 15:15</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/tm-tdy-cln-travel-gnya2z.jpg" alt="Airlines Play Catch-Up After Christmas Eve Flight Chaos" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-broadcast-tower"></span>
-                <span class="title"><a href="https://www.today.com/video/airlines-play-catch-up-after-christmas-eve-flight-chaos-275885637708" target="_blank">Airlines Play Catch-Up After Christmas Eve Flight Chaos</a></span>
-                <span class="feed">NBC News Top Stories</span>
-                <span class="time">2026-12-25 13:08</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/972d/live/811d0a00-0059-11f2-a018-bd4753dcd909.png" alt="Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg" alt="Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-earth-americas"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss" target="_blank">Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it</a></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss" target="_blank">Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor</a></span>
                 <span class="feed">BBC News</span>
-                <span class="time">2026-12-25 13:03</span>
+                <span class="time">2026-12-26 04:59</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://e3.365dm.com/26/12/1920x1080/skynews-ecuador-landslides_7441463.jpg?20261226051912" alt="Ecuador landslides triggered by heavy rain leave 17 dead" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-satellite"></span>
+                <span class="title"><a href="https://news.sky.com/story/ecuador-landslides-triggered-by-heavy-rain-leave-17-dead-13627434" target="_blank">Ecuador landslides triggered by heavy rain leave 17 dead</a></span>
+                <span class="feed">World News - Breaking international news and headlines | Sky News</span>
+                <span class="time">2026-12-26 04:55</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798241803634_nn_sb_christmas_day_flooding_261225_S3_1920x1080-24nstu.jpg" alt="Severe flooding hits Northeast and South Georgia" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-broadcast-tower"></span>
+                <span class="title"><a href="https://www.nbcnews.com/nightly-news/video/severe-flooding-hits-northeast-and-south-georgia-275897925942" target="_blank">Severe flooding hits Northeast and South Georgia</a></span>
+                <span class="feed">NBC News Top Stories</span>
+                <span class="time">2026-12-25 23:36</span>
             </div>
         </div>
 <div class="story">
             
             <div class="story-content">
                 <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message" target="_blank">Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message</a></span>
+                <span class="title"><a href="https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence" target="_blank">Faith leaders warn AI personhood would harm society</a></span>
                 <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-12-25 12:21</span>
+                <span class="time">2026-12-25 22:23</span>
             </div>
         </div>
 <div class="story">
-            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798201278731_tdy_news_7a_thompson_papal_yearender_261225_S3_1920x1080-os94pv.jpg" alt="Pope Leo XIV&#x27;s 2026: A Look at His Year of Trials and Triumphs" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            
             <div class="story-content">
-                <span class="fa fa-fw fa-broadcast-tower"></span>
-                <span class="title"><a href="https://www.today.com/video/pope-leo-xiv-s-2026-a-look-at-his-year-of-trials-and-triumphs-275884101827" target="_blank">Pope Leo XIV&#x27;s 2026: A Look at His Year of Trials and Triumphs</a></span>
-                <span class="feed">NBC News Top Stories</span>
-                <span class="time">2026-12-25 12:21</span>
+                <span class="fa fa-fw fa-globe"></span>
+                <span class="title"><a href="https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss" target="_blank">Ukrainians fear renewed attacks as Christmas ceasefire ends</a></span>
+                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
+                <span class="time">2026-12-25 20:18</span>
             </div>
         </div>
 </div>
@@ -113,12 +122,30 @@
             </div>
         </div>
 <div class="story">
+            <img src="https://media.wired.com/photos/6b21c8a015c134591680d428/master/pass/02-display.jpg" alt="4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-bolt"></span>
+                <span class="title"><a href="https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/" target="_blank">4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro</a></span>
+                <span class="feed">WIRED</span>
+                <span class="time">2026-12-25 12:00</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-500x500.jpg" alt="My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-cog"></span>
                 <span class="title"><a href="https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/" target="_blank">My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to</a></span>
                 <span class="feed">Ars Technica</span>
                 <span class="time">2026-12-25 11:00</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Anthropic Pledges to Slow Frontier AI Development. But Is It Meaningless?" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-comments"></span>
+                <span class="title"><a href="https://slashdot.org/story/26/12/24/0117208/anthropic-pledges-to-slow-frontier-ai-development-but-is-it-meaningless?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Anthropic Pledges to Slow Frontier AI Development. But Is It Meaningless?</a></span>
+                <span class="feed">Slashdot</span>
+                
             </div>
         </div>
 <div class="story">
@@ -139,29 +166,29 @@
                 
             </div>
         </div>
-<div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="FDA Will Decide Next Year Whether To Approve the First Psychedelic Medicine" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://science.slashdot.org/story/26/12/24/016256/fda-will-decide-next-year-whether-to-approve-the-first-psychedelic-medicine?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">FDA Will Decide Next Year Whether To Approve the First Psychedelic Medicine</a></span>
-                <span class="feed">Slashdot</span>
-                
-            </div>
-        </div>
-<div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Chinese Satellite Weapon Test Marks &#x27;Sputnik Moment&#x27; In New Space Race" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://tech.slashdot.org/story/26/12/23/0459205/chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Chinese Satellite Weapon Test Marks &#x27;Sputnik Moment&#x27; In New Space Race</a></span>
-                <span class="feed">Slashdot</span>
-                
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">Development</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-code"></span>
+                <span class="title"><a href="https://dev.to/kartalioai/one-url-two-ttls-why-one-cdn-edge-hits-while-another-misses-44jb" target="_blank">One URL, Two TTLs: Why One CDN Edge Hits While Another Misses</a></span>
+                <span class="feed">DEV Community</span>
+                <span class="time">2026-12-26 06:47</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://res.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/en/headerimage/generatedHeaderImage-1797174792261.jpg" alt="AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-info-circle"></span>
+                <span class="title"><a href="https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes</a></span>
+                <span class="feed">InfoQ</span>
+                <span class="time">2026-12-26 05:09</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -183,37 +210,19 @@
 <div class="story">
             
             <div class="story-content">
-                <span class="fa fa-fw fa-y"></span>
-                <span class="title"><a href="https://grugbrain.dev/" target="_blank">The Grug Brained Developer</a></span>
-                <span class="feed">Hacker News</span>
-                <span class="time">2026-12-25 13:35</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://res.infoq.com/presentations/prioritizing-technical-debt-business-case/en/mediumimage/medium-1795610109924.jpeg" alt="Presentation: All Tech Debt is NOT Created Equal" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-info-circle"></span>
-                <span class="title"><a href="https://www.infoq.com/presentations/prioritizing-technical-debt-business-case/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">Presentation: All Tech Debt is NOT Created Equal</a></span>
-                <span class="feed">InfoQ</span>
-                <span class="time">2026-12-25 11:00</span>
+                <span class="fa fa-fw fa-stack-overflow"></span>
+                <span class="title"><a href="https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/" target="_blank">AI is becoming a second brain at the expense of your first one</a></span>
+                <span class="feed">Stack Overflow Blog</span>
+                <span class="time">2026-12-25 15:00</span>
             </div>
         </div>
 <div class="story">
             
             <div class="story-content">
-                <span class="fa fa-fw fa-ubuntu"></span>
-                <span class="title"><a href="https://feed.itsfoss.com/link/24361/17576791/linux-open-source-stories-2026" target="_blank">From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026</a></span>
-                <span class="feed">It's FOSS</span>
-                <span class="time">2026-12-25 09:12</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fijh0k135qm097j1mmv9h.png" alt="Cách sử dụng Claude Code và Codex trong cùng một dự án" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-code"></span>
-                <span class="title"><a href="https://dev.to/sebbasstian/cach-su-dung-claude-code-va-codex-trong-cung-mot-du-an-4k28" target="_blank">Cách sử dụng Claude Code và Codex trong cùng một dự án</a></span>
-                <span class="feed">DEV Community</span>
-                <span class="time">2026-12-25 07:11</span>
+                <span class="fa fa-fw fa-y"></span>
+                <span class="title"><a href="https://grugbrain.dev/" target="_blank">The Grug Brained Developer</a></span>
+                <span class="feed">Hacker News</span>
+                <span class="time">2026-12-25 13:35</span>
             </div>
         </div>
 </div>
@@ -236,30 +245,30 @@
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
 <div class="story">
+            <img src="https://gizmodo.com/app/uploads/2026/12/Anthropic-China-Nuclear-Test-1968-Photo-1280x853.jpg" alt="Did AI Just Help Find a Chinese Nuclear Bomb Test in Apollo 8 Photos From 1968?" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968-2000856729" target="_blank">Did AI Just Help Find a Chinese Nuclear Bomb Test in Apollo 8 Photos From 1968?</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2026-12-26 03:29</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://kotaku.com/app/uploads/2026/12/werwulfdafoe-1280x787.jpg" alt="Robert Eggers’ Werwulf Is An Engaging, Uncompromising Contest Between Grotesqueries" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://kotaku.com/robert-eggers-werwulf-is-an-engaging-uncompromising-contest-between-grotesqueries-2001013492" target="_blank">Robert Eggers’ Werwulf Is An Engaging, Uncompromising Contest Between Grotesqueries</a></span>
+                <span class="feed">Kotaku</span>
+                <span class="time">2026-12-25 21:17</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://gizmodo.com/app/uploads/2026/12/pope-christmas-ai-1280x854.jpg" alt="‘Wake Up, O Man’: Pope and King’s Christmas Messages Both Fret About AI" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-computer"></span>
                 <span class="title"><a href="https://gizmodo.com/pope-christmas-ai-2000856705" target="_blank">‘Wake Up, O Man’: Pope and King’s Christmas Messages Both Fret About AI</a></span>
                 <span class="feed">Gizmodo</span>
                 <span class="time">2026-12-25 17:36</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://gizmodo.com/app/uploads/2026/12/OpenAI-Agent-Wedding-1280x853.jpg" alt="OpenAI Shares Images From Its AI Agents’ Big Polyamorous Wedding, Where 71 Couples Got Hitched" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-computer"></span>
-                <span class="title"><a href="https://gizmodo.com/openai-shares-images-from-its-ai-agents-big-polyamorous-wedding-where-71-couples-got-hitched-2000856680" target="_blank">OpenAI Shares Images From Its AI Agents’ Big Polyamorous Wedding, Where 71 Couples Got Hitched</a></span>
-                <span class="feed">Gizmodo</span>
-                <span class="time">2026-12-25 06:46</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/1_Voyager_artist_concept.jpg?fit=2000%2C1125&amp;quality=89&amp;ssl=1" alt="Voyager 1, a light day from Earth, begins sending science data again" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-arrow-right"></span>
-                <span class="title"><a href="https://boingboing.net/2026/12/24/voyager-1-a-light-day-from-earth-begins-sending-science-data-again.html" target="_blank">Voyager 1, a light day from Earth, begins sending science data again</a></span>
-                <span class="feed">Boing Boing</span>
-                <span class="time">2026-12-25 02:01</span>
             </div>
         </div>
 </div>
@@ -285,22 +294,13 @@
                 <span class="time">2026-12-25 08:01</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://imgs.xkcd.com/comics/triple_slit_experiment.png" alt="Triple Slit Experiment" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-laugh"></span>
-                <span class="title"><a href="https://xkcd.com/3342/" target="_blank">Triple Slit Experiment</a></span>
-                <span class="feed">xkcd.com</span>
-                <span class="time">2026-12-25 05:00</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 25 | Last 24h: 25 | Total Sources: 41 | With Images: 276 |
-        Last Updated: 00:54 UTC
+        Displayed: 24 | Last 24h: 30 | Total Sources: 40 | With Images: 278 |
+        Last Updated: 06:51 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
