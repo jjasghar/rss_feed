@@ -1,39 +1,38 @@
-<!-- Processing 54 RSS feeds at 2026-12-26 18:30:44 UTC -->
-<!-- Processing: Penny Arcade -->
+<!-- Processing 54 RSS feeds at 2026-12-26 22:31:02 UTC -->
+<!-- Processing: XKCD -->
+<!-- Processing: Saturday Morning Breakfast Cereal -->
 <!-- Processing: Garfield -->
-<!-- Processing: Questionable Content -->
-<!-- Processing: CNN Breaking News -->
+<!-- Processing: Dinosaur Comics -->
 <!-- Processing: BBC World News -->
 <!-- Processing: BBC Breaking News -->
 <!-- Processing: NPR News -->
 <!-- Processing: CBC News -->
 <!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
+<!-- Processing: Reuters Top News -->
 <!-- Processing: Associated Press Breaking -->
 <!-- Processing: ABC News Breaking -->
-<!-- Processing: Guardian World News -->
-<!-- Processing: Sky News World -->
+<!-- Processing: TechCrunch -->
 <!-- Processing: The Verge -->
+<!-- Processing: Ars Technica -->
 <!-- Processing: WIRED -->
-<!-- Processing: Slashdot -->
 <!-- Processing: Lobsters Python -->
-<!-- Processing: Hacker News -->
 <!-- Processing: Dev.to -->
-<!-- Processing: StackOverflow Blog -->
-<!-- Processing: Phoronix Linux News -->
 <!-- Processing: It's FOSS -->
-<!-- Processing: OMG! Ubuntu -->
 <!-- Processing: DistroWatch -->
 <!-- Processing: Linux.com -->
+<!-- Processing: Red Hat Blog -->
+<!-- Processing: Ubuntu Blog -->
 <!-- Processing: GitHub Blog -->
-<!-- Processing: Martin Fowler -->
-<!-- Processing: The Pragmatic Engineer -->
+<!-- Processing: DZone -->
+<!-- Processing: Coding Horror -->
+<!-- Processing: Lifehacker -->
 <!-- Processing: Gizmodo -->
-<!-- Processing: Kotaku -->
-<!-- Processing: Boing Boing -->
-<!-- Generated 12 new posts out of 30 feeds processed -->
+<!-- Processing: Krebs on Security -->
+<!-- Processing: Schneier on Security -->
+<!-- Generated 5 new posts out of 29 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">Info Ink Daily</h1>
-    <div class="newspaper-date">Saturday, December 26, 2026 - 18:30 UTC</div>
+    <h1 class="newspaper-title">Morning Brew News</h1>
+    <div class="newspaper-date">Saturday, December 26, 2026 - 22:31 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -49,6 +48,15 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://s.abcnews.com/images/US/guantanamo_aerial_gty_cw_20261225_1798248907632_hpMain_4x3t_384.jpg" alt="US Navy warship spotted near Cuba" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-tv"></span>
+                <span class="title"><a href="https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986" target="_blank">US Navy warship spotted near Cuba</a></span>
+                <span class="feed">ABC News: Top Stories</span>
+                <span class="time">2026-12-26 19:27</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://s.abcnews.com/images/US/guantanamo_aerial_gty_cw_20261225_1798248907632_hpMain_4x3t_384.jpg" alt="US Navy warship spotted near Cuba amid mounting tensions" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -94,20 +102,20 @@
                 <span class="time">2026-12-26 13:13</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg" alt="Zelensky warns of potential &#x27;massive&#x27; Russian strikes ahead of next ceasefire" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-earth-americas"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss" target="_blank">Zelensky warns of potential &#x27;massive&#x27; Russian strikes ahead of next ceasefire</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-26 13:05</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">Technology</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-microchip"></span>
+                <span class="title"><a href="https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/" target="_blank">North Korean crypto hacks are reportedly powered by AI and social engineering</a></span>
+                <span class="feed">TechCrunch</span>
+                <span class="time">2026-12-26 21:30</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -153,20 +161,29 @@
                 
             </div>
         </div>
-<div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Scientists Make Recyclable Plastic From CO2 In Double Advance" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://science.slashdot.org/story/26/12/22/004239/scientists-make-recyclable-plastic-from-co2-in-double-advance?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Scientists Make Recyclable Plastic From CO2 In Double Advance</a></span>
-                <span class="feed">Slashdot</span>
-                
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">Development</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-code"></span>
+                <span class="title"><a href="https://dev.to/emilio_andere/how-to-measure-llm-inference-performance-per-dollar-with-code-462" target="_blank">How to measure LLM inference performance per dollar, with code</a></span>
+                <span class="feed">DEV Community</span>
+                <span class="time">2026-12-26 22:29</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-staff-snake"></span>
+                <span class="title"><a href="https://www.makeartwithpython.com/blog/building-a-skateboard-that-talks-trash/" target="_blank">Building A Skateboard That Talks Trash When You Don’t Land Your Tricks</a></span>
+                <span class="feed">Lobsters: python - Python programming</span>
+                <span class="time">2026-12-26 18:56</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -203,43 +220,20 @@
                 <span class="time">2026-12-26 13:16</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-ubuntu"></span>
-                <span class="title"><a href="https://feed.itsfoss.com/link/24361/17577156/discontinued-open-source-projects-26" target="_blank">8 Open Source Projects That Were Discontinued in 2026</a></span>
-                <span class="feed">It's FOSS</span>
-                <span class="time">2026-12-26 13:00</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-y"></span>
-                <span class="title"><a href="https://github.com/MaxGramser/homeassistant_espscreen" target="_blank">Show HN: Touch screens for Home Assistant – esphome / lvgl</a></span>
-                <span class="feed">Hacker News</span>
-                <span class="time">2026-12-26 10:26</span>
-            </div>
-        </div>
-</div>
-</div>
-<div class="news-section security-news" id="security">
-<h2 class="section-header">Security</h2>
-<div class="stories-container">
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-lock"></span>
-                <span class="title"><a href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html" target="_blank">Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California</a></span>
-                <span class="feed">Schneier on Security</span>
-                <span class="time">2026-12-25 22:01</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://gizmodo.com/app/uploads/2026/11/crypto-hack-1280x853.jpg" alt="This North Korean Face-Stealing Hack Was a Masterpiece of Evil" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/this-north-korean-face-stealing-hack-was-a-masterpiece-of-evil-2000856779" target="_blank">This North Korean Face-Stealing Hack Was a Masterpiece of Evil</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2026-12-26 19:11</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://gizmodo.com/app/uploads/2026/12/oswald-disney-hed-1280x853.jpg" alt="The ‘Oswald the Lucky Rabbit’ Special Hops to Disney+ in February" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -276,22 +270,13 @@
                 <span class="time">2026-12-26 03:29</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://kotaku.com/app/uploads/2026/12/werwulfdafoe-1280x787.jpg" alt="Robert Eggers’ Werwulf Is An Engaging, Uncompromising Contest Between Grotesqueries" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://kotaku.com/robert-eggers-werwulf-is-an-engaging-uncompromising-contest-between-grotesqueries-2001013492" target="_blank">Robert Eggers’ Werwulf Is An Engaging, Uncompromising Contest Between Grotesqueries</a></span>
-                <span class="feed">Kotaku</span>
-                <span class="time">2026-12-25 21:17</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 24 | Last 24h: 35 | Total Sources: 40 | With Images: 278 |
-        Last Updated: 18:30 UTC
+        Displayed: 23 | Last 24h: 35 | Total Sources: 40 | With Images: 279 |
+        Last Updated: 22:31 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
