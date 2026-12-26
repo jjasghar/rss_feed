@@ -1,37 +1,34 @@
-<!-- Processing 54 RSS feeds at 2026-12-25 20:58:33 UTC -->
+<!-- Processing 54 RSS feeds at 2026-12-26 00:54:04 UTC -->
 <!-- Processing: XKCD -->
 <!-- Processing: Saturday Morning Breakfast Cereal -->
-<!-- Processing: Penny Arcade -->
-<!-- Processing: Poorly Drawn Lines -->
 <!-- Processing: Garfield -->
 <!-- Processing: Dilbert -->
-<!-- Processing: Dinosaur Comics -->
+<!-- Processing: Cyanide & Happiness -->
+<!-- Processing: Questionable Content -->
 <!-- Processing: CNN Top Stories -->
 <!-- Processing: CNN Breaking News -->
-<!-- Processing: BBC World News -->
-<!-- Processing: BBC Breaking News -->
-<!-- Processing: Al Jazeera Breaking News -->
 <!-- Processing: CBC News -->
 <!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
 <!-- Processing: Reuters World News -->
 <!-- Processing: Associated Press Breaking -->
 <!-- Processing: NBC News Breaking -->
-<!-- Processing: Guardian World News -->
-<!-- Processing: Ars Technica -->
+<!-- Processing: Sky News World -->
+<!-- Processing: The Verge -->
 <!-- Processing: O'Reilly Radar -->
 <!-- Processing: Lobsters Python -->
-<!-- Processing: Hacker News -->
-<!-- Processing: DistroWatch -->
-<!-- Processing: DZone -->
-<!-- Processing: Martin Fowler -->
-<!-- Processing: Lifehacker -->
-<!-- Processing: Gizmodo -->
-<!-- Processing: Krebs on Security -->
+<!-- Processing: Phoronix Linux News -->
+<!-- Processing: It's FOSS -->
+<!-- Processing: OMG! Ubuntu -->
+<!-- Processing: Linux.com -->
+<!-- Processing: Red Hat Blog -->
+<!-- Processing: Ubuntu Blog -->
+<!-- Processing: GitHub Blog -->
+<!-- Processing: The Pragmatic Engineer -->
 <!-- Processing: Schneier on Security -->
-<!-- Generated 6 new posts out of 28 feeds processed -->
+<!-- Generated 4 new posts out of 25 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">The News Nest</h1>
-    <div class="newspaper-date">Friday, December 25, 2026 - 20:58 UTC</div>
+    <h1 class="newspaper-title">Feed & Fortune</h1>
+    <div class="newspaper-date">Saturday, December 26, 2026 - 00:54 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -125,15 +122,6 @@
             </div>
         </div>
 <div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-microchip"></span>
-                <span class="title"><a href="https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/" target="_blank">In defense of OpenAI’s anti-capitalist poet AI agents</a></span>
-                <span class="feed">TechCrunch</span>
-                <span class="time">2026-12-24 22:32</span>
-            </div>
-        </div>
-<div class="story">
             <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Scientists Make Recyclable Plastic From CO2 In Double Advance" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-comments"></span>
@@ -160,11 +148,29 @@
                 
             </div>
         </div>
+<div class="story">
+            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Chinese Satellite Weapon Test Marks &#x27;Sputnik Moment&#x27; In New Space Race" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-comments"></span>
+                <span class="title"><a href="https://tech.slashdot.org/story/26/12/23/0459205/chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Chinese Satellite Weapon Test Marks &#x27;Sputnik Moment&#x27; In New Space Race</a></span>
+                <span class="feed">Slashdot</span>
+                
+            </div>
+        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">Development</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-linux"></span>
+                <span class="title"><a href="https://www.phoronix.com/news/Mesa-27.0-Drops-GFXSTREAM" target="_blank">Google&#x27;s GFXSTREAM For Vulkan In VMs Removed For Mesa 27.0 To Focus On Venus</a></span>
+                <span class="feed">Phoronix</span>
+                <span class="time">2026-12-25 20:45</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -193,6 +199,15 @@
             </div>
         </div>
 <div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-ubuntu"></span>
+                <span class="title"><a href="https://feed.itsfoss.com/link/24361/17576791/linux-open-source-stories-2026" target="_blank">From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026</a></span>
+                <span class="feed">It's FOSS</span>
+                <span class="time">2026-12-25 09:12</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fijh0k135qm097j1mmv9h.png" alt="Cách sử dụng Claude Code và Codex trong cùng một dự án" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-code"></span>
@@ -201,22 +216,18 @@
                 <span class="time">2026-12-25 07:11</span>
             </div>
         </div>
+</div>
+</div>
+<div class="news-section security-news" id="security">
+<h2 class="section-header">Security</h2>
+<div class="stories-container">
 <div class="story">
             
             <div class="story-content">
-                <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/news/SVT-AV2-0.1" target="_blank">SVT-AV2 v0.1 Tagged As First Official Release</a></span>
-                <span class="feed">Phoronix</span>
-                <span class="time">2026-12-25 07:00</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-stack-overflow"></span>
-                <span class="title"><a href="https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/" target="_blank">A Markdown file isn’t a guardrail</a></span>
-                <span class="feed">Stack Overflow Blog</span>
-                <span class="time">2026-12-25 05:40</span>
+                <span class="fa fa-fw fa-lock"></span>
+                <span class="title"><a href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html" target="_blank">Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California</a></span>
+                <span class="feed">Schneier on Security</span>
+                <span class="time">2026-12-25 22:01</span>
             </div>
         </div>
 </div>
@@ -251,24 +262,6 @@
                 <span class="time">2026-12-25 02:01</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://gizmodo.com/app/uploads/2026/12/kathy-hochul-1280x854.jpg" alt="Hochul Signs One of Nation’s Most Stringent Data Center Regulations Into Law" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-computer"></span>
-                <span class="title"><a href="https://gizmodo.com/hochul-signs-one-of-nations-most-stringent-data-center-regulations-into-law-2000856660" target="_blank">Hochul Signs One of Nation’s Most Stringent Data Center Regulations Into Law</a></span>
-                <span class="feed">Gizmodo</span>
-                <span class="time">2026-12-24 22:20</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/Inkleaf.jpg?fit=914%2C644&amp;quality=89&amp;ssl=1" alt="Might a two-page e-reader be the one for you?" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-arrow-right"></span>
-                <span class="title"><a href="https://boingboing.net/2026/12/24/might-a-two-page-e-reader-be-the-one-for-you.html" target="_blank">Might a two-page e-reader be the one for you?</a></span>
-                <span class="feed">Boing Boing</span>
-                <span class="time">2026-12-24 22:00</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
@@ -301,22 +294,13 @@
                 <span class="time">2026-12-25 05:00</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://www.questionablecontent.net/comics/5990.png" alt="DIRECTEMBER: a terminal case of you-know-whats disease" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-music"></span>
-                <span class="title"><a href="https://questionablecontent.net/view.php?comic=5990" target="_blank">DIRECTEMBER: a terminal case of you-know-whats disease</a></span>
-                <span class="feed">QC RSS v2</span>
-                <span class="time">2026-12-24 23:39</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 27 | Last 24h: 33 | Total Sources: 41 | With Images: 278 |
-        Last Updated: 20:58 UTC
+        Displayed: 25 | Last 24h: 25 | Total Sources: 41 | With Images: 276 |
+        Last Updated: 00:54 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
