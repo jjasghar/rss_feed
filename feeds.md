@@ -1,35 +1,39 @@
-<!-- Processing 54 RSS feeds at 2026-12-26 13:51:56 UTC -->
-<!-- Processing: XKCD -->
-<!-- Processing: Poorly Drawn Lines -->
-<!-- Processing: Girl Genius -->
-<!-- Processing: Dinosaur Comics -->
+<!-- Processing 54 RSS feeds at 2026-12-26 18:30:44 UTC -->
+<!-- Processing: Penny Arcade -->
+<!-- Processing: Garfield -->
+<!-- Processing: Questionable Content -->
 <!-- Processing: CNN Breaking News -->
 <!-- Processing: BBC World News -->
 <!-- Processing: BBC Breaking News -->
-<!-- Processing: Al Jazeera Breaking News -->
 <!-- Processing: NPR News -->
-<!-- Processing: Reuters World News -->
+<!-- Processing: CBC News -->
+<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
 <!-- Processing: Associated Press Breaking -->
+<!-- Processing: ABC News Breaking -->
+<!-- Processing: Guardian World News -->
 <!-- Processing: Sky News World -->
-<!-- Processing: TechCrunch -->
 <!-- Processing: The Verge -->
-<!-- Processing: Ars Technica -->
+<!-- Processing: WIRED -->
+<!-- Processing: Slashdot -->
+<!-- Processing: Lobsters Python -->
 <!-- Processing: Hacker News -->
+<!-- Processing: Dev.to -->
+<!-- Processing: StackOverflow Blog -->
 <!-- Processing: Phoronix Linux News -->
 <!-- Processing: It's FOSS -->
+<!-- Processing: OMG! Ubuntu -->
 <!-- Processing: DistroWatch -->
 <!-- Processing: Linux.com -->
-<!-- Processing: Ubuntu Blog -->
-<!-- Processing: GitLab Blog -->
-<!-- Processing: InfoQ -->
+<!-- Processing: GitHub Blog -->
 <!-- Processing: Martin Fowler -->
-<!-- Processing: Coding Horror -->
-<!-- Processing: Lifehacker -->
+<!-- Processing: The Pragmatic Engineer -->
 <!-- Processing: Gizmodo -->
-<!-- Generated 13 new posts out of 27 feeds processed -->
+<!-- Processing: Kotaku -->
+<!-- Processing: Boing Boing -->
+<!-- Generated 12 new posts out of 30 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">Feed & Fortune</h1>
-    <div class="newspaper-date">Saturday, December 26, 2026 - 13:52 UTC</div>
+    <h1 class="newspaper-title">Info Ink Daily</h1>
+    <div class="newspaper-date">Saturday, December 26, 2026 - 18:30 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -45,6 +49,33 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://s.abcnews.com/images/US/guantanamo_aerial_gty_cw_20261225_1798248907632_hpMain_4x3t_384.jpg" alt="US Navy warship spotted near Cuba amid mounting tensions" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-tv"></span>
+                <span class="title"><a href="https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986" target="_blank">US Navy warship spotted near Cuba amid mounting tensions</a></span>
+                <span class="feed">ABC News: Top Stories</span>
+                <span class="time">2026-12-26 18:27</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-radio"></span>
+                <span class="title"><a href="https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news" target="_blank">Israeli fire kills at least 4 people in Gaza, and other Mideast news</a></span>
+                <span class="feed">NPR Topics: News</span>
+                <span class="time">2026-12-26 17:13</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://e3.365dm.com/26/12/1920x1080/skynews-nigeria-bauchi-crush_7441854.jpg?20261226163727" alt="Almost 40 people killed in crushes in Nigeria" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-satellite"></span>
+                <span class="title"><a href="https://news.sky.com/story/almost-40-people-killed-in-crushes-in-nigeria-13627546" target="_blank">Almost 40 people killed in crushes in Nigeria</a></span>
+                <span class="feed">World News - Breaking international news and headlines | Sky News</span>
+                <span class="time">2026-12-26 16:32</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbdd/live/3ea6cdd0-90b7-11f1-b8ee-9b3c26ad07bb.jpg" alt="Police investigating double murderer Simon Levy over new sexual assault reports" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -64,39 +95,12 @@
             </div>
         </div>
 <div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg" alt="Russia resumes strikes across Ukraine after ceasefire ends" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg" alt="Zelensky warns of potential &#x27;massive&#x27; Russian strikes ahead of next ceasefire" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-earth-americas"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss" target="_blank">Russia resumes strikes across Ukraine after ceasefire ends</a></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss" target="_blank">Zelensky warns of potential &#x27;massive&#x27; Russian strikes ahead of next ceasefire</a></span>
                 <span class="feed">BBC News</span>
                 <span class="time">2026-12-26 13:05</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit" target="_blank">Perspective: Another year, another chat with the man in the big red suit</a></span>
-                <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-12-26 13:00</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://e3.365dm.com/26/11/1920x1080/skynews-ebola-congo_7397090.jpg?20261104162933" alt="More than 7,000 dead in DR Congo Ebola outbreak, government data shows" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-satellite"></span>
-                <span class="title"><a href="https://news.sky.com/story/more-than-7000-dead-in-dr-congo-ebola-outbreak-government-data-shows-13627472" target="_blank">More than 7,000 dead in DR Congo Ebola outbreak, government data shows</a></span>
-                <span class="feed">World News - Breaking international news and headlines | Sky News</span>
-                <span class="time">2026-12-26 10:42</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss" target="_blank">War and inflation define uncertain future prospects for Iranians</a></span>
-                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-12-26 06:26</span>
             </div>
         </div>
 </div>
@@ -114,12 +118,30 @@
             </div>
         </div>
 <div class="story">
+            <img src="https://media.wired.com/photos/6b21d1bf5f2aae4509568f2d/master/pass/1DSC_0778.jpg" alt="Do You Need the Apple Pencil for Your iPhone Duo?" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-bolt"></span>
+                <span class="title"><a href="https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/" target="_blank">Do You Need the Apple Pencil for Your iPhone Duo?</a></span>
+                <span class="feed">WIRED</span>
+                <span class="time">2026-12-26 12:00</span>
+            </div>
+        </div>
+<div class="story">
             
             <div class="story-content">
                 <span class="fa fa-fw fa-microchip"></span>
                 <span class="title"><a href="https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/" target="_blank">A look back at the European unicorns of 2026</a></span>
                 <span class="feed">TechCrunch</span>
                 <span class="time">2026-12-25 23:45</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="NASA&#x27;s Curiosity Mars Rover Sets Record For Longest-operating Surface Mission" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-comments"></span>
+                <span class="title"><a href="https://science.slashdot.org/story/26/12/26/1514230/nasas-curiosity-mars-rover-sets-record-for-longest-operating-surface-mission?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">NASA&#x27;s Curiosity Mars Rover Sets Record For Longest-operating Surface Mission</a></span>
+                <span class="feed">Slashdot</span>
+                
             </div>
         </div>
 <div class="story">
@@ -140,29 +162,38 @@
                 
             </div>
         </div>
-<div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="US Shoppers are Using AI to Shop for Things Online - and Sometimes Even to Pay For Them" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://entertainment.slashdot.org/story/26/12/22/1952219/us-shoppers-are-using-ai-to-shop-for-things-online---and-sometimes-even-to-pay-for-them?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">US Shoppers are Using AI to Shop for Things Online - and Sometimes Even to Pay For Them</a></span>
-                <span class="feed">Slashdot</span>
-                
-            </div>
-        </div>
-<div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="FDA Will Decide Next Year Whether To Approve the First Psychedelic Medicine" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://science.slashdot.org/story/26/12/24/016256/fda-will-decide-next-year-whether-to-approve-the-first-psychedelic-medicine?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">FDA Will Decide Next Year Whether To Approve the First Psychedelic Medicine</a></span>
-                <span class="feed">Slashdot</span>
-                
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">Development</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-code"></span>
+                <span class="title"><a href="https://dev.to/futuracept/how-i-built-an-ad-free-url-shortener-with-multi-domain-isolation-and-4-layer-anti-phishing-35md" target="_blank">How I Built an Ad-Free URL Shortener with Multi-Domain Isolation and 4-Layer Anti-Phishing</a></span>
+                <span class="feed">DEV Community</span>
+                <span class="time">2026-12-26 18:30</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-y"></span>
+                <span class="title"><a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap" target="_blank">Frontier AI arrives in laptop-sized open models approximately 11 months later</a></span>
+                <span class="feed">Hacker News</span>
+                <span class="time">2026-12-26 16:19</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-linux"></span>
+                <span class="title"><a href="https://www.phoronix.com/review/omarchy-snapdragon-x2" target="_blank">Omarchy&#x27;s Easy Install Process On Qualcomm Snapdragon X2 Hardware</a></span>
+                <span class="feed">Phoronix</span>
+                <span class="time">2026-12-26 14:39</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -190,33 +221,6 @@
                 <span class="time">2026-12-26 10:26</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://res.infoq.com/news/2026/12/cloudflare-infire-rust-inference/en/headerimage/claude-code-creator-workflow-1798278977502.jpeg" alt="Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-info-circle"></span>
-                <span class="title"><a href="https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization</a></span>
-                <span class="feed">InfoQ</span>
-                <span class="time">2026-12-26 10:00</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-code"></span>
-                <span class="title"><a href="https://dev.to/kartalioai/one-url-two-ttls-why-one-cdn-edge-hits-while-another-misses-44jb" target="_blank">One URL, Two TTLs: Why One CDN Edge Hits While Another Misses</a></span>
-                <span class="feed">DEV Community</span>
-                <span class="time">2026-12-26 06:47</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://res.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/en/headerimage/generatedHeaderImage-1797174792261.jpg" alt="AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-info-circle"></span>
-                <span class="title"><a href="https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes</a></span>
-                <span class="feed">InfoQ</span>
-                <span class="time">2026-12-26 05:09</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section security-news" id="security">
@@ -236,6 +240,24 @@
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://gizmodo.com/app/uploads/2026/12/oswald-disney-hed-1280x853.jpg" alt="The ‘Oswald the Lucky Rabbit’ Special Hops to Disney+ in February" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/the-oswald-the-lucky-rabbit-special-hops-to-disney-in-february-2000856734" target="_blank">The ‘Oswald the Lucky Rabbit’ Special Hops to Disney+ in February</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2026-12-26 18:25</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://kotaku.com/app/uploads/2026/12/scarlet-witch-1280x720.jpg" alt="Avengers: Doomsday Hate Train Continues After Joe Russo Acknowledges Fans Only Caught A ‘Glimpse’ Of Scarlet Witch Fight" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://kotaku.com/avengers-doomsday-hate-train-continues-after-joe-russo-acknowledges-fans-only-caught-a-glimpse-of-scarlet-witch-fight-2001013674" target="_blank">Avengers: Doomsday Hate Train Continues After Joe Russo Acknowledges Fans Only Caught A ‘Glimpse’ Of Scarlet Witch Fight</a></span>
+                <span class="feed">Kotaku</span>
+                <span class="time">2026-12-26 18:00</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://gizmodo.com/app/uploads/2026/11/Unionize-AI-Safety-Workers-1280x853.jpg" alt="The People Building AI Fear It Could Kill Us All. Quitting Isn’t Their Only Option" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -263,36 +285,13 @@
                 <span class="time">2026-12-25 21:17</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://gizmodo.com/app/uploads/2026/12/pope-christmas-ai-1280x854.jpg" alt="‘Wake Up, O Man’: Pope and King’s Christmas Messages Both Fret About AI" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-computer"></span>
-                <span class="title"><a href="https://gizmodo.com/pope-christmas-ai-2000856705" target="_blank">‘Wake Up, O Man’: Pope and King’s Christmas Messages Both Fret About AI</a></span>
-                <span class="feed">Gizmodo</span>
-                <span class="time">2026-12-25 17:36</span>
-            </div>
-        </div>
-</div>
-</div>
-<div class="news-section webcomics-section" id="webcomics">
-<h2 class="section-header">Daily Comics</h2>
-<div class="stories-container">
-<div class="story">
-            <img src="https://www.smbc-comics.com/comics/1798180123-20261225.webp" alt="Saturday Morning Breakfast Cereal - Pray" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-smile"></span>
-                <span class="title"><a href="https://www.smbc-comics.com/comic/pray-4" target="_blank">Saturday Morning Breakfast Cereal - Pray</a></span>
-                <span class="feed">Saturday Morning Breakfast Cereal</span>
-                <span class="time">2026-12-25 16:20</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 24 | Last 24h: 29 | Total Sources: 41 | With Images: 276 |
-        Last Updated: 13:52 UTC
+        Displayed: 24 | Last 24h: 35 | Total Sources: 40 | With Images: 278 |
+        Last Updated: 18:30 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
