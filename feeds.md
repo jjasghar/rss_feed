@@ -1,37 +1,37 @@
-<!-- Processing 54 RSS feeds at 2026-12-27 02:04:30 UTC -->
+<!-- Processing 54 RSS feeds at 2026-12-27 09:36:36 UTC -->
 <!-- Processing: Saturday Morning Breakfast Cereal -->
 <!-- Processing: Poorly Drawn Lines -->
-<!-- Processing: Cyanide & Happiness -->
-<!-- Processing: Dinosaur Comics -->
-<!-- Processing: CNN Top Stories -->
+<!-- Processing: Garfield -->
+<!-- Processing: Girl Genius -->
 <!-- Processing: CNN Breaking News -->
 <!-- Processing: BBC World News -->
-<!-- Processing: BBC Breaking News -->
-<!-- Processing: Al Jazeera Breaking News -->
-<!-- Processing: NPR News -->
+<!-- Processing: Reuters Top News -->
 <!-- Processing: Associated Press Breaking -->
 <!-- Processing: NBC News Breaking -->
 <!-- Processing: Guardian World News -->
 <!-- Processing: Sky News World -->
 <!-- Processing: TechCrunch -->
-<!-- Processing: The Verge -->
+<!-- Processing: Ars Technica -->
 <!-- Processing: O'Reilly Radar -->
 <!-- Processing: Lobsters Python -->
 <!-- Processing: Hacker News -->
 <!-- Processing: Dev.to -->
 <!-- Processing: StackOverflow Blog -->
-<!-- Processing: Linux.com -->
-<!-- Processing: Ubuntu Blog -->
+<!-- Processing: Phoronix Linux News -->
+<!-- Processing: It's FOSS -->
+<!-- Processing: Red Hat Blog -->
+<!-- Processing: GitHub Blog -->
+<!-- Processing: InfoQ -->
 <!-- Processing: Martin Fowler -->
 <!-- Processing: Coding Horror -->
-<!-- Processing: Gizmodo -->
+<!-- Processing: The Pragmatic Engineer -->
 <!-- Processing: Kotaku -->
-<!-- Processing: Boing Boing -->
+<!-- Processing: Krebs on Security -->
 <!-- Processing: Schneier on Security -->
-<!-- Generated 8 new posts out of 29 feeds processed -->
+<!-- Generated 7 new posts out of 29 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">The Daily Scoop</h1>
-    <div class="newspaper-date">Sunday, December 27, 2026 - 02:04 UTC</div>
+    <h1 class="newspaper-title">News Nest Network</h1>
+    <div class="newspaper-date">Sunday, December 27, 2026 - 09:36 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -47,6 +47,15 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a24/live/58f0f0b0-01cf-11f2-857b-116d6e26972c.jpg" alt="Hezbollah&#x27;s top military commander killed in Israeli air strike" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-earth-americas"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss" target="_blank">Hezbollah&#x27;s top military commander killed in Israeli air strike</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-27 06:48</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -75,30 +84,21 @@
             </div>
         </div>
 <div class="story">
+            <img src="https://e3.365dm.com/26/12/1920x1080/skynews-uss-hershel-williams_7441471.jpg?20261226070228" alt="Diesel barrels to Cuba seized as US builds up forces" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-satellite"></span>
+                <span class="title"><a href="https://news.sky.com/story/thousands-of-gallons-of-diesel-to-cuba-seized-as-us-builds-up-forces-amid-possible-military-action-13627764" target="_blank">Diesel barrels to Cuba seized as US builds up forces</a></span>
+                <span class="feed">World News - Breaking international news and headlines | Sky News</span>
+                <span class="time">2026-12-26 23:41</span>
+            </div>
+        </div>
+<div class="story">
             
             <div class="story-content">
                 <span class="fa fa-fw fa-radio"></span>
                 <span class="title"><a href="https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm" target="_blank">Nor&#x27;easter could disrupt travel as millions head home after Christmas</a></span>
                 <span class="feed">NPR Topics: News</span>
                 <span class="time">2026-12-26 23:30</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://s.abcnews.com/images/US/guantanamo_aerial_gty_cw_20261225_1798248907632_hpMain_4x3t_384.jpg" alt="US Navy warship spotted near Cuba" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-tv"></span>
-                <span class="title"><a href="https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986" target="_blank">US Navy warship spotted near Cuba</a></span>
-                <span class="feed">ABC News: Top Stories</span>
-                <span class="time">2026-12-26 19:27</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://s.abcnews.com/images/US/guantanamo_aerial_gty_cw_20261225_1798248907632_hpMain_4x3t_384.jpg" alt="US Navy warship spotted near Cuba amid mounting tensions" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-tv"></span>
-                <span class="title"><a href="https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986" target="_blank">US Navy warship spotted near Cuba amid mounting tensions</a></span>
-                <span class="feed">ABC News: Top Stories</span>
-                <span class="time">2026-12-26 18:27</span>
             </div>
         </div>
 </div>
@@ -166,6 +166,42 @@
 <h2 class="section-header">Development</h2>
 <div class="stories-container">
 <div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-code"></span>
+                <span class="title"><a href="https://dev.to/acconova/designing-a-multi-state-indian-professional-tax-pt-rule-engine-compliance-schema-2hib" target="_blank">Designing a Multi-State Indian Professional Tax (PT) Rule Engine &amp; Compliance Schema</a></span>
+                <span class="feed">DEV Community</span>
+                <span class="time">2026-12-27 09:30</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-ubuntu"></span>
+                <span class="title"><a href="https://feed.itsfoss.com/link/24361/17577347/train-station-tycoon" target="_blank">I Became a Station Master on Linux, and the Job Includes Sweeping Platforms</a></span>
+                <span class="feed">It's FOSS</span>
+                <span class="time">2026-12-27 07:46</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-y"></span>
+                <span class="title"><a href="https://jbkempf.com/blog/2026/dav1d-1.6.0/" target="_blank">Dav1d 1.6.0 Concorde</a></span>
+                <span class="feed">Hacker News</span>
+                <span class="time">2026-12-27 06:48</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://res.infoq.com/news/2026/12/claude-local-machine/en/headerimage/claude-1798269403127.jpeg" alt="Do You Know What Claude Installs on Your Local Machine While You’re Not Looking?" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-info-circle"></span>
+                <span class="title"><a href="https://www.infoq.com/news/2026/12/claude-local-machine/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">Do You Know What Claude Installs on Your Local Machine While You’re Not Looking?</a></span>
+                <span class="feed">InfoQ</span>
+                <span class="time">2026-12-27 06:06</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1s63254xib5g30a8kt1d.webp" alt="Cara Mengatasi VPS Linux Penuh Akibat Log Docker" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-code"></span>
@@ -177,46 +213,10 @@
 <div class="story">
             
             <div class="story-content">
-                <span class="fa fa-fw fa-code"></span>
-                <span class="title"><a href="https://dev.to/emilio_andere/how-to-measure-llm-inference-performance-per-dollar-with-code-462" target="_blank">How to measure LLM inference performance per dollar, with code</a></span>
-                <span class="feed">DEV Community</span>
-                <span class="time">2026-12-26 22:29</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-staff-snake"></span>
-                <span class="title"><a href="https://www.makeartwithpython.com/blog/building-a-skateboard-that-talks-trash/" target="_blank">Building A Skateboard That Talks Trash When You Don’t Land Your Tricks</a></span>
-                <span class="feed">Lobsters: python - Python programming</span>
-                <span class="time">2026-12-26 18:56</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-code"></span>
-                <span class="title"><a href="https://dev.to/futuracept/how-i-built-an-ad-free-url-shortener-with-multi-domain-isolation-and-4-layer-anti-phishing-35md" target="_blank">How I Built an Ad-Free URL Shortener with Multi-Domain Isolation and 4-Layer Anti-Phishing</a></span>
-                <span class="feed">DEV Community</span>
-                <span class="time">2026-12-26 18:30</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-y"></span>
-                <span class="title"><a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap" target="_blank">Frontier AI arrives in laptop-sized open models approximately 11 months later</a></span>
-                <span class="feed">Hacker News</span>
-                <span class="time">2026-12-26 16:19</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
                 <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/review/omarchy-snapdragon-x2" target="_blank">Omarchy&#x27;s Easy Install Process On Qualcomm Snapdragon X2 Hardware</a></span>
+                <span class="title"><a href="https://www.phoronix.com/news/Shotcut-27.1-Alpha" target="_blank">Shotcut 27.1 Alpha Introduces New Vulkan GPU Pipeline, New Optional AI Features</a></span>
                 <span class="feed">Phoronix</span>
-                <span class="time">2026-12-26 14:39</span>
+                <span class="time">2026-12-27 01:28</span>
             </div>
         </div>
 </div>
@@ -283,8 +283,8 @@
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 24 | Last 24h: 40 | Total Sources: 41 | With Images: 281 |
-        Last Updated: 02:04 UTC
+        Displayed: 24 | Last 24h: 41 | Total Sources: 41 | With Images: 282 |
+        Last Updated: 09:36 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
