@@ -1,37 +1,34 @@
-<!-- Processing 54 RSS feeds at 2026-12-27 09:36:36 UTC -->
-<!-- Processing: Saturday Morning Breakfast Cereal -->
-<!-- Processing: Poorly Drawn Lines -->
+<!-- Processing 54 RSS feeds at 2026-12-27 16:42:50 UTC -->
+<!-- Processing: XKCD -->
 <!-- Processing: Garfield -->
-<!-- Processing: Girl Genius -->
+<!-- Processing: Dilbert -->
+<!-- Processing: CNN Top Stories -->
 <!-- Processing: CNN Breaking News -->
 <!-- Processing: BBC World News -->
+<!-- Processing: NPR News -->
 <!-- Processing: Reuters Top News -->
+<!-- Processing: Reuters World News -->
 <!-- Processing: Associated Press Breaking -->
-<!-- Processing: NBC News Breaking -->
+<!-- Processing: ABC News Breaking -->
 <!-- Processing: Guardian World News -->
-<!-- Processing: Sky News World -->
 <!-- Processing: TechCrunch -->
+<!-- Processing: The Verge -->
 <!-- Processing: Ars Technica -->
 <!-- Processing: O'Reilly Radar -->
-<!-- Processing: Lobsters Python -->
 <!-- Processing: Hacker News -->
 <!-- Processing: Dev.to -->
-<!-- Processing: StackOverflow Blog -->
 <!-- Processing: Phoronix Linux News -->
 <!-- Processing: It's FOSS -->
-<!-- Processing: Red Hat Blog -->
-<!-- Processing: GitHub Blog -->
-<!-- Processing: InfoQ -->
-<!-- Processing: Martin Fowler -->
-<!-- Processing: Coding Horror -->
-<!-- Processing: The Pragmatic Engineer -->
+<!-- Processing: OMG! Ubuntu -->
+<!-- Processing: Ubuntu Blog -->
+<!-- Processing: GitLab Blog -->
+<!-- Processing: Lifehacker -->
 <!-- Processing: Kotaku -->
 <!-- Processing: Krebs on Security -->
-<!-- Processing: Schneier on Security -->
-<!-- Generated 7 new posts out of 29 feeds processed -->
+<!-- Generated 8 new posts out of 26 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">News Nest Network</h1>
-    <div class="newspaper-date">Sunday, December 27, 2026 - 09:36 UTC</div>
+    <h1 class="newspaper-title">The News Nest</h1>
+    <div class="newspaper-date">Sunday, December 27, 2026 - 16:42 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -47,6 +44,24 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg" alt="Funeral taking place for Hezbollah commander killed in Israeli strike" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-earth-americas"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss" target="_blank">Funeral taking place for Hezbollah commander killed in Israeli strike</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-27 16:28</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-radio"></span>
+                <span class="title"><a href="https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon" target="_blank">Israel kills Hezbollah military chief in major attack in Lebanon</a></span>
+                <span class="feed">NPR Topics: News</span>
+                <span class="time">2026-12-27 14:56</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a24/live/58f0f0b0-01cf-11f2-857b-116d6e26972c.jpg" alt="Hezbollah&#x27;s top military commander killed in Israeli air strike" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -83,24 +98,6 @@
                 <span class="time">2026-12-26 23:41</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://e3.365dm.com/26/12/1920x1080/skynews-uss-hershel-williams_7441471.jpg?20261226070228" alt="Diesel barrels to Cuba seized as US builds up forces" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-satellite"></span>
-                <span class="title"><a href="https://news.sky.com/story/thousands-of-gallons-of-diesel-to-cuba-seized-as-us-builds-up-forces-amid-possible-military-action-13627764" target="_blank">Diesel barrels to Cuba seized as US builds up forces</a></span>
-                <span class="feed">World News - Breaking international news and headlines | Sky News</span>
-                <span class="time">2026-12-26 23:41</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm" target="_blank">Nor&#x27;easter could disrupt travel as millions head home after Christmas</a></span>
-                <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-12-26 23:30</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
@@ -110,27 +107,27 @@
             
             <div class="story-content">
                 <span class="fa fa-fw fa-microchip"></span>
-                <span class="title"><a href="https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/" target="_blank">North Korean crypto hacks are reportedly powered by AI and social engineering</a></span>
+                <span class="title"><a href="https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/" target="_blank">The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield</a></span>
                 <span class="feed">TechCrunch</span>
-                <span class="time">2026-12-26 21:30</span>
+                <span class="time">2026-12-27 16:00</span>
             </div>
         </div>
 <div class="story">
             
             <div class="story-content">
                 <span class="fa fa-fw fa-laptop"></span>
-                <span class="title"><a href="https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit" target="_blank">One company says Congress just gave it a green light for deep-sea mining</a></span>
+                <span class="title"><a href="https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on" target="_blank">The latest Yoto Mini is my kid’s favorite (and only) gadget</a></span>
                 <span class="feed">The Verge</span>
-                <span class="time">2026-12-26 13:00</span>
+                <span class="time">2026-12-27 14:00</span>
             </div>
         </div>
 <div class="story">
-            <img src="https://media.wired.com/photos/6b21d1bf5f2aae4509568f2d/master/pass/1DSC_0778.jpg" alt="Do You Need the Apple Pencil for Your iPhone Duo?" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            
             <div class="story-content">
-                <span class="fa fa-fw fa-bolt"></span>
-                <span class="title"><a href="https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/" target="_blank">Do You Need the Apple Pencil for Your iPhone Duo?</a></span>
-                <span class="feed">WIRED</span>
-                <span class="time">2026-12-26 12:00</span>
+                <span class="fa fa-fw fa-microchip"></span>
+                <span class="title"><a href="https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/" target="_blank">North Korean crypto hacks are reportedly powered by AI and social engineering</a></span>
+                <span class="feed">TechCrunch</span>
+                <span class="time">2026-12-26 21:30</span>
             </div>
         </div>
 <div class="story">
@@ -169,6 +166,33 @@
             
             <div class="story-content">
                 <span class="fa fa-fw fa-code"></span>
+                <span class="title"><a href="https://dev.to/tinnyrobot/deploying-production-llm-rag-and-voice-ai-systems-in-nigeria-architecture-notes-from-misa-and-28m3" target="_blank">Deploying Production LLM, RAG, and Voice AI Systems in Nigeria: Architecture Notes from MISA and Naza</a></span>
+                <span class="feed">DEV Community</span>
+                <span class="time">2026-12-27 16:41</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-linux"></span>
+                <span class="title"><a href="https://www.phoronix.com/news/APITrace-15.0-Released" target="_blank">APITrace 15.0 Released For Tracing OpenGL / Direct3D API Calls</a></span>
+                <span class="feed">Phoronix</span>
+                <span class="time">2026-12-27 13:27</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-y"></span>
+                <span class="title"><a href="https://eprint.iacr.org/2026/3595" target="_blank">New Collision Attacks on SHA-512 (37- and 38-step practical collisions)</a></span>
+                <span class="feed">Hacker News</span>
+                <span class="time">2026-12-27 11:10</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-code"></span>
                 <span class="title"><a href="https://dev.to/acconova/designing-a-multi-state-indian-professional-tax-pt-rule-engine-compliance-schema-2hib" target="_blank">Designing a Multi-State Indian Professional Tax (PT) Rule Engine &amp; Compliance Schema</a></span>
                 <span class="feed">DEV Community</span>
                 <span class="time">2026-12-27 09:30</span>
@@ -192,38 +216,20 @@
                 <span class="time">2026-12-27 06:48</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://res.infoq.com/news/2026/12/claude-local-machine/en/headerimage/claude-1798269403127.jpeg" alt="Do You Know What Claude Installs on Your Local Machine While You’re Not Looking?" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-info-circle"></span>
-                <span class="title"><a href="https://www.infoq.com/news/2026/12/claude-local-machine/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">Do You Know What Claude Installs on Your Local Machine While You’re Not Looking?</a></span>
-                <span class="feed">InfoQ</span>
-                <span class="time">2026-12-27 06:06</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1s63254xib5g30a8kt1d.webp" alt="Cara Mengatasi VPS Linux Penuh Akibat Log Docker" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-code"></span>
-                <span class="title"><a href="https://dev.to/udevart/cara-mengatasi-vps-linux-penuh-akibat-log-docker-55p0" target="_blank">Cara Mengatasi VPS Linux Penuh Akibat Log Docker</a></span>
-                <span class="feed">DEV Community</span>
-                <span class="time">2026-12-27 02:00</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/news/Shotcut-27.1-Alpha" target="_blank">Shotcut 27.1 Alpha Introduces New Vulkan GPU Pipeline, New Optional AI Features</a></span>
-                <span class="feed">Phoronix</span>
-                <span class="time">2026-12-27 01:28</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://kotaku.com/app/uploads/2026/12/dojafortnite-1280x849.jpg" alt="Doja Cat Is Unloading On Square Enix: ‘Your Website Is So Garbage’" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://kotaku.com/doja-cat-is-unloading-on-square-enix-your-website-is-so-garbage-2001013923" target="_blank">Doja Cat Is Unloading On Square Enix: ‘Your Website Is So Garbage’</a></span>
+                <span class="feed">Kotaku</span>
+                <span class="time">2026-12-27 16:34</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://gizmodo.com/app/uploads/2026/12/multitasking-phone-and-tv-1280x853.jpg" alt="Dystopian Report Says Multitasking Has Made Our Days 32 Hours-Long" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -269,22 +275,13 @@
                 <span class="time">2026-12-26 18:00</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://gizmodo.com/app/uploads/2026/11/Unionize-AI-Safety-Workers-1280x853.jpg" alt="The People Building AI Fear It Could Kill Us All. Quitting Isn’t Their Only Option" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-computer"></span>
-                <span class="title"><a href="https://gizmodo.com/the-people-building-ai-fear-it-could-kill-us-all-quitting-isnt-their-only-option-2000844528" target="_blank">The People Building AI Fear It Could Kill Us All. Quitting Isn’t Their Only Option</a></span>
-                <span class="feed">Gizmodo</span>
-                <span class="time">2026-12-26 13:00</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 24 | Last 24h: 41 | Total Sources: 41 | With Images: 282 |
-        Last Updated: 09:36 UTC
+        Displayed: 24 | Last 24h: 32 | Total Sources: 41 | With Images: 279 |
+        Last Updated: 16:42 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
