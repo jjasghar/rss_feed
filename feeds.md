@@ -1,32 +1,35 @@
-<!-- Processing 54 RSS feeds at 2026-12-27 21:09:35 UTC -->
+<!-- Processing 54 RSS feeds at 2026-12-28 01:46:59 UTC -->
 <!-- Processing: XKCD -->
-<!-- Processing: Saturday Morning Breakfast Cereal -->
+<!-- Processing: Poorly Drawn Lines -->
 <!-- Processing: Garfield -->
 <!-- Processing: Dilbert -->
 <!-- Processing: Questionable Content -->
 <!-- Processing: Girl Genius -->
-<!-- Processing: Dinosaur Comics -->
-<!-- Processing: Al Jazeera Breaking News -->
-<!-- Processing: Sky News World -->
+<!-- Processing: CNN Top Stories -->
+<!-- Processing: BBC World News -->
+<!-- Processing: NPR News -->
+<!-- Processing: Associated Press Breaking -->
+<!-- Processing: ABC News Breaking -->
 <!-- Processing: TechCrunch -->
-<!-- Processing: The Verge -->
+<!-- Processing: Ars Technica -->
 <!-- Processing: O'Reilly Radar -->
-<!-- Processing: Slashdot -->
+<!-- Processing: Lobsters Python -->
 <!-- Processing: Dev.to -->
-<!-- Processing: OMG! Ubuntu -->
-<!-- Processing: Linux.com -->
+<!-- Processing: StackOverflow Blog -->
+<!-- Processing: Phoronix Linux News -->
+<!-- Processing: It's FOSS -->
+<!-- Processing: DistroWatch -->
 <!-- Processing: Ubuntu Blog -->
-<!-- Processing: GitHub Blog -->
 <!-- Processing: GitLab Blog -->
-<!-- Processing: DZone -->
 <!-- Processing: Martin Fowler -->
+<!-- Processing: Coding Horror -->
 <!-- Processing: Gizmodo -->
 <!-- Processing: Kotaku -->
-<!-- Processing: Boing Boing -->
-<!-- Generated 8 new posts out of 24 feeds processed -->
+<!-- Processing: Krebs on Security -->
+<!-- Generated 10 new posts out of 27 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">The Content Chronicle</h1>
-    <div class="newspaper-date">Sunday, December 27, 2026 - 21:09 UTC</div>
+    <h1 class="newspaper-title">Feed Forward Times</h1>
+    <div class="newspaper-date">Monday, December 28, 2026 - 01:47 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -43,12 +46,39 @@
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
 <div class="story">
+            <img src="https://s.abcnews.com/images/Politics/President-Donald-Trump-gty-sn-261227_1798412149191_hpMain_4x3t_384.jpg" alt="Trump says he won&#x27;t sign chip export control bill but will let it become law" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-tv"></span>
+                <span class="title"><a href="https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507" target="_blank">Trump says he won&#x27;t sign chip export control bill but will let it become law</a></span>
+                <span class="feed">ABC News: Top Stories</span>
+                <span class="time">2026-12-28 01:35</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-radio"></span>
+                <span class="title"><a href="https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle" target="_blank">Lawmakers warn Trump not to attack Cuba as US flexes its muscle</a></span>
+                <span class="feed">NPR Topics: News</span>
+                <span class="time">2026-12-27 21:12</span>
+            </div>
+        </div>
+<div class="story">
             
             <div class="story-content">
                 <span class="fa fa-fw fa-globe"></span>
                 <span class="title"><a href="https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss" target="_blank">Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz</a></span>
                 <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
                 <span class="time">2026-12-27 20:37</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg" alt="Funeral held for Hezbollah commander killed in Israeli strike" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-earth-americas"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss" target="_blank">Funeral held for Hezbollah commander killed in Israeli strike</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-27 17:51</span>
             </div>
         </div>
 <div class="story">
@@ -69,38 +99,20 @@
                 <span class="time">2026-12-27 14:56</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a24/live/58f0f0b0-01cf-11f2-857b-116d6e26972c.jpg" alt="Hezbollah&#x27;s top military commander killed in Israeli air strike" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-earth-americas"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss" target="_blank">Hezbollah&#x27;s top military commander killed in Israeli air strike</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-27 06:48</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss" target="_blank">Beirut airport to suspend flights as Hezbollah stages longest sit-in yet</a></span>
-                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-12-27 01:53</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg" alt="Hezbollah&#x27;s top military commander targeted in air strike, Israel says" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-earth-americas"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss" target="_blank">Hezbollah&#x27;s top military commander targeted in air strike, Israel says</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-27 00:38</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">Technology</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-microchip"></span>
+                <span class="title"><a href="https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/" target="_blank">Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’</a></span>
+                <span class="feed">TechCrunch</span>
+                <span class="time">2026-12-27 22:15</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -129,15 +141,6 @@
             </div>
         </div>
 <div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-microchip"></span>
-                <span class="title"><a href="https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/" target="_blank">North Korean crypto hacks are reportedly powered by AI and social engineering</a></span>
-                <span class="feed">TechCrunch</span>
-                <span class="time">2026-12-26 21:30</span>
-            </div>
-        </div>
-<div class="story">
             <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Windows 3.1 Source Code Leaks - Including Strange Comments From the 1990s" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-comments"></span>
@@ -161,12 +164,39 @@
 <h2 class="section-header">Development</h2>
 <div class="stories-container">
 <div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-code"></span>
+                <span class="title"><a href="https://dev.to/doubblelili/offline-speech-to-text-with-whispercpp-model-sizes-speed-and-accuracy-trade-offs-3kbk" target="_blank">Offline speech-to-text with whisper.cpp: model sizes, speed, and accuracy trade-offs</a></span>
+                <span class="feed">DEV Community</span>
+                <span class="time">2026-12-28 01:41</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhq6x7tp10dm9m2wlfzat.png" alt="AI 知道自己在作弊吗？内部激活能告诉我们什么" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-code"></span>
                 <span class="title"><a href="https://dev.to/arthur1988/ai-zhi-dao-zi-ji-zai-zuo-bi-ma-nei-bu-ji-huo-neng-gao-su-wo-men-shi-yao-46fo" target="_blank">AI 知道自己在作弊吗？内部激活能告诉我们什么</a></span>
                 <span class="feed">DEV Community</span>
                 <span class="time">2026-12-27 21:01</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-linux"></span>
+                <span class="title"><a href="https://www.phoronix.com/review/intel-jay-linux" target="_blank">Intel&#x27;s Jay Compiler Providing Nice Performance Gains For Intel Gaming / AI / Graphics On Linux</a></span>
+                <span class="feed">Phoronix</span>
+                <span class="time">2026-12-27 20:09</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-ubuntu"></span>
+                <span class="title"><a href="https://feed.itsfoss.com/link/24361/17577468/yourflix" target="_blank">YourFlix Gives Your Local Movie Collection a Media Server Look, Minus the Server</a></span>
+                <span class="feed">It's FOSS</span>
+                <span class="time">2026-12-27 17:01</span>
             </div>
         </div>
 <div class="story">
@@ -187,38 +217,29 @@
                 <span class="time">2026-12-27 13:27</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-y"></span>
-                <span class="title"><a href="https://eprint.iacr.org/2026/3595" target="_blank">New Collision Attacks on SHA-512 (37- and 38-step practical collisions)</a></span>
-                <span class="feed">Hacker News</span>
-                <span class="time">2026-12-27 11:10</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-code"></span>
-                <span class="title"><a href="https://dev.to/acconova/designing-a-multi-state-indian-professional-tax-pt-rule-engine-compliance-schema-2hib" target="_blank">Designing a Multi-State Indian Professional Tax (PT) Rule Engine &amp; Compliance Schema</a></span>
-                <span class="feed">DEV Community</span>
-                <span class="time">2026-12-27 09:30</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-ubuntu"></span>
-                <span class="title"><a href="https://feed.itsfoss.com/link/24361/17577347/train-station-tycoon" target="_blank">I Became a Station Master on Linux, and the Job Includes Sweeping Platforms</a></span>
-                <span class="feed">It's FOSS</span>
-                <span class="time">2026-12-27 07:46</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://kotaku.com/app/uploads/2026/12/gta-downgrade-1280x720.jpg" alt="YouTuber Plays GTA 6 Off Of A Clearblue Pregnancy Test: ‘I Don’t Think My Dad Knows I Do This’" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://kotaku.com/youtuber-plays-gta-6-off-of-a-clearblue-pregnancy-test-i-dont-think-my-dad-knows-i-do-this-2001013952" target="_blank">YouTuber Plays GTA 6 Off Of A Clearblue Pregnancy Test: ‘I Don’t Think My Dad Knows I Do This’</a></span>
+                <span class="feed">Kotaku</span>
+                <span class="time">2026-12-27 23:16</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://gizmodo.com/app/uploads/2026/12/Avengers-Doomsday-Doctor-Doom-2-1280x853.jpg" alt="‘Doomsday’ Rules the Holidays as ‘Jumanji’ and ‘Werwulf’ Enter the Ring" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/doomsday-rules-the-holidays-as-jumanji-and-werwulf-enter-the-ring-2000856807" target="_blank">‘Doomsday’ Rules the Holidays as ‘Jumanji’ and ‘Werwulf’ Enter the Ring</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2026-12-27 21:15</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://kotaku.com/app/uploads/2026/12/sonicthehedgehogband.jpg" alt="Yuji Naka Responds To Alleged Sonic The Hedgehog Source Code Leak: ‘So Embarrassing’" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -255,22 +276,18 @@
                 <span class="time">2026-12-27 16:34</span>
             </div>
         </div>
+</div>
+</div>
+<div class="news-section webcomics-section" id="webcomics">
+<h2 class="section-header">Daily Comics</h2>
+<div class="stories-container">
 <div class="story">
-            <img src="https://gizmodo.com/app/uploads/2026/12/multitasking-phone-and-tv-1280x853.jpg" alt="Dystopian Report Says Multitasking Has Made Our Days 32 Hours-Long" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://www.questionablecontent.net/comics/5991.png" alt="DIRECTEMBER: enter the noodle" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
-                <span class="fa fa-fw fa-computer"></span>
-                <span class="title"><a href="https://gizmodo.com/dystopian-report-says-multitasking-has-made-our-days-32-hours-long-2000856790" target="_blank">Dystopian Report Says Multitasking Has Made Our Days 32 Hours-Long</a></span>
-                <span class="feed">Gizmodo</span>
-                <span class="time">2026-12-26 23:53</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://kotaku.com/app/uploads/2026/12/pokemonsmile.jpg" alt="Dentist Allows Patients To Trade Pokémon Cards For Root Canals" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://kotaku.com/dentist-allows-patients-to-trade-pokemon-cards-for-root-canals-2001013707" target="_blank">Dentist Allows Patients To Trade Pokémon Cards For Root Canals</a></span>
-                <span class="feed">Kotaku</span>
-                <span class="time">2026-12-26 22:59</span>
+                <span class="fa fa-fw fa-music"></span>
+                <span class="title"><a href="https://questionablecontent.net/view.php?comic=5991" target="_blank">DIRECTEMBER: enter the noodle</a></span>
+                <span class="feed">QC RSS v2</span>
+                <span class="time">2026-12-27 21:16</span>
             </div>
         </div>
 </div>
@@ -278,8 +295,8 @@
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 24 | Last 24h: 30 | Total Sources: 41 | With Images: 280 |
-        Last Updated: 21:09 UTC
+        Displayed: 25 | Last 24h: 31 | Total Sources: 41 | With Images: 280 |
+        Last Updated: 01:47 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
