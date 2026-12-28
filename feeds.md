@@ -1,35 +1,36 @@
-<!-- Processing 54 RSS feeds at 2026-12-28 01:46:59 UTC -->
+<!-- Processing 54 RSS feeds at 2026-12-28 08:58:14 UTC -->
 <!-- Processing: XKCD -->
+<!-- Processing: Penny Arcade -->
 <!-- Processing: Poorly Drawn Lines -->
 <!-- Processing: Garfield -->
 <!-- Processing: Dilbert -->
-<!-- Processing: Questionable Content -->
-<!-- Processing: Girl Genius -->
-<!-- Processing: CNN Top Stories -->
-<!-- Processing: BBC World News -->
+<!-- Processing: Cyanide & Happiness -->
+<!-- Processing: CNN Breaking News -->
 <!-- Processing: NPR News -->
-<!-- Processing: Associated Press Breaking -->
+<!-- Processing: CBC News -->
+<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
+<!-- Processing: Reuters Top News -->
+<!-- Processing: Reuters World News -->
 <!-- Processing: ABC News Breaking -->
+<!-- Processing: NBC News Breaking -->
+<!-- Processing: Sky News World -->
 <!-- Processing: TechCrunch -->
-<!-- Processing: Ars Technica -->
-<!-- Processing: O'Reilly Radar -->
 <!-- Processing: Lobsters Python -->
+<!-- Processing: Hacker News -->
 <!-- Processing: Dev.to -->
-<!-- Processing: StackOverflow Blog -->
 <!-- Processing: Phoronix Linux News -->
 <!-- Processing: It's FOSS -->
-<!-- Processing: DistroWatch -->
+<!-- Processing: OMG! Ubuntu -->
+<!-- Processing: Linux.com -->
+<!-- Processing: Red Hat Blog -->
 <!-- Processing: Ubuntu Blog -->
-<!-- Processing: GitLab Blog -->
-<!-- Processing: Martin Fowler -->
-<!-- Processing: Coding Horror -->
-<!-- Processing: Gizmodo -->
-<!-- Processing: Kotaku -->
+<!-- Processing: GitHub Blog -->
 <!-- Processing: Krebs on Security -->
-<!-- Generated 10 new posts out of 27 feeds processed -->
+<!-- Processing: Schneier on Security -->
+<!-- Generated 7 new posts out of 27 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">Feed Forward Times</h1>
-    <div class="newspaper-date">Monday, December 28, 2026 - 01:47 UTC</div>
+    <h1 class="newspaper-title">The News Nest</h1>
+    <div class="newspaper-date">Monday, December 28, 2026 - 08:58 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -46,6 +47,42 @@
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
 <div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-radio"></span>
+                <span class="title"><a href="https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike" target="_blank">Trump says U.S. launched &#x27;precision strike&#x27; against Cuba</a></span>
+                <span class="feed">NPR Topics: News</span>
+                <span class="time">2026-12-28 08:20</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://s.abcnews.com/images/US/abcnewsl-abc-ml-250107_1736267930625_hpMain_4x3t_384.jpg" alt="LIVE:  US launches military strike on Cuba, Trump says" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-tv"></span>
+                <span class="title"><a href="https://abcnews.com/video/41463246/" target="_blank">LIVE:  US launches military strike on Cuba, Trump says</a></span>
+                <span class="feed">ABC News: Top Stories</span>
+                <span class="time">2026-12-28 07:45</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261228-cuba-rs-3e8ffd.jpg" alt="U.S. launches military strike on Cuba" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-broadcast-tower"></span>
+                <span class="title"><a href="https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710" target="_blank">U.S. launches military strike on Cuba</a></span>
+                <span class="feed">NBC News Top Stories</span>
+                <span class="time">2026-12-28 07:24</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://e3.365dm.com/26/12/1920x1080/skynews-sheikh-hasina-bangladesh_7442847.jpg?20261228073206" alt="&#x27;If she returns, she&#x27;ll be executed&#x27;: Ousted Bangladeshi leader warned about crossing border" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-satellite"></span>
+                <span class="title"><a href="https://news.sky.com/story/ousted-bangladeshi-leader-sheikh-hasina-will-be-executed-if-she-returns-home-prosecutor-says-13627998" target="_blank">&#x27;If she returns, she&#x27;ll be executed&#x27;: Ousted Bangladeshi leader warned about crossing border</a></span>
+                <span class="feed">World News - Breaking international news and headlines | Sky News</span>
+                <span class="time">2026-12-28 06:25</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://s.abcnews.com/images/Politics/President-Donald-Trump-gty-sn-261227_1798412149191_hpMain_4x3t_384.jpg" alt="Trump says he won&#x27;t sign chip export control bill but will let it become law" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-tv"></span>
@@ -61,42 +98,6 @@
                 <span class="title"><a href="https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle" target="_blank">Lawmakers warn Trump not to attack Cuba as US flexes its muscle</a></span>
                 <span class="feed">NPR Topics: News</span>
                 <span class="time">2026-12-27 21:12</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss" target="_blank">Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz</a></span>
-                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-12-27 20:37</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg" alt="Funeral held for Hezbollah commander killed in Israeli strike" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-earth-americas"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss" target="_blank">Funeral held for Hezbollah commander killed in Israeli strike</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-27 17:51</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg" alt="Funeral taking place for Hezbollah commander killed in Israeli strike" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-earth-americas"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss" target="_blank">Funeral taking place for Hezbollah commander killed in Israeli strike</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-27 16:28</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon" target="_blank">Israel kills Hezbollah military chief in major attack in Lebanon</a></span>
-                <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-12-27 14:56</span>
             </div>
         </div>
 </div>
@@ -167,6 +168,24 @@
             
             <div class="story-content">
                 <span class="fa fa-fw fa-code"></span>
+                <span class="title"><a href="https://dev.to/benthepythondev/funda-scraper-netherlands-property-listings-as-structured-json-f0d" target="_blank">Funda Scraper: Netherlands Property Listings as Structured JSON</a></span>
+                <span class="feed">DEV Community</span>
+                <span class="time">2026-12-28 08:52</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-y"></span>
+                <span class="title"><a href="https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/" target="_blank">Writing Leads to Thinking</a></span>
+                <span class="feed">Hacker News</span>
+                <span class="time">2026-12-28 02:59</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-code"></span>
                 <span class="title"><a href="https://dev.to/doubblelili/offline-speech-to-text-with-whispercpp-model-sizes-speed-and-accuracy-trade-offs-3kbk" target="_blank">Offline speech-to-text with whisper.cpp: model sizes, speed, and accuracy trade-offs</a></span>
                 <span class="feed">DEV Community</span>
                 <span class="time">2026-12-28 01:41</span>
@@ -197,24 +216,6 @@
                 <span class="title"><a href="https://feed.itsfoss.com/link/24361/17577468/yourflix" target="_blank">YourFlix Gives Your Local Movie Collection a Media Server Look, Minus the Server</a></span>
                 <span class="feed">It's FOSS</span>
                 <span class="time">2026-12-27 17:01</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-code"></span>
-                <span class="title"><a href="https://dev.to/tinnyrobot/deploying-production-llm-rag-and-voice-ai-systems-in-nigeria-architecture-notes-from-misa-and-28m3" target="_blank">Deploying Production LLM, RAG, and Voice AI Systems in Nigeria: Architecture Notes from MISA and Naza</a></span>
-                <span class="feed">DEV Community</span>
-                <span class="time">2026-12-27 16:41</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/news/APITrace-15.0-Released" target="_blank">APITrace 15.0 Released For Tracing OpenGL / Direct3D API Calls</a></span>
-                <span class="feed">Phoronix</span>
-                <span class="time">2026-12-27 13:27</span>
             </div>
         </div>
 </div>
@@ -282,6 +283,15 @@
 <h2 class="section-header">Daily Comics</h2>
 <div class="stories-container">
 <div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://www.penny-arcade.com/comic/2026/12/28/mr-mysterioso" target="_blank">Mr. Mysterioso</a></span>
+                <span class="feed">Penny Arcade</span>
+                <span class="time">2026-12-28 08:01</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://www.questionablecontent.net/comics/5991.png" alt="DIRECTEMBER: enter the noodle" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-music"></span>
@@ -295,8 +305,8 @@
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 25 | Last 24h: 31 | Total Sources: 41 | With Images: 280 |
-        Last Updated: 01:47 UTC
+        Displayed: 26 | Last 24h: 32 | Total Sources: 41 | With Images: 279 |
+        Last Updated: 08:58 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
