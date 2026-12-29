@@ -1,39 +1,36 @@
-<!-- Processing 54 RSS feeds at 2026-12-29 10:12:15 UTC -->
+<!-- Processing 54 RSS feeds at 2026-12-29 18:23:27 UTC -->
 <!-- Processing: XKCD -->
-<!-- Processing: Saturday Morning Breakfast Cereal -->
-<!-- Processing: Penny Arcade -->
 <!-- Processing: Poorly Drawn Lines -->
-<!-- Processing: Dilbert -->
-<!-- Processing: CNN Breaking News -->
+<!-- Processing: Cyanide & Happiness -->
+<!-- Processing: Girl Genius -->
+<!-- Processing: Dinosaur Comics -->
 <!-- Processing: BBC Breaking News -->
 <!-- Processing: NPR News -->
-<!-- Processing: CBC News -->
-<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
+<!-- Processing: Reuters Top News -->
+<!-- Processing: Reuters World News -->
+<!-- Processing: Associated Press Breaking -->
+<!-- Processing: ABC News Breaking -->
 <!-- Processing: Guardian World News -->
-<!-- Processing: TechCrunch -->
 <!-- Processing: The Verge -->
-<!-- Processing: Slashdot -->
-<!-- Processing: Lobsters Python -->
+<!-- Processing: Ars Technica -->
+<!-- Processing: WIRED -->
 <!-- Processing: Hacker News -->
-<!-- Processing: StackOverflow Blog -->
-<!-- Processing: Phoronix Linux News -->
-<!-- Processing: Linux.com -->
-<!-- Processing: Red Hat Blog -->
-<!-- Processing: Ubuntu Blog -->
+<!-- Processing: It's FOSS -->
+<!-- Processing: OMG! Ubuntu -->
+<!-- Processing: DistroWatch -->
+<!-- Processing: GitLab Blog -->
 <!-- Processing: InfoQ -->
 <!-- Processing: DZone -->
 <!-- Processing: Martin Fowler -->
-<!-- Processing: Coding Horror -->
 <!-- Processing: The Pragmatic Engineer -->
-<!-- Processing: Gizmodo -->
 <!-- Processing: Kotaku -->
 <!-- Processing: Boing Boing -->
 <!-- Processing: Krebs on Security -->
 <!-- Processing: Schneier on Security -->
-<!-- Generated 11 new posts out of 30 feeds processed -->
+<!-- Generated 12 new posts out of 28 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">The Tech Tribune</h1>
-    <div class="newspaper-date">Tuesday, December 29, 2026 - 10:12 UTC</div>
+    <h1 class="newspaper-title">The Update Universe</h1>
+    <div class="newspaper-date">Tuesday, December 29, 2026 - 18:23 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -49,6 +46,33 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://s.abcnews.com/images/International/un-10-ap-gmh-261229_1798561919864_hpMain_4x3t_384.jpg" alt="Cuba live updates: US Ambassador Mike Waltz defends military action" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-tv"></span>
+                <span class="title"><a href="https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514" target="_blank">Cuba live updates: US Ambassador Mike Waltz defends military action</a></span>
+                <span class="feed">ABC News: Top Stories</span>
+                <span class="time">2026-12-29 17:56</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-radio"></span>
+                <span class="title"><a href="https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism" target="_blank">Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China&#x27;s criticism</a></span>
+                <span class="feed">NPR Topics: News</span>
+                <span class="time">2026-12-29 17:36</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/20f2/live/386033c0-0381-11f2-b462-6bbda1ac84cb.jpg" alt="UK &#x27;can&#x27;t support&#x27; US strikes on Cuba, says Burnham" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-flag"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss" target="_blank">UK &#x27;can&#x27;t support&#x27; US strikes on Cuba, says Burnham</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-29 15:51</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -76,38 +100,38 @@
                 <span class="time">2026-12-29 02:11</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1451/live/4c9f2620-031d-11f2-b8b3-d573479f85cd.jpg" alt="Hasina&#x27;s foiled homecoming tests India&#x27;s gamble on Bangladesh" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-earth-americas"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss" target="_blank">Hasina&#x27;s foiled homecoming tests India&#x27;s gamble on Bangladesh</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-29 00:02</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike" target="_blank">Cubans in Florida rejoice, see glimmer of hope in US strike</a></span>
-                <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-12-28 23:12</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd8e/live/31311a10-02be-11f2-8f7a-674c63c71558.jpg" alt="UK &#x27;concerned&#x27; after US military strike on Cuba" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-flag"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss" target="_blank">UK &#x27;concerned&#x27; after US military strike on Cuba</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2026-12-28 19:40</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">Technology</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-500x500-1748090947.jpg" alt="Eggs survive 13-meter drop thanks to sponge soaked in hydrogel" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-cog"></span>
+                <span class="title"><a href="https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/" target="_blank">Eggs survive 13-meter drop thanks to sponge soaked in hydrogel</a></span>
+                <span class="feed">Ars Technica</span>
+                <span class="time">2026-12-29 18:10</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-laptop"></span>
+                <span class="title"><a href="https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale" target="_blank">The Beats Powerbeats Pro 2 are $80 off, marking a new low price</a></span>
+                <span class="feed">The Verge</span>
+                <span class="time">2026-12-29 16:30</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://media.wired.com/photos/6b29df202a790a34c5aeff87/master/pass/IMG_3967.JPG" alt="Dell XPS 13 vs. Surface Laptop: Two Excellent Laptops, Compared" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-bolt"></span>
+                <span class="title"><a href="https://www.wired.com/story/dell-xps-13-vs-surface-laptop/" target="_blank">Dell XPS 13 vs. Surface Laptop: Two Excellent Laptops, Compared</a></span>
+                <span class="feed">WIRED</span>
+                <span class="time">2026-12-29 12:00</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -135,38 +159,38 @@
                 <span class="time">2026-12-28 19:35</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-laptop"></span>
-                <span class="title"><a href="https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale" target="_blank">The Apple Watch Series 12 is back to its best price ahead of the new year</a></span>
-                <span class="feed">The Verge</span>
-                <span class="time">2026-12-28 17:16</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Scientists Discover Cosmic &#x27;Giant Ring&#x27; That May Be Too Big To Exist" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://science.slashdot.org/story/26/12/29/012207/scientists-discover-cosmic-giant-ring-that-may-be-too-big-to-exist?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Scientists Discover Cosmic &#x27;Giant Ring&#x27; That May Be Too Big To Exist</a></span>
-                <span class="feed">Slashdot</span>
-                
-            </div>
-        </div>
-<div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Claude Desktop Quietly Ran Hidden System Checks On Users&#x27; PCs" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://yro.slashdot.org/story/26/12/28/2224211/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Claude Desktop Quietly Ran Hidden System Checks On Users&#x27; PCs</a></span>
-                <span class="feed">Slashdot</span>
-                
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">Development</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-y"></span>
+                <span class="title"><a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank">Google says attacker copied Gemini 4 Hydrogen and Carbon code</a></span>
+                <span class="feed">Hacker News</span>
+                <span class="time">2026-12-29 14:16</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-ubuntu"></span>
+                <span class="title"><a href="https://feed.itsfoss.com/link/24361/17578361/best-foss-linux-apps-2026" target="_blank">13 Best FOSS Linux Apps I Came Across in 2026</a></span>
+                <span class="feed">It's FOSS</span>
+                <span class="time">2026-12-29 14:09</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://res.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/en/headerimage/header-1798466130294.jpg" alt="Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-info-circle"></span>
+                <span class="title"><a href="https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search</a></span>
+                <span class="feed">InfoQ</span>
+                <span class="time">2026-12-29 11:00</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://res.infoq.com/news/2026/12/lightpanda-1-zig-browser/en/headerimage/generatedHeaderImage-1798034716585.jpg" alt="Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -194,33 +218,6 @@
                 <span class="time">2026-12-29 02:34</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/news/Linux-7.5-USB" target="_blank">USB4STREAM Improvements For Linux 7.5, LLM Bots Dig Into The &quot;Gadget Driver Mess&quot;</a></span>
-                <span class="feed">Phoronix</span>
-                <span class="time">2026-12-29 01:47</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-y"></span>
-                <span class="title"><a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" target="_blank">Removing a fraud prevention test from Claude</a></span>
-                <span class="feed">Hacker News</span>
-                <span class="time">2026-12-29 01:18</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2011/01/CoverGloobus5.jpg?resize=406%2C232&amp;ssl=1" alt="Linux music widget CoverGloobus recreated as a GNOME extension" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-ubuntu"></span>
-                <span class="title"><a href="https://www.omgubuntu.co.uk/2026/12/platter-covergloobus-gnome-extension" target="_blank">Linux music widget CoverGloobus recreated as a GNOME extension</a></span>
-                <span class="feed">OMG! Ubuntu</span>
-                <span class="time">2026-12-29 01:14</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section security-news" id="security">
@@ -230,9 +227,9 @@
             
             <div class="story-content">
                 <span class="fa fa-fw fa-lock"></span>
-                <span class="title"><a href="https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html" target="_blank">Backdoor in Debian Linux</a></span>
+                <span class="title"><a href="https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html" target="_blank">On the AI Cryptography “Crisis”</a></span>
                 <span class="feed">Schneier on Security</span>
-                <span class="time">2026-12-28 12:03</span>
+                <span class="time">2026-12-29 12:04</span>
             </div>
         </div>
 </div>
@@ -240,6 +237,24 @@
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/11/venus-sounds-nasa.jpg?fit=1096%2C1096&amp;quality=89&amp;ssl=1" alt="In 1945, a US battleship opened fire on Venus" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-arrow-right"></span>
+                <span class="title"><a href="https://boingboing.net/2026/12/29/army-shot-down-venus.html" target="_blank">In 1945, a US battleship opened fire on Venus</a></span>
+                <span class="feed">Boing Boing</span>
+                <span class="time">2026-12-29 17:52</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://kotaku.com/app/uploads/2026/12/marbles-1280x706.jpg" alt="Twitch Racing Game Plummets To Just 11-Percent Positive Rating On Steam After Embracing AI: ‘I Won’t Abandon Tools That Help Our Team’" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://kotaku.com/twitch-racing-game-plummets-to-just-11-percent-positive-rating-on-steam-after-embracing-ai-i-wont-abandon-tools-that-help-our-team-2001014500" target="_blank">Twitch Racing Game Plummets To Just 11-Percent Positive Rating On Steam After Embracing AI: ‘I Won’t Abandon Tools That Help Our Team’</a></span>
+                <span class="feed">Kotaku</span>
+                <span class="time">2026-12-29 17:50</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://gizmodo.com/app/uploads/2026/12/Freenet-Decentralized-Web-Launch-1280x853.jpg" alt="Decentralized Web Alternative Freenet Launches Version 1.0 After 27 Years of Development" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -276,15 +291,6 @@
                 <span class="time">2026-12-28 19:34</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://gizmodo.com/app/uploads/2026/12/Southern-California-December-2026-Floods-1280x853.jpeg" alt="Dual Storms Threaten Both US Coasts This Week—With Some Towns Facing ‘Impossible Travel’" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-computer"></span>
-                <span class="title"><a href="https://gizmodo.com/dual-storms-threaten-both-us-coasts-this-week-with-some-towns-facing-impossible-travel-2000857218" target="_blank">Dual Storms Threaten Both US Coasts This Week—With Some Towns Facing ‘Impossible Travel’</a></span>
-                <span class="feed">Gizmodo</span>
-                <span class="time">2026-12-28 19:10</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
@@ -308,22 +314,13 @@
                 <span class="time">2026-12-28 21:17</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://www.smbc-comics.com/comics/1798459459-20261228.webp" alt="Saturday Morning Breakfast Cereal - Lean In" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-smile"></span>
-                <span class="title"><a href="https://www.smbc-comics.com/comic/lean-in" target="_blank">Saturday Morning Breakfast Cereal - Lean In</a></span>
-                <span class="feed">Saturday Morning Breakfast Cereal</span>
-                <span class="time">2026-12-28 12:05</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 27 | Last 24h: 32 | Total Sources: 41 | With Images: 276 |
-        Last Updated: 10:12 UTC
+        Displayed: 27 | Last 24h: 37 | Total Sources: 41 | With Images: 276 |
+        Last Updated: 18:23 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
