@@ -1,37 +1,39 @@
-<!-- Processing 54 RSS feeds at 2026-12-29 02:40:41 UTC -->
+<!-- Processing 54 RSS feeds at 2026-12-29 10:12:15 UTC -->
 <!-- Processing: XKCD -->
 <!-- Processing: Saturday Morning Breakfast Cereal -->
-<!-- Processing: Garfield -->
+<!-- Processing: Penny Arcade -->
+<!-- Processing: Poorly Drawn Lines -->
 <!-- Processing: Dilbert -->
-<!-- Processing: Questionable Content -->
-<!-- Processing: Girl Genius -->
-<!-- Processing: CNN Top Stories -->
 <!-- Processing: CNN Breaking News -->
-<!-- Processing: BBC World News -->
-<!-- Processing: Al Jazeera Breaking News -->
+<!-- Processing: BBC Breaking News -->
 <!-- Processing: NPR News -->
-<!-- Processing: Reuters Top News -->
+<!-- Processing: CBC News -->
+<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
+<!-- Processing: Guardian World News -->
 <!-- Processing: TechCrunch -->
 <!-- Processing: The Verge -->
-<!-- Processing: O'Reilly Radar -->
-<!-- Processing: WIRED -->
 <!-- Processing: Slashdot -->
 <!-- Processing: Lobsters Python -->
 <!-- Processing: Hacker News -->
-<!-- Processing: Dev.to -->
+<!-- Processing: StackOverflow Blog -->
 <!-- Processing: Phoronix Linux News -->
-<!-- Processing: OMG! Ubuntu -->
-<!-- Processing: DistroWatch -->
+<!-- Processing: Linux.com -->
 <!-- Processing: Red Hat Blog -->
-<!-- Processing: GitHub Blog -->
+<!-- Processing: Ubuntu Blog -->
 <!-- Processing: InfoQ -->
 <!-- Processing: DZone -->
+<!-- Processing: Martin Fowler -->
+<!-- Processing: Coding Horror -->
+<!-- Processing: The Pragmatic Engineer -->
+<!-- Processing: Gizmodo -->
 <!-- Processing: Kotaku -->
 <!-- Processing: Boing Boing -->
-<!-- Generated 14 new posts out of 29 feeds processed -->
+<!-- Processing: Krebs on Security -->
+<!-- Processing: Schneier on Security -->
+<!-- Generated 11 new posts out of 30 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">Info Ink Daily</h1>
-    <div class="newspaper-date">Tuesday, December 29, 2026 - 02:40 UTC</div>
+    <h1 class="newspaper-title">The Tech Tribune</h1>
+    <div class="newspaper-date">Tuesday, December 29, 2026 - 10:12 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -47,6 +49,24 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-radio"></span>
+                <span class="title"><a href="https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny" target="_blank">Red Cross deal renews scrutiny over Trump&#x27;s presidential library foundation donations</a></span>
+                <span class="feed">NPR Topics: News</span>
+                <span class="time">2026-12-29 10:00</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b7c/live/559ae600-02ce-11f2-abcf-c1c05d62fe1b.jpg" alt="Small boat arrivals fell in 2026 - what might be behind the drop?" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-flag"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss" target="_blank">Small boat arrivals fell in 2026 - what might be behind the drop?</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2026-12-29 05:48</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -81,24 +101,6 @@
                 <span class="title"><a href="https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss" target="_blank">UK &#x27;concerned&#x27; after US military strike on Cuba</a></span>
                 <span class="feed">BBC News</span>
                 <span class="time">2026-12-28 19:40</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine" target="_blank">Trump invokes the Monroe Doctrine to justify attacking Cuba. Here&#x27;s its history</a></span>
-                <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-12-28 19:34</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798470322469_nbc_spec_trump_cuba_strike_success_261228_S3_1920x1080-896x9k.jpg" alt="Trump defends Cuba strike, says weapons program was &#x27;direct threat to our homeland&#x27;" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-broadcast-tower"></span>
-                <span class="title"><a href="https://www.nbcnews.com/video/trump-defends-cuba-strike-saying-weapons-program-was-direct-threat-to-our-homeland-275953221841" target="_blank">Trump defends Cuba strike, says weapons program was &#x27;direct threat to our homeland&#x27;</a></span>
-                <span class="feed">NBC News Top Stories</span>
-                <span class="time">2026-12-28 15:05</span>
             </div>
         </div>
 </div>
@@ -143,19 +145,19 @@
             </div>
         </div>
 <div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Claude Desktop Quietly Ran Hidden System Checks On Users&#x27; PCs" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Scientists Discover Cosmic &#x27;Giant Ring&#x27; That May Be Too Big To Exist" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://yro.slashdot.org/story/26/12/28/2224211/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Claude Desktop Quietly Ran Hidden System Checks On Users&#x27; PCs</a></span>
+                <span class="title"><a href="https://science.slashdot.org/story/26/12/29/012207/scientists-discover-cosmic-giant-ring-that-may-be-too-big-to-exist?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Scientists Discover Cosmic &#x27;Giant Ring&#x27; That May Be Too Big To Exist</a></span>
                 <span class="feed">Slashdot</span>
                 
             </div>
         </div>
 <div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Singapore Charges Megaspeed Over Alleged Illegal Transfers of Nvidia AI Chips" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Claude Desktop Quietly Ran Hidden System Checks On Users&#x27; PCs" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://yro.slashdot.org/story/26/12/28/1837237/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Singapore Charges Megaspeed Over Alleged Illegal Transfers of Nvidia AI Chips</a></span>
+                <span class="title"><a href="https://yro.slashdot.org/story/26/12/28/2224211/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Claude Desktop Quietly Ran Hidden System Checks On Users&#x27; PCs</a></span>
                 <span class="feed">Slashdot</span>
                 
             </div>
@@ -165,6 +167,24 @@
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">Development</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://res.infoq.com/news/2026/12/lightpanda-1-zig-browser/en/headerimage/generatedHeaderImage-1798034716585.jpg" alt="Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-info-circle"></span>
+                <span class="title"><a href="https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation</a></span>
+                <span class="feed">InfoQ</span>
+                <span class="time">2026-12-29 06:03</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-stack-overflow"></span>
+                <span class="title"><a href="https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/" target="_blank">What about Bob? The coding agent with governance baked in</a></span>
+                <span class="feed">Stack Overflow Blog</span>
+                <span class="time">2026-12-29 05:40</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -184,6 +204,15 @@
             </div>
         </div>
 <div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-y"></span>
+                <span class="title"><a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" target="_blank">Removing a fraud prevention test from Claude</a></span>
+                <span class="feed">Hacker News</span>
+                <span class="time">2026-12-29 01:18</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2011/01/CoverGloobus5.jpg?resize=406%2C232&amp;ssl=1" alt="Linux music widget CoverGloobus recreated as a GNOME extension" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-ubuntu"></span>
@@ -192,31 +221,18 @@
                 <span class="time">2026-12-29 01:14</span>
             </div>
         </div>
+</div>
+</div>
+<div class="news-section security-news" id="security">
+<h2 class="section-header">Security</h2>
+<div class="stories-container">
 <div class="story">
             
             <div class="story-content">
-                <span class="fa fa-fw fa-code"></span>
-                <span class="title"><a href="https://dev.to/kuttydevil/an-infinite-redirect-loop-was-hiding-15-pages-from-every-crawler-41og" target="_blank">An infinite redirect loop was hiding 15 pages from every crawler</a></span>
-                <span class="feed">DEV Community</span>
-                <span class="time">2026-12-28 19:41</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://res.infoq.com/news/2026/12/java-news-roundup-dec21-2026/en/headerimage/java-news-roundup-1798483790390.jpeg" alt="Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-info-circle"></span>
-                <span class="title"><a href="https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey</a></span>
-                <span class="feed">InfoQ</span>
-                <span class="time">2026-12-28 19:00</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-y"></span>
-                <span class="title"><a href="https://github.com/fournarin/claymation" target="_blank">Claymation with Three.js</a></span>
-                <span class="feed">Hacker News</span>
-                <span class="time">2026-12-28 16:52</span>
+                <span class="fa fa-fw fa-lock"></span>
+                <span class="title"><a href="https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html" target="_blank">Backdoor in Debian Linux</a></span>
+                <span class="feed">Schneier on Security</span>
+                <span class="time">2026-12-28 12:03</span>
             </div>
         </div>
 </div>
@@ -224,6 +240,15 @@
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://gizmodo.com/app/uploads/2026/12/Freenet-Decentralized-Web-Launch-1280x853.jpg" alt="Decentralized Web Alternative Freenet Launches Version 1.0 After 27 Years of Development" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/decentralized-web-alternative-freenet-launches-version-1-0-after-27-years-of-development-2000857339" target="_blank">Decentralized Web Alternative Freenet Launches Version 1.0 After 27 Years of Development</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2026-12-29 10:00</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/Can-you-see-the-house-1.jpg?fit=1280%2C720&amp;quality=89&amp;ssl=1" alt="Online Magic Eye-style stereogram generator" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -266,6 +291,15 @@
 <h2 class="section-header">Daily Comics</h2>
 <div class="stories-container">
 <div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://www.penny-arcade.com/news/post/2026/12/28/mr-mysterioso" target="_blank">Mr. Mysterioso</a></span>
+                <span class="feed">Penny Arcade</span>
+                <span class="time">2026-12-28 22:56</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://www.questionablecontent.net/comics/5992.png" alt="DIRECTEMBER: hair today, gone tomorrow" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-music"></span>
@@ -283,22 +317,13 @@
                 <span class="time">2026-12-28 12:05</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://www.penny-arcade.com/comic/2026/12/28/mr-mysterioso" target="_blank">Mr. Mysterioso</a></span>
-                <span class="feed">Penny Arcade</span>
-                <span class="time">2026-12-28 08:01</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 25 | Last 24h: 30 | Total Sources: 41 | With Images: 280 |
-        Last Updated: 02:40 UTC
+        Displayed: 27 | Last 24h: 32 | Total Sources: 41 | With Images: 276 |
+        Last Updated: 10:12 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
