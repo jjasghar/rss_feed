@@ -1,36 +1,35 @@
-<!-- Processing 54 RSS feeds at 2026-12-30 20:28:22 UTC -->
+<!-- Processing 54 RSS feeds at 2026-12-31 01:23:53 UTC -->
+<!-- Processing: XKCD -->
 <!-- Processing: Saturday Morning Breakfast Cereal -->
 <!-- Processing: Penny Arcade -->
-<!-- Processing: Questionable Content -->
-<!-- Processing: CNN Breaking News -->
+<!-- Processing: Garfield -->
+<!-- Processing: Girl Genius -->
+<!-- Processing: Dinosaur Comics -->
 <!-- Processing: BBC Breaking News -->
-<!-- Processing: Al Jazeera Breaking News -->
-<!-- Processing: NPR News -->
-<!-- Processing: CBC News -->
-<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
-<!-- Processing: Sky News World -->
-<!-- Processing: The Verge -->
+<!-- Processing: Reuters World News -->
+<!-- Processing: Associated Press Breaking -->
+<!-- Processing: ABC News Breaking -->
+<!-- Processing: NBC News Breaking -->
+<!-- Processing: Guardian World News -->
 <!-- Processing: Ars Technica -->
+<!-- Processing: O'Reilly Radar -->
 <!-- Processing: WIRED -->
-<!-- Processing: Hacker News -->
+<!-- Processing: Slashdot -->
 <!-- Processing: Dev.to -->
-<!-- Processing: StackOverflow Blog -->
 <!-- Processing: Phoronix Linux News -->
 <!-- Processing: It's FOSS -->
-<!-- Processing: Linux.com -->
+<!-- Processing: OMG! Ubuntu -->
 <!-- Processing: Red Hat Blog -->
+<!-- Processing: Ubuntu Blog -->
 <!-- Processing: GitHub Blog -->
-<!-- Processing: InfoQ -->
-<!-- Processing: DZone -->
-<!-- Processing: Martin Fowler -->
-<!-- Processing: Coding Horror -->
+<!-- Processing: GitLab Blog -->
 <!-- Processing: The Pragmatic Engineer -->
-<!-- Processing: Lifehacker -->
-<!-- Processing: Kotaku -->
-<!-- Generated 20 new posts out of 27 feeds processed -->
+<!-- Processing: Boing Boing -->
+<!-- Processing: Schneier on Security -->
+<!-- Generated 8 new posts out of 27 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">Digital Dispatch</h1>
-    <div class="newspaper-date">Wednesday, December 30, 2026 - 20:28 UTC</div>
+    <h1 class="newspaper-title">News Nugget Herald</h1>
+    <div class="newspaper-date">Thursday, December 31, 2026 - 01:23 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -46,6 +45,24 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798677253263_nn_stp_rose_parade_postponed_261230_S3_1920x1080-6bp9r2.jpg" alt="Powerful storm brings catastrophic floods &amp; snow" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-broadcast-tower"></span>
+                <span class="title"><a href="https://www.nbcnews.com/nightly-news/video/powerful-storm-brings-catastrophic-floods-snow-276120645712" target="_blank">Powerful storm brings catastrophic floods &amp; snow</a></span>
+                <span class="feed">NBC News Top Stories</span>
+                <span class="time">2026-12-31 00:34</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://s.abcnews.com/images/US/california-road-flood-ap-jt-261230_1798672337326_hpMain_4x3t_384.jpg" alt="Rose Parade postponed as California faces storms bringing life-threatening flooding" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-tv"></span>
+                <span class="title"><a href="https://abcnews.com/US/yosemite-close-storm-expected-drench-california/story?id=139254888" target="_blank">Rose Parade postponed as California faces storms bringing life-threatening flooding</a></span>
+                <span class="feed">ABC News: Top Stories</span>
+                <span class="time">2026-12-31 00:22</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d979/live/91890100-044b-11f2-843a-090f7c71d401.jpg" alt="Storm Eric to bring New Year&#x27;s Day snow to parts of England and Wales" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -82,29 +99,20 @@
                 <span class="time">2026-12-30 13:33</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report?traffic_source=rss" target="_blank">How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report</a></span>
-                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-12-30 12:53</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting" target="_blank">Lawmakers question Cuba&#x27;s drone threat. And, Trump&#x27;s D.C. projects</a></span>
-                <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-12-30 12:46</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">Technology</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/spinal1-500x500-1798661420.jpg" alt="Do drummers face higher death risk? An analysis of the Spinal Tap curse" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-cog"></span>
+                <span class="title"><a href="https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/" target="_blank">Do drummers face higher death risk? An analysis of the Spinal Tap curse</a></span>
+                <span class="feed">Ars Technica</span>
+                <span class="time">2026-12-30 21:07</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/fourpanel-500x500.jpg" alt="The Trump Administration doesn&#x27;t have a science policy; it has four" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -150,20 +158,29 @@
                 <span class="time">2026-12-30 11:30</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://media.wired.com/photos/6b2ab503b2b59eb4429987ae/master/pass/Trump-UAP-Roundup-Science.jpg" alt="Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-bolt"></span>
-                <span class="title"><a href="https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/" target="_blank">Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’</a></span>
-                <span class="feed">WIRED</span>
-                <span class="time">2026-12-30 11:30</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">Development</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-code"></span>
+                <span class="title"><a href="https://dev.to/jensencole5829/python-feature-flag-control-for-nightly-log-search-with-a-safe-fallback-2a3g" target="_blank">Python Feature Flag Control for Nightly Log Search (With a Safe Fallback)</a></span>
+                <span class="feed">DEV Community</span>
+                <span class="time">2026-12-31 01:22</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-linux"></span>
+                <span class="title"><a href="https://www.phoronix.com/news/Box64-0.4.6-Released" target="_blank">Box64 0.4.6 Released With Scalability Fixes, Better Non-4K Pagesize Handling</a></span>
+                <span class="feed">Phoronix</span>
+                <span class="time">2026-12-31 00:05</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdl9a0sgx8zmitosfbcu3.jpg" alt="Votre URL encodée dans un QR code est-elle trop longue ? Paramètres, encodage et redirections sans casser le scan" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -171,6 +188,15 @@
                 <span class="title"><a href="https://dev.to/kasi_lamine/votre-url-encodee-dans-un-qr-code-est-elle-trop-longue-parametres-encodage-et-redirections-sans-1i2j" target="_blank">Votre URL encodée dans un QR code est-elle trop longue ? Paramètres, encodage et redirections sans casser le scan</a></span>
                 <span class="feed">DEV Community</span>
                 <span class="time">2026-12-30 20:23</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2026/12/stamp-hero.webp?resize=406%2C232&amp;ssl=1" alt="Stamp, a new GTK4 e-mail client, sees its first official release" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-ubuntu"></span>
+                <span class="title"><a href="https://www.omgubuntu.co.uk/2026/12/stamp-mail-client-linux-flathub" target="_blank">Stamp, a new GTK4 e-mail client, sees its first official release</a></span>
+                <span class="feed">OMG! Ubuntu</span>
+                <span class="time">2026-12-30 20:11</span>
             </div>
         </div>
 <div class="story">
@@ -191,38 +217,20 @@
                 <span class="time">2026-12-30 17:00</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-y"></span>
-                <span class="title"><a href="https://ladybird.org/posts/windows-alpha/" target="_blank">Ladybird is now available for Windows</a></span>
-                <span class="feed">Hacker News</span>
-                <span class="time">2026-12-30 16:50</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-ubuntu"></span>
-                <span class="title"><a href="https://feed.itsfoss.com/link/24361/17578837/local-ai-weekly-16" target="_blank">Local AI Weekly #16: Small Enough to Keep</a></span>
-                <span class="feed">It's FOSS</span>
-                <span class="time">2026-12-30 16:39</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-wrench"></span>
-                <span class="title"><a href="https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech" target="_blank">Creating your own luck in the tech industry with swyx</a></span>
-                <span class="feed">The Pragmatic Engineer</span>
-                <span class="time">2026-12-30 16:11</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/baker.jpg?fit=1034%2C654&amp;quality=89&amp;ssl=1" alt="Alabama&#x27;s suspended Chief Justice wants her gavel back" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-arrow-right"></span>
+                <span class="title"><a href="https://boingboing.net/2026/12/30/alabamas-suspended-chief-justice-wants-her-gavel-back.html" target="_blank">Alabama&#x27;s suspended Chief Justice wants her gavel back</a></span>
+                <span class="feed">Boing Boing</span>
+                <span class="time">2026-12-30 23:31</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://lifehacker.com/imagery/articles/01MB450DJ4RHWP0T22MN975GV5/hero-image.png" alt="The Best Ways to Insulate Your Windows for Winter (and Two Things You Shouldn&#x27;t Do)" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -250,33 +258,6 @@
                 <span class="time">2026-12-30 04:50</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/Wang-in-2025.-Photo-Meta.jpg?fit=1254%2C844&amp;quality=89&amp;ssl=1" alt="Meta AI chief: humans are &quot;retards&quot; and AI labs will soon &quot;control the global economy&quot;" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-arrow-right"></span>
-                <span class="title"><a href="https://boingboing.net/2026/12/29/meta-ai-chief-humans-are-retards-and-ai-labs-will-soon-control-the-global-economy.html" target="_blank">Meta AI chief: humans are &quot;retards&quot; and AI labs will soon &quot;control the global economy&quot;</a></span>
-                <span class="feed">Boing Boing</span>
-                <span class="time">2026-12-30 00:02</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://gizmodo.com/app/uploads/2026/12/Ahsoka-S2-sabine-saber-1280x853.jpg" alt="Dave Filoni Doesn’t Feel Like He’s Repeating Himself With ‘Ahsoka’" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-computer"></span>
-                <span class="title"><a href="https://gizmodo.com/dave-filoni-doesnt-feel-like-hes-repeating-himself-with-ahsoka-2000858466" target="_blank">Dave Filoni Doesn’t Feel Like He’s Repeating Himself With ‘Ahsoka’</a></span>
-                <span class="feed">Gizmodo</span>
-                <span class="time">2026-12-29 23:30</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://kotaku.com/app/uploads/2026/12/Surprises-2026-1280x720.jpg" alt="The 15 Best Gaming Surprises In 2026" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://kotaku.com/the-15-best-gaming-surprises-in-2026-2001013086" target="_blank">The 15 Best Gaming Surprises In 2026</a></span>
-                <span class="feed">Kotaku</span>
-                <span class="time">2026-12-29 23:00</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
@@ -300,22 +281,13 @@
                 <span class="time">2026-12-30 16:20</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://www.questionablecontent.net/comics/5993.png" alt="DIRECTEMBER: mommmm" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-music"></span>
-                <span class="title"><a href="https://questionablecontent.net/view.php?comic=5993" target="_blank">DIRECTEMBER: mommmm</a></span>
-                <span class="feed">QC RSS v2</span>
-                <span class="time">2026-12-29 20:36</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 27 | Last 24h: 42 | Total Sources: 41 | With Images: 278 |
-        Last Updated: 20:28 UTC
+        Displayed: 24 | Last 24h: 39 | Total Sources: 41 | With Images: 280 |
+        Last Updated: 01:23 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
