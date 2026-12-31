@@ -1,35 +1,35 @@
-<!-- Processing 54 RSS feeds at 2026-12-31 01:23:53 UTC -->
-<!-- Processing: XKCD -->
+<!-- Processing 54 RSS feeds at 2026-12-31 08:44:08 UTC -->
 <!-- Processing: Saturday Morning Breakfast Cereal -->
 <!-- Processing: Penny Arcade -->
-<!-- Processing: Garfield -->
-<!-- Processing: Girl Genius -->
+<!-- Processing: Poorly Drawn Lines -->
+<!-- Processing: Cyanide & Happiness -->
+<!-- Processing: Questionable Content -->
 <!-- Processing: Dinosaur Comics -->
 <!-- Processing: BBC Breaking News -->
+<!-- Processing: NPR News -->
+<!-- Processing: CBC News -->
+<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
+<!-- Processing: Reuters Top News -->
 <!-- Processing: Reuters World News -->
 <!-- Processing: Associated Press Breaking -->
-<!-- Processing: ABC News Breaking -->
-<!-- Processing: NBC News Breaking -->
 <!-- Processing: Guardian World News -->
+<!-- Processing: Sky News World -->
 <!-- Processing: Ars Technica -->
-<!-- Processing: O'Reilly Radar -->
-<!-- Processing: WIRED -->
 <!-- Processing: Slashdot -->
+<!-- Processing: Hacker News -->
 <!-- Processing: Dev.to -->
-<!-- Processing: Phoronix Linux News -->
-<!-- Processing: It's FOSS -->
-<!-- Processing: OMG! Ubuntu -->
+<!-- Processing: Linux.com -->
 <!-- Processing: Red Hat Blog -->
 <!-- Processing: Ubuntu Blog -->
-<!-- Processing: GitHub Blog -->
-<!-- Processing: GitLab Blog -->
 <!-- Processing: The Pragmatic Engineer -->
+<!-- Processing: Lifehacker -->
+<!-- Processing: Gizmodo -->
+<!-- Processing: Kotaku -->
 <!-- Processing: Boing Boing -->
-<!-- Processing: Schneier on Security -->
-<!-- Generated 8 new posts out of 27 feeds processed -->
+<!-- Generated 12 new posts out of 26 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">News Nugget Herald</h1>
-    <div class="newspaper-date">Thursday, December 31, 2026 - 01:23 UTC</div>
+    <h1 class="newspaper-title">Digital Dispatch</h1>
+    <div class="newspaper-date">Thursday, December 31, 2026 - 08:44 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -45,6 +45,24 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-shield"></span>
+                <span class="title"><a href="https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading" target="_blank">After 30 years, is the ANC’s domination of South African politics fading?</a></span>
+                <span class="feed">World news | The Guardian</span>
+                <span class="time">2026-12-31 06:00</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://e3.365dm.com/26/12/1920x1080/skynews-ukraine-russia_7444896.jpg?20261231033743" alt="New Year ceasefire between Russia and Ukraine takes effect" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-satellite"></span>
+                <span class="title"><a href="https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815" target="_blank">New Year ceasefire between Russia and Ukraine takes effect</a></span>
+                <span class="feed">World News - Breaking international news and headlines | Sky News</span>
+                <span class="time">2026-12-31 02:02</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798677253263_nn_stp_rose_parade_postponed_261230_S3_1920x1080-6bp9r2.jpg" alt="Powerful storm brings catastrophic floods &amp; snow" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -64,39 +82,21 @@
             </div>
         </div>
 <div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d979/live/91890100-044b-11f2-843a-090f7c71d401.jpg" alt="Storm Eric to bring New Year&#x27;s Day snow to parts of England and Wales" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ba4/live/51cc2870-0447-11f2-83aa-1be806eb3ef7.png" alt="Wallace &amp; Gromit&#x27;s Nick Park, Strictly&#x27;s Shirley Ballas and F1 star Lando Norris lead New Year Honours list" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-flag"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss" target="_blank">Storm Eric to bring New Year&#x27;s Day snow to parts of England and Wales</a></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss" target="_blank">Wallace &amp; Gromit&#x27;s Nick Park, Strictly&#x27;s Shirley Ballas and F1 star Lando Norris lead New Year Honours list</a></span>
                 <span class="feed">BBC News</span>
-                <span class="time">2026-12-30 20:19</span>
+                <span class="time">2026-12-30 23:56</span>
             </div>
         </div>
 <div class="story">
             
             <div class="story-content">
                 <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather" target="_blank">California will ring in the New Year with heavy rain and snow</a></span>
+                <span class="title"><a href="https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch" target="_blank">Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows</a></span>
                 <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-12-30 19:57</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss" target="_blank">Jerusalem Daily: Israel joins UNICEF after killing children in Gaza</a></span>
-                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-12-30 19:32</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://e3.365dm.com/26/12/1920x1080/skynews-ukraine-russia-ukrainian_7444434.jpg?20261230143141" alt="Russia and Ukraine exchange prisoners ahead of New Year ceasefires" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-satellite"></span>
-                <span class="title"><a href="https://news.sky.com/story/russia-and-ukraine-exchange-prisoners-ahead-of-new-year-ceasefires-13628635" target="_blank">Russia and Ukraine exchange prisoners ahead of New Year ceasefires</a></span>
-                <span class="feed">World News - Breaking international news and headlines | Sky News</span>
-                <span class="time">2026-12-30 13:33</span>
+                <span class="time">2026-12-30 22:44</span>
             </div>
         </div>
 </div>
@@ -167,6 +167,24 @@
             
             <div class="story-content">
                 <span class="fa fa-fw fa-code"></span>
+                <span class="title"><a href="https://dev.to/cynxio/you-woke-up-inside-a-claw-machine-3anj" target="_blank">You woke up inside a claw machine</a></span>
+                <span class="feed">DEV Community</span>
+                <span class="time">2026-12-31 08:42</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-y"></span>
+                <span class="title"><a href="https://symbolic.software/blog/2026-12-30-whatsapp/" target="_blank">WhatsApp&#x27;s Metadata Collection Undermines End-to-End Encryption</a></span>
+                <span class="feed">Hacker News</span>
+                <span class="time">2026-12-31 06:05</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-code"></span>
                 <span class="title"><a href="https://dev.to/jensencole5829/python-feature-flag-control-for-nightly-log-search-with-a-safe-fallback-2a3g" target="_blank">Python Feature Flag Control for Nightly Log Search (With a Safe Fallback)</a></span>
                 <span class="feed">DEV Community</span>
                 <span class="time">2026-12-31 01:22</span>
@@ -199,29 +217,29 @@
                 <span class="time">2026-12-30 20:11</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/review/nvidia-nouveau-eoy2026" target="_blank">Open-Source Nouveau + NVK Around 60% The Performance Of NVIDIA&#x27;s Driver For 2026</a></span>
-                <span class="feed">Phoronix</span>
-                <span class="time">2026-12-30 18:45</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://res.infoq.com/news/2026/12/uber-data-lake-migration/en/headerimage/uber-breach-mfa-fatigue-1798646340918.jpeg" alt="Uber Migrates its Huge Data Lake to the Cloud Without Halting Production" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-info-circle"></span>
-                <span class="title"><a href="https://www.infoq.com/news/2026/12/uber-data-lake-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">Uber Migrates its Huge Data Lake to the Cloud Without Halting Production</a></span>
-                <span class="feed">InfoQ</span>
-                <span class="time">2026-12-30 17:00</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/02/musk.jpeg?fit=1200%2C675&amp;quality=89&amp;ssl=1" alt="Grok copied from Claude until Anthropic cut it off" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-arrow-right"></span>
+                <span class="title"><a href="https://boingboing.net/2026/12/30/grok-copied-from-claude-until-anthropic-cut-it-off.html" target="_blank">Grok copied from Claude until Anthropic cut it off</a></span>
+                <span class="feed">Boing Boing</span>
+                <span class="time">2026-12-31 03:44</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://gizmodo.com/app/uploads/2026/11/nsa-headquarters-fort-meade-1280x853.jpg" alt="NSA Discloses AI-Fueled Encryption Discoveries Affect Widely Used P-256 Algorithm, Others" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/nsa-discloses-ai-fueled-encryption-discoveries-affect-widely-used-p-256-algorithm-others-2000859164" target="_blank">NSA Discloses AI-Fueled Encryption Discoveries Affect Widely Used P-256 Algorithm, Others</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2026-12-31 02:48</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/baker.jpg?fit=1034%2C654&amp;quality=89&amp;ssl=1" alt="Alabama&#x27;s suspended Chief Justice wants her gavel back" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -229,6 +247,24 @@
                 <span class="title"><a href="https://boingboing.net/2026/12/30/alabamas-suspended-chief-justice-wants-her-gavel-back.html" target="_blank">Alabama&#x27;s suspended Chief Justice wants her gavel back</a></span>
                 <span class="feed">Boing Boing</span>
                 <span class="time">2026-12-30 23:31</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://kotaku.com/app/uploads/2026/12/ss_a412962bf4c95e15ced96cf9a495e836f5388ce8.1920x1080-1280x720.jpg" alt="That Jurassic Park Survival Horror Game Is Still Coming As CEO Admits He’s ‘A Little Frustrated’ By How Long It’s Taking" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://kotaku.com/that-jurassic-park-survival-horror-game-is-still-coming-as-ceo-admits-hes-a-little-frustrated-by-how-long-its-taking-2001014971" target="_blank">That Jurassic Park Survival Horror Game Is Still Coming As CEO Admits He’s ‘A Little Frustrated’ By How Long It’s Taking</a></span>
+                <span class="feed">Kotaku</span>
+                <span class="time">2026-12-30 23:26</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://lifehacker.com/imagery/articles/01MB4DG0GMB0J6EFJH06NVNETH/hero-image.jpg" alt="The Out-of-Touch Adults&#x27; Guide to Kid Culture: The Top Memes of 2026" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-life-ring"></span>
+                <span class="title"><a href="https://lifehacker.com/entertainment/top-memes-of-2026?utm_medium=RSS" target="_blank">The Out-of-Touch Adults&#x27; Guide to Kid Culture: The Top Memes of 2026</a></span>
+                <span class="feed">Lifehacker</span>
+                <span class="time">2026-12-30 21:52</span>
             </div>
         </div>
 <div class="story">
@@ -240,29 +276,20 @@
                 <span class="time">2026-12-30 20:00</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://kotaku.com/app/uploads/2026/12/Twitch-banner-with-TotalBiscuit-LUL-emote-1280x720.jpg" alt="TotalBiscuit’s Widow Condems Twitch’s ‘Ghoulish’ New Lootbox-Style Emotes Based On Her Deceased Husband’s Likeness" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://kotaku.com/totalbiscuits-widow-condems-twitchs-ghoulish-new-lootbox-style-emotes-based-on-her-deceased-husbands-likeness-2001014840" target="_blank">TotalBiscuit’s Widow Condems Twitch’s ‘Ghoulish’ New Lootbox-Style Emotes Based On Her Deceased Husband’s Likeness</a></span>
-                <span class="feed">Kotaku</span>
-                <span class="time">2026-12-30 19:49</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://gizmodo.com/app/uploads/2026/12/trump-red-hat-1280x853.jpg" alt="Federal Court Finds Yes, It Is Likely Illegal for Trump to Charge $100K a Month to Read His Posts Early" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-computer"></span>
-                <span class="title"><a href="https://gizmodo.com/federal-court-finds-yes-it-is-likely-illegal-for-trump-to-charge-100k-a-month-to-read-his-posts-early-2000858557" target="_blank">Federal Court Finds Yes, It Is Likely Illegal for Trump to Charge $100K a Month to Read His Posts Early</a></span>
-                <span class="feed">Gizmodo</span>
-                <span class="time">2026-12-30 04:50</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
 <h2 class="section-header">Daily Comics</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://www.questionablecontent.net/comics/5994.png" alt="DIRECTEMBER: rough sleeper" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-music"></span>
+                <span class="title"><a href="https://questionablecontent.net/view.php?comic=5994" target="_blank">DIRECTEMBER: rough sleeper</a></span>
+                <span class="feed">QC RSS v2</span>
+                <span class="time">2026-12-30 21:58</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -286,8 +313,8 @@
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 24 | Last 24h: 39 | Total Sources: 41 | With Images: 280 |
-        Last Updated: 01:23 UTC
+        Displayed: 27 | Last 24h: 44 | Total Sources: 41 | With Images: 282 |
+        Last Updated: 08:44 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
