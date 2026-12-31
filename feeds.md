@@ -1,31 +1,33 @@
-<!-- Processing 54 RSS feeds at 2026-12-31 16:51:27 UTC -->
-<!-- Processing: Saturday Morning Breakfast Cereal -->
+<!-- Processing 54 RSS feeds at 2026-12-31 22:23:13 UTC -->
+<!-- Processing: XKCD -->
 <!-- Processing: Penny Arcade -->
 <!-- Processing: Poorly Drawn Lines -->
 <!-- Processing: Garfield -->
 <!-- Processing: Dilbert -->
 <!-- Processing: Cyanide & Happiness -->
-<!-- Processing: Dinosaur Comics -->
-<!-- Processing: Al Jazeera Breaking News -->
-<!-- Processing: NPR News -->
-<!-- Processing: Associated Press Breaking -->
-<!-- Processing: ABC News Breaking -->
-<!-- Processing: NBC News Breaking -->
-<!-- Processing: TechCrunch -->
-<!-- Processing: Lobsters Python -->
-<!-- Processing: Dev.to -->
-<!-- Processing: StackOverflow Blog -->
-<!-- Processing: OMG! Ubuntu -->
+<!-- Processing: CNN Top Stories -->
+<!-- Processing: CNN Breaking News -->
+<!-- Processing: CBC News -->
+<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
+<!-- Processing: Reuters World News -->
+<!-- Processing: Guardian World News -->
+<!-- Processing: The Verge -->
+<!-- Processing: WIRED -->
+<!-- Processing: Slashdot -->
+<!-- Processing: Hacker News -->
+<!-- Processing: Phoronix Linux News -->
 <!-- Processing: DistroWatch -->
 <!-- Processing: Red Hat Blog -->
-<!-- Processing: Ubuntu Blog -->
-<!-- Processing: GitLab Blog -->
-<!-- Processing: DZone -->
+<!-- Processing: GitHub Blog -->
+<!-- Processing: Martin Fowler -->
 <!-- Processing: Lifehacker -->
-<!-- Generated 10 new posts out of 23 feeds processed -->
+<!-- Processing: Boing Boing -->
+<!-- Processing: Krebs on Security -->
+<!-- Processing: Schneier on Security -->
+<!-- Generated 11 new posts out of 24 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">Info Ink Daily</h1>
-    <div class="newspaper-date">Thursday, December 31, 2026 - 16:51 UTC</div>
+    <h1 class="newspaper-title">The Update Universe</h1>
+    <div class="newspaper-date">Thursday, December 31, 2026 - 22:23 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -103,6 +105,15 @@
 <div class="story">
             
             <div class="story-content">
+                <span class="fa fa-fw fa-laptop"></span>
+                <span class="title"><a href="https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year" target="_blank">What made California storms bad enough to postpone the Rose Parade</a></span>
+                <span class="feed">The Verge</span>
+                <span class="time">2026-12-31 19:24</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
                 <span class="fa fa-fw fa-microchip"></span>
                 <span class="title"><a href="https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/" target="_blank">The next wave of fusion power startups promise to do it cheaper and faster</a></span>
                 <span class="feed">TechCrunch</span>
@@ -110,30 +121,21 @@
             </div>
         </div>
 <div class="story">
-            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/spinal1-500x500-1798661420.jpg" alt="Do drummers face higher death risk? An analysis of the Spinal Tap curse" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://media.wired.com/photos/6b287cd6b7285d6da8c1fe13/master/pass/GettyImages-2304112659.jpg" alt="6 App Settings I Changed for a Better New Year" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
-                <span class="fa fa-fw fa-cog"></span>
-                <span class="title"><a href="https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/" target="_blank">Do drummers face higher death risk? An analysis of the Spinal Tap curse</a></span>
-                <span class="feed">Ars Technica</span>
-                <span class="time">2026-12-30 21:07</span>
+                <span class="fa fa-fw fa-bolt"></span>
+                <span class="title"><a href="https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year/" target="_blank">6 App Settings I Changed for a Better New Year</a></span>
+                <span class="feed">WIRED</span>
+                <span class="time">2026-12-31 12:00</span>
             </div>
         </div>
 <div class="story">
-            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/fourpanel-500x500.jpg" alt="The Trump Administration doesn&#x27;t have a science policy; it has four" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Ask Slashdot: Was 2026 the Year We Stopped Writing Code?" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
-                <span class="fa fa-fw fa-cog"></span>
-                <span class="title"><a href="https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/" target="_blank">The Trump Administration doesn&#x27;t have a science policy; it has four</a></span>
-                <span class="feed">Ars Technica</span>
-                <span class="time">2026-12-30 20:12</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-laptop"></span>
-                <span class="title"><a href="https://www.theverge.com/news/1063637/death-bets-prediction-market-law" target="_blank">Trump signs ban on prediction market gambling involving war and death</a></span>
-                <span class="feed">The Verge</span>
-                <span class="time">2026-12-30 18:25</span>
+                <span class="fa fa-fw fa-comments"></span>
+                <span class="title"><a href="https://ask.slashdot.org/story/26/12/31/049207/ask-slashdot-was-2026-the-year-we-stopped-writing-code?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Ask Slashdot: Was 2026 the Year We Stopped Writing Code?</a></span>
+                <span class="feed">Slashdot</span>
+                
             </div>
         </div>
 <div class="story">
@@ -160,12 +162,30 @@
 <h2 class="section-header">Development</h2>
 <div class="stories-container">
 <div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-y"></span>
+                <span class="title"><a href="https://river.ai/river-1-base" target="_blank">River-1-Base: 2.66T-parameter open-weight model</a></span>
+                <span class="feed">Hacker News</span>
+                <span class="time">2026-12-31 18:35</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvt3z39xgj3hoyyh54ukb.webp" alt="GapCover: parametric cover for weekend and earnings gaps, on Robinhood Chain testnet" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-code"></span>
                 <span class="title"><a href="https://dev.to/starksystems/gapcover-parametric-cover-for-weekend-and-earnings-gaps-on-robinhood-chain-testnet-2d3n" target="_blank">GapCover: parametric cover for weekend and earnings gaps, on Robinhood Chain testnet</a></span>
                 <span class="feed">DEV Community</span>
                 <span class="time">2026-12-31 16:45</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-linux"></span>
+                <span class="title"><a href="https://www.phoronix.com/review/intel-arc-battlemage-linux-2026" target="_blank">Intel Arc B580 Battlemage Performance Up 55% On Linux Over Last Year</a></span>
+                <span class="feed">Phoronix</span>
+                <span class="time">2026-12-31 15:23</span>
             </div>
         </div>
 <div class="story">
@@ -195,22 +215,18 @@
                 <span class="time">2026-12-31 01:52</span>
             </div>
         </div>
+</div>
+</div>
+<div class="news-section security-news" id="security">
+<h2 class="section-header">Security</h2>
+<div class="stories-container">
 <div class="story">
             
             <div class="story-content">
-                <span class="fa fa-fw fa-code"></span>
-                <span class="title"><a href="https://dev.to/jensencole5829/python-feature-flag-control-for-nightly-log-search-with-a-safe-fallback-2a3g" target="_blank">Python Feature Flag Control for Nightly Log Search (With a Safe Fallback)</a></span>
-                <span class="feed">DEV Community</span>
-                <span class="time">2026-12-31 01:22</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/news/Box64-0.4.6-Released" target="_blank">Box64 0.4.6 Released With Scalability Fixes, Better Non-4K Pagesize Handling</a></span>
-                <span class="feed">Phoronix</span>
-                <span class="time">2026-12-31 00:05</span>
+                <span class="fa fa-fw fa-lock"></span>
+                <span class="title"><a href="https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html" target="_blank">Dutch Court Bans Meta Smart Glasses</a></span>
+                <span class="feed">Schneier on Security</span>
+                <span class="time">2026-12-31 17:03</span>
             </div>
         </div>
 </div>
@@ -218,6 +234,24 @@
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/Nick-Offernan-as-Parks-and-Rec-s-Ron-Swanson.jpg?fit=1280%2C706&amp;quality=89&amp;ssl=1" alt="&quot;Awful AI Tools&quot; tracks their tricky telemetry" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-arrow-right"></span>
+                <span class="title"><a href="https://boingboing.net/2026/12/31/awful-ai-tools-tracks-their-tricky-telemetry.html" target="_blank">&quot;Awful AI Tools&quot; tracks their tricky telemetry</a></span>
+                <span class="feed">Boing Boing</span>
+                <span class="time">2026-12-31 22:09</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://lifehacker.com/imagery/articles/01MB6XKF0DM9N37W5CQPFVTQ2Z/hero-image.jpg" alt="Where to Find How Much an Empty Gym Machine Weighs" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-life-ring"></span>
+                <span class="title"><a href="https://lifehacker.com/health/how-to-find-how-much-an-empty-gym-machine-weighs?utm_medium=RSS" target="_blank">Where to Find How Much an Empty Gym Machine Weighs</a></span>
+                <span class="feed">Lifehacker</span>
+                <span class="time">2026-12-31 20:59</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://lifehacker.com/imagery/articles/01MB3VPVZWY53V9FRK223HSSW7/hero-image.jpg" alt="This Solar-Powered Garmin GPS Smartwatch Is 50% Off Right Now" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -254,24 +288,6 @@
                 <span class="time">2026-12-30 23:31</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://kotaku.com/app/uploads/2026/12/ss_a412962bf4c95e15ced96cf9a495e836f5388ce8.1920x1080-1280x720.jpg" alt="That Jurassic Park Survival Horror Game Is Still Coming As CEO Admits He’s ‘A Little Frustrated’ By How Long It’s Taking" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://kotaku.com/that-jurassic-park-survival-horror-game-is-still-coming-as-ceo-admits-hes-a-little-frustrated-by-how-long-its-taking-2001014971" target="_blank">That Jurassic Park Survival Horror Game Is Still Coming As CEO Admits He’s ‘A Little Frustrated’ By How Long It’s Taking</a></span>
-                <span class="feed">Kotaku</span>
-                <span class="time">2026-12-30 23:26</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://lifehacker.com/imagery/articles/01MB4DG0GMB0J6EFJH06NVNETH/hero-image.jpg" alt="The Out-of-Touch Adults&#x27; Guide to Kid Culture: The Top Memes of 2026" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-life-ring"></span>
-                <span class="title"><a href="https://lifehacker.com/entertainment/top-memes-of-2026?utm_medium=RSS" target="_blank">The Out-of-Touch Adults&#x27; Guide to Kid Culture: The Top Memes of 2026</a></span>
-                <span class="feed">Lifehacker</span>
-                <span class="time">2026-12-30 21:52</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
@@ -286,31 +302,13 @@
                 <span class="time">2026-12-31 16:20</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://www.questionablecontent.net/comics/5994.png" alt="DIRECTEMBER: rough sleeper" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-music"></span>
-                <span class="title"><a href="https://questionablecontent.net/view.php?comic=5994" target="_blank">DIRECTEMBER: rough sleeper</a></span>
-                <span class="feed">QC RSS v2</span>
-                <span class="time">2026-12-30 21:58</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://www.penny-arcade.com/news/post/2026/12/30/standing-room-only" target="_blank">Standing Room Only</a></span>
-                <span class="feed">Penny Arcade</span>
-                <span class="time">2026-12-30 19:06</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 27 | Last 24h: 38 | Total Sources: 41 | With Images: 282 |
-        Last Updated: 16:51 UTC
+        Displayed: 26 | Last 24h: 30 | Total Sources: 41 | With Images: 280 |
+        Last Updated: 22:23 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
