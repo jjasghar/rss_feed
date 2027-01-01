@@ -1,42 +1,36 @@
-<!-- Processing 54 RSS feeds at 2027-01-01 03:22:29 UTC -->
+<!-- Processing 54 RSS feeds at 2027-01-01 11:56:29 UTC -->
+<!-- Processing: XKCD -->
+<!-- Processing: Saturday Morning Breakfast Cereal -->
 <!-- Processing: Penny Arcade -->
 <!-- Processing: Poorly Drawn Lines -->
-<!-- Processing: Garfield -->
 <!-- Processing: Dilbert -->
-<!-- Processing: Cyanide & Happiness -->
-<!-- Processing: Questionable Content -->
 <!-- Processing: Girl Genius -->
 <!-- Processing: Dinosaur Comics -->
-<!-- Processing: CNN Top Stories -->
 <!-- Processing: CNN Breaking News -->
+<!-- Processing: BBC World News -->
 <!-- Processing: BBC Breaking News -->
+<!-- Processing: Al Jazeera Breaking News -->
+<!-- Processing: Reuters Top News -->
 <!-- Processing: Reuters World News -->
-<!-- Processing: Associated Press Breaking -->
-<!-- Processing: ABC News Breaking -->
+<!-- Processing: NBC News Breaking -->
 <!-- Processing: Guardian World News -->
+<!-- Processing: Sky News World -->
 <!-- Processing: TechCrunch -->
-<!-- Processing: O'Reilly Radar -->
+<!-- Processing: The Verge -->
 <!-- Processing: WIRED -->
-<!-- Processing: Hacker News -->
+<!-- Processing: Slashdot -->
+<!-- Processing: Lobsters Python -->
+<!-- Processing: Dev.to -->
 <!-- Processing: Phoronix Linux News -->
-<!-- Processing: OMG! Ubuntu -->
 <!-- Processing: DistroWatch -->
-<!-- Processing: Linux.com -->
 <!-- Processing: Ubuntu Blog -->
-<!-- Processing: GitHub Blog -->
 <!-- Processing: GitLab Blog -->
 <!-- Processing: DZone -->
-<!-- Processing: Martin Fowler -->
-<!-- Processing: Coding Horror -->
-<!-- Processing: The Pragmatic Engineer -->
-<!-- Processing: Gizmodo -->
-<!-- Processing: Kotaku -->
 <!-- Processing: Krebs on Security -->
-<!-- Processing: Schneier on Security -->
-<!-- Generated 8 new posts out of 34 feeds processed -->
+<!-- Generated 11 new posts out of 28 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">Feed Forward Times</h1>
-    <div class="newspaper-date">Friday, January 01, 2027 - 03:22 UTC</div>
+    <h1 class="newspaper-title">Byte-Sized Bulletin</h1>
+    <div class="newspaper-date">Friday, January 01, 2027 - 11:56 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -53,6 +47,51 @@
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
 <div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg" alt="More than 40 dead and dozens missing in Kashmir avalanche that buried village" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-earth-americas"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss" target="_blank">More than 40 dead and dozens missing in Kashmir avalanche that buried village</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2027-01-01 11:53</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-globe"></span>
+                <span class="title"><a href="https://www.aljazeera.com/video/newsfeed/2027/1/1/who-did-new-year-best-the-world-welcomes-2027?traffic_source=rss" target="_blank">Who did New Year best? The world welcomes 2027</a></span>
+                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
+                <span class="time">2027-01-01 11:37</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-shield"></span>
+                <span class="title"><a href="https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups" target="_blank">DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups</a></span>
+                <span class="feed">World news | The Guardian</span>
+                <span class="time">2027-01-01 10:45</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cd7/live/e81d33e0-05c9-11f2-8bbd-7fc3ccdec2af.jpg" alt="Energy bills rise for millions as price cap jumps by 26%" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-flag"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss" target="_blank">Energy bills rise for millions as price cap jumps by 26%</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2027-01-01 10:43</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2027_01/Thumb_NYE-sgwxqp.jpg" alt="Watch New Year’s 2027 celebrations from around the world in 3 minutes" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-broadcast-tower"></span>
+                <span class="title"><a href="https://www.nbcnews.com/video/watch-new-year-s-2027-celebrations-from-around-the-world-in-3-minutes-276160581656" target="_blank">Watch New Year’s 2027 celebrations from around the world in 3 minutes</a></span>
+                <span class="feed">NBC News Top Stories</span>
+                <span class="time">2027-01-01 00:42</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://s.abcnews.com/images/US/donald-trump-2-rt-gmh-261230_1798640722523_hpMain_4x3t_384.jpg" alt="Trump raises tariffs on Canadian cars and auto parts to 35%" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-tv"></span>
@@ -61,56 +100,20 @@
                 <span class="time">2027-01-01 00:14</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/26a8/live/2dec95f0-0449-11f2-b2f2-99ab563de293.jpg" alt="Energy bills rise for millions as new price cap kicks in" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-flag"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss" target="_blank">Energy bills rise for millions as new price cap kicks in</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2027-01-01 00:03</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://s.abcnews.com/images/US/havana-1-gty-gmh-261231_1798729259741_hpMain_4x3t_384.jpg" alt="US State Department issues rare regional warning for Caribbean after Cuba attack" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-tv"></span>
-                <span class="title"><a href="https://abcnews.com/US/us-state-department-issues-rare-regional-warning-caribbean/story?id=139281803" target="_blank">US State Department issues rare regional warning for Caribbean after Cuba attack</a></span>
-                <span class="feed">ABC News: Top Stories</span>
-                <span class="time">2026-12-31 16:38</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss" target="_blank">Al Jazeera staff honour colleague killed in Sudan drone strike</a></span>
-                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2026-12-31 16:12</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker" target="_blank">California storm disrupts New Year&#x27;s plans. And, missed chances to investigate Epstein</a></span>
-                <span class="feed">NPR Topics: News</span>
-                <span class="time">2026-12-31 12:23</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261230-europe-elections-2027-lr-d3f6c3.jpg" alt="How a looming hard-right wave could threaten Europe’s postwar order" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-broadcast-tower"></span>
-                <span class="title"><a href="https://www.nbcnews.com/world/europe/europe-far-right-elections-post-war-order-france-italy-spain-russia-rcna615135" target="_blank">How a looming hard-right wave could threaten Europe’s postwar order</a></span>
-                <span class="feed">NBC News Top Stories</span>
-                <span class="time">2026-12-31 10:00</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">Technology</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://media.wired.com/photos/6b25cac6e8a605bae26b5ded/master/pass/The-Best-Humidifiers-for-Dry-Winter-Air.jpg" alt="Best Humidifier for Home, Travel &amp; More (2026)" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-bolt"></span>
+                <span class="title"><a href="https://www.wired.com/story/best-humidifiers/" target="_blank">Best Humidifier for Home, Travel &amp; More (2026)</a></span>
+                <span class="feed">WIRED</span>
+                <span class="time">2027-01-01 11:34</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -148,19 +151,10 @@
             </div>
         </div>
 <div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Ask Slashdot: Was 2026 the Year We Stopped Writing Code?" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Scientists Turned Fish Cells Into Lasers" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://ask.slashdot.org/story/26/12/31/049207/ask-slashdot-was-2026-the-year-we-stopped-writing-code?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Ask Slashdot: Was 2026 the Year We Stopped Writing Code?</a></span>
-                <span class="feed">Slashdot</span>
-                
-            </div>
-        </div>
-<div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="New US Space Strategy Aims to &#x27;Destroy&#x27; Threats to US Space Systems" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://science.slashdot.org/story/26/12/30/0527255/new-us-space-strategy-aims-to-destroy-threats-to-us-space-systems?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">New US Space Strategy Aims to &#x27;Destroy&#x27; Threats to US Space Systems</a></span>
+                <span class="title"><a href="https://science.slashdot.org/story/26/12/30/0745256/scientists-turned-fish-cells-into-lasers?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Scientists Turned Fish Cells Into Lasers</a></span>
                 <span class="feed">Slashdot</span>
                 
             </div>
@@ -170,6 +164,24 @@
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">Development</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-linux"></span>
+                <span class="title"><a href="https://www.phoronix.com/news/Felix86-83p-Native-Performance" target="_blank">Felix86 Emulator For x86_64 Games/Apps On RISC-V Up To 83% The Native Performance</a></span>
+                <span class="feed">Phoronix</span>
+                <span class="time">2027-01-01 11:48</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-code"></span>
+                <span class="title"><a href="https://dev.to/arna07nandi/gemini-aced-44-customs-abstention-tasks-then-failed-1616-duty-valuationspublished-true-1778" target="_blank">Gemini Aced 4/4 Customs Abstention Tasks—Then Failed 16/16 Duty Valuations published: true</a></span>
+                <span class="feed">DEV Community</span>
+                <span class="time">2027-01-01 11:48</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -204,24 +216,6 @@
                 <span class="title"><a href="https://dev.to/starksystems/gapcover-parametric-cover-for-weekend-and-earnings-gaps-on-robinhood-chain-testnet-2d3n" target="_blank">GapCover: parametric cover for weekend and earnings gaps, on Robinhood Chain testnet</a></span>
                 <span class="feed">DEV Community</span>
                 <span class="time">2026-12-31 16:45</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-linux"></span>
-                <span class="title"><a href="https://www.phoronix.com/review/intel-arc-battlemage-linux-2026" target="_blank">Intel Arc B580 Battlemage Performance Up 55% On Linux Over Last Year</a></span>
-                <span class="feed">Phoronix</span>
-                <span class="time">2026-12-31 15:23</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-code"></span>
-                <span class="title"><a href="https://dev.to/cynxio/you-woke-up-inside-a-claw-machine-3anj" target="_blank">You woke up inside a claw machine</a></span>
-                <span class="feed">DEV Community</span>
-                <span class="time">2026-12-31 08:42</span>
             </div>
         </div>
 </div>
@@ -288,20 +282,20 @@
                 <span class="time">2026-12-31 14:30</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/02/musk.jpeg?fit=1200%2C675&amp;quality=89&amp;ssl=1" alt="Grok copied from Claude until Anthropic cut it off" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-arrow-right"></span>
-                <span class="title"><a href="https://boingboing.net/2026/12/30/grok-copied-from-claude-until-anthropic-cut-it-off.html" target="_blank">Grok copied from Claude until Anthropic cut it off</a></span>
-                <span class="feed">Boing Boing</span>
-                <span class="time">2026-12-31 03:44</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
 <h2 class="section-header">Daily Comics</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://www.penny-arcade.com/comic/2027/01/01/the-cult-of-the-spool" target="_blank">The Cult Of The Spool</a></span>
+                <span class="feed">Penny Arcade</span>
+                <span class="time">2027-01-01 08:01</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://www.questionablecontent.net/comics/5995.png" alt="DIRECTEMBER: danger close" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -325,8 +319,8 @@
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 27 | Last 24h: 27 | Total Sources: 41 | With Images: 280 |
-        Last Updated: 03:22 UTC
+        Displayed: 27 | Last 24h: 32 | Total Sources: 41 | With Images: 281 |
+        Last Updated: 11:56 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
