@@ -1,33 +1,42 @@
-<!-- Processing 54 RSS feeds at 2026-12-31 22:23:13 UTC -->
-<!-- Processing: XKCD -->
+<!-- Processing 54 RSS feeds at 2027-01-01 03:22:29 UTC -->
 <!-- Processing: Penny Arcade -->
 <!-- Processing: Poorly Drawn Lines -->
 <!-- Processing: Garfield -->
 <!-- Processing: Dilbert -->
 <!-- Processing: Cyanide & Happiness -->
+<!-- Processing: Questionable Content -->
+<!-- Processing: Girl Genius -->
+<!-- Processing: Dinosaur Comics -->
 <!-- Processing: CNN Top Stories -->
 <!-- Processing: CNN Breaking News -->
-<!-- Processing: CBC News -->
-<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
+<!-- Processing: BBC Breaking News -->
 <!-- Processing: Reuters World News -->
+<!-- Processing: Associated Press Breaking -->
+<!-- Processing: ABC News Breaking -->
 <!-- Processing: Guardian World News -->
-<!-- Processing: The Verge -->
+<!-- Processing: TechCrunch -->
+<!-- Processing: O'Reilly Radar -->
 <!-- Processing: WIRED -->
-<!-- Processing: Slashdot -->
 <!-- Processing: Hacker News -->
 <!-- Processing: Phoronix Linux News -->
+<!-- Processing: OMG! Ubuntu -->
 <!-- Processing: DistroWatch -->
-<!-- Processing: Red Hat Blog -->
+<!-- Processing: Linux.com -->
+<!-- Processing: Ubuntu Blog -->
 <!-- Processing: GitHub Blog -->
+<!-- Processing: GitLab Blog -->
+<!-- Processing: DZone -->
 <!-- Processing: Martin Fowler -->
-<!-- Processing: Lifehacker -->
-<!-- Processing: Boing Boing -->
+<!-- Processing: Coding Horror -->
+<!-- Processing: The Pragmatic Engineer -->
+<!-- Processing: Gizmodo -->
+<!-- Processing: Kotaku -->
 <!-- Processing: Krebs on Security -->
 <!-- Processing: Schneier on Security -->
-<!-- Generated 11 new posts out of 24 feeds processed -->
+<!-- Generated 8 new posts out of 34 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">The Update Universe</h1>
-    <div class="newspaper-date">Thursday, December 31, 2026 - 22:23 UTC</div>
+    <h1 class="newspaper-title">Feed Forward Times</h1>
+    <div class="newspaper-date">Friday, January 01, 2027 - 03:22 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -43,6 +52,24 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://s.abcnews.com/images/US/donald-trump-2-rt-gmh-261230_1798640722523_hpMain_4x3t_384.jpg" alt="Trump raises tariffs on Canadian cars and auto parts to 35%" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-tv"></span>
+                <span class="title"><a href="https://abcnews.com/Politics/trump-raises-tariffs-canadian-cars-auto-parts-35/story?id=139289412" target="_blank">Trump raises tariffs on Canadian cars and auto parts to 35%</a></span>
+                <span class="feed">ABC News: Top Stories</span>
+                <span class="time">2027-01-01 00:14</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/26a8/live/2dec95f0-0449-11f2-b2f2-99ab563de293.jpg" alt="Energy bills rise for millions as new price cap kicks in" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-flag"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss" target="_blank">Energy bills rise for millions as new price cap kicks in</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2027-01-01 00:03</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://s.abcnews.com/images/US/havana-1-gty-gmh-261231_1798729259741_hpMain_4x3t_384.jpg" alt="US State Department issues rare regional warning for Caribbean after Cuba attack" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -79,29 +106,20 @@
                 <span class="time">2026-12-31 10:00</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-shield"></span>
-                <span class="title"><a href="https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading" target="_blank">After 30 years, is the ANC’s domination of South African politics fading?</a></span>
-                <span class="feed">World news | The Guardian</span>
-                <span class="time">2026-12-31 06:00</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://e3.365dm.com/26/12/1920x1080/skynews-ukraine-russia_7444896.jpg?20261231033743" alt="New Year ceasefire between Russia and Ukraine takes effect" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-satellite"></span>
-                <span class="title"><a href="https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815" target="_blank">New Year ceasefire between Russia and Ukraine takes effect</a></span>
-                <span class="feed">World News - Breaking international news and headlines | Sky News</span>
-                <span class="time">2026-12-31 02:02</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">Technology</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-microchip"></span>
+                <span class="title"><a href="https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/" target="_blank">The government squeezes in one more startup stake before 2027</a></span>
+                <span class="feed">TechCrunch</span>
+                <span class="time">2027-01-01 00:27</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -147,20 +165,29 @@
                 
             </div>
         </div>
-<div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="&#x27;Artificial&#x27; Is the True, Terrifying Sequel to &#x27;The Social Network&#x27;" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://tech.slashdot.org/story/26/12/30/1815225/artificial-is-the-true-terrifying-sequel-to-the-social-network?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">&#x27;Artificial&#x27; Is the True, Terrifying Sequel to &#x27;The Social Network&#x27;</a></span>
-                <span class="feed">Slashdot</span>
-                
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">Development</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-linux"></span>
+                <span class="title"><a href="https://www.phoronix.com/news/Linux-7.5-Older-Laptops-HDR" target="_blank">Linux 7.5 Finally Enables HDR Support For Pre-Icelake Intel Laptops</a></span>
+                <span class="feed">Phoronix</span>
+                <span class="time">2027-01-01 00:48</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2026/12/lrr-dec-2026.webp?resize=406%2C232&amp;ssl=1" alt="Linux Release Roundup (December 2026)" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-ubuntu"></span>
+                <span class="title"><a href="https://www.omgubuntu.co.uk/2026/12/linux-app-release-roundup-december-2026" target="_blank">Linux Release Roundup (December 2026)</a></span>
+                <span class="feed">OMG! Ubuntu</span>
+                <span class="time">2026-12-31 23:58</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -197,24 +224,6 @@
                 <span class="time">2026-12-31 08:42</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-y"></span>
-                <span class="title"><a href="https://symbolic.software/blog/2026-12-30-whatsapp/" target="_blank">WhatsApp&#x27;s Metadata Collection Undermines End-to-End Encryption</a></span>
-                <span class="feed">Hacker News</span>
-                <span class="time">2026-12-31 06:05</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2024/11/flatpak-apps.jpg?resize=406%2C232&amp;ssl=1" alt="Flathub delivered over 1 BILLION app updates in 2026" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-ubuntu"></span>
-                <span class="title"><a href="https://www.omgubuntu.co.uk/2026/12/flathub-1-billion-app-updates-2026" target="_blank">Flathub delivered over 1 BILLION app updates in 2026</a></span>
-                <span class="feed">OMG! Ubuntu</span>
-                <span class="time">2026-12-31 01:52</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section security-news" id="security">
@@ -235,6 +244,15 @@
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
 <div class="story">
+            <img src="https://gizmodo.com/app/uploads/2026/12/Ahsoka-Season-2-1280x853.jpg" alt="‘Ahsoka’ Season 2 Trailer Shows Off Lightsaber Action" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/ahsoka-season-2-trailer-shows-off-lightsaber-action-2000859299" target="_blank">‘Ahsoka’ Season 2 Trailer Shows Off Lightsaber Action</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2027-01-01 01:50</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/Nick-Offernan-as-Parks-and-Rec-s-Ron-Swanson.jpg?fit=1280%2C706&amp;quality=89&amp;ssl=1" alt="&quot;Awful AI Tools&quot; tracks their tricky telemetry" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-arrow-right"></span>
@@ -250,6 +268,15 @@
                 <span class="title"><a href="https://lifehacker.com/health/how-to-find-how-much-an-empty-gym-machine-weighs?utm_medium=RSS" target="_blank">Where to Find How Much an Empty Gym Machine Weighs</a></span>
                 <span class="feed">Lifehacker</span>
                 <span class="time">2026-12-31 20:59</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://kotaku.com/app/uploads/2026/12/Antopolis-The-Ant-Colony-Simulator-pirated-image-with-Amelie-FitGirl-altered-image.jpg" alt="Anti-Piracy Measure Reportedly Morphs Cutesy New Ant Colony Sim Into A Horror Game With Multiple Endings" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://kotaku.com/anti-piracy-measure-reportedly-morphs-cutesy-new-ant-colony-sim-into-a-horror-game-with-multiple-endings-2001015289" target="_blank">Anti-Piracy Measure Reportedly Morphs Cutesy New Ant Colony Sim Into A Horror Game With Multiple Endings</a></span>
+                <span class="feed">Kotaku</span>
+                <span class="time">2026-12-31 19:00</span>
             </div>
         </div>
 <div class="story">
@@ -270,29 +297,20 @@
                 <span class="time">2026-12-31 03:44</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://gizmodo.com/app/uploads/2026/11/nsa-headquarters-fort-meade-1280x853.jpg" alt="NSA Discloses AI-Fueled Encryption Discoveries Affect Widely Used P-256 Algorithm, Others" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-computer"></span>
-                <span class="title"><a href="https://gizmodo.com/nsa-discloses-ai-fueled-encryption-discoveries-affect-widely-used-p-256-algorithm-others-2000859164" target="_blank">NSA Discloses AI-Fueled Encryption Discoveries Affect Widely Used P-256 Algorithm, Others</a></span>
-                <span class="feed">Gizmodo</span>
-                <span class="time">2026-12-31 02:48</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/baker.jpg?fit=1034%2C654&amp;quality=89&amp;ssl=1" alt="Alabama&#x27;s suspended Chief Justice wants her gavel back" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-arrow-right"></span>
-                <span class="title"><a href="https://boingboing.net/2026/12/30/alabamas-suspended-chief-justice-wants-her-gavel-back.html" target="_blank">Alabama&#x27;s suspended Chief Justice wants her gavel back</a></span>
-                <span class="feed">Boing Boing</span>
-                <span class="time">2026-12-30 23:31</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
 <h2 class="section-header">Daily Comics</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://www.questionablecontent.net/comics/5995.png" alt="DIRECTEMBER: danger close" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-music"></span>
+                <span class="title"><a href="https://questionablecontent.net/view.php?comic=5995" target="_blank">DIRECTEMBER: danger close</a></span>
+                <span class="feed">QC RSS v2</span>
+                <span class="time">2026-12-31 22:41</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://www.smbc-comics.com/comics/1798678899-20261231.webp" alt="Saturday Morning Breakfast Cereal - Hero" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -307,8 +325,8 @@
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 26 | Last 24h: 30 | Total Sources: 41 | With Images: 280 |
-        Last Updated: 22:23 UTC
+        Displayed: 27 | Last 24h: 27 | Total Sources: 41 | With Images: 280 |
+        Last Updated: 03:22 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
