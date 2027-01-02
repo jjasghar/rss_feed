@@ -1,29 +1,38 @@
-<!-- Processing 54 RSS feeds at 2027-01-01 19:17:00 UTC -->
-<!-- Processing: Cyanide & Happiness -->
-<!-- Processing: Questionable Content -->
-<!-- Processing: CNN Top Stories -->
+<!-- Processing 54 RSS feeds at 2027-01-02 00:58:14 UTC -->
+<!-- Processing: XKCD -->
+<!-- Processing: Saturday Morning Breakfast Cereal -->
+<!-- Processing: Penny Arcade -->
+<!-- Processing: Poorly Drawn Lines -->
+<!-- Processing: Girl Genius -->
+<!-- Processing: CNN Breaking News -->
+<!-- Processing: BBC World News -->
 <!-- Processing: NPR News -->
+<!-- Processing: CBC News -->
+<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
 <!-- Processing: Reuters Top News -->
 <!-- Processing: Associated Press Breaking -->
-<!-- Processing: ABC News Breaking -->
-<!-- Processing: NBC News Breaking -->
+<!-- Processing: Guardian World News -->
+<!-- Processing: Sky News World -->
+<!-- Processing: TechCrunch -->
+<!-- Processing: O'Reilly Radar -->
+<!-- Processing: WIRED -->
 <!-- Processing: Slashdot -->
 <!-- Processing: Lobsters Python -->
-<!-- Processing: Hacker News -->
 <!-- Processing: Dev.to -->
 <!-- Processing: StackOverflow Blog -->
-<!-- Processing: DistroWatch -->
-<!-- Processing: Linux.com -->
+<!-- Processing: It's FOSS -->
 <!-- Processing: GitHub Blog -->
-<!-- Processing: InfoQ -->
+<!-- Processing: GitLab Blog -->
 <!-- Processing: DZone -->
 <!-- Processing: Martin Fowler -->
+<!-- Processing: The Pragmatic Engineer -->
 <!-- Processing: Lifehacker -->
 <!-- Processing: Gizmodo -->
-<!-- Generated 10 new posts out of 21 feeds processed -->
+<!-- Processing: Krebs on Security -->
+<!-- Generated 10 new posts out of 29 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">The Daily Digest</h1>
-    <div class="newspaper-date">Friday, January 01, 2027 - 19:17 UTC</div>
+    <h1 class="newspaper-title">News Nest Network</h1>
+    <div class="newspaper-date">Saturday, January 02, 2027 - 00:58 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -40,12 +49,30 @@
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
 <div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-radio"></span>
+                <span class="title"><a href="https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran" target="_blank">The U.S. and Israel have launched new strikes against Iran</a></span>
+                <span class="feed">NPR Topics: News</span>
+                <span class="time">2027-01-01 23:48</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://s.abcnews.com/images/US/california-storm-main_1798803355486_hpMain_4x3t_384.jpg" alt="Rose Bowl game postponed amid safety concerns due to severe storm hitting West Coast" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-tv"></span>
                 <span class="title"><a href="https://abcnews.com/US/millions-extreme-flood-mudslide-threats-amid-west-coast/story?id=139296613" target="_blank">Rose Bowl game postponed amid safety concerns due to severe storm hitting West Coast</a></span>
                 <span class="feed">ABC News: Top Stories</span>
                 <span class="time">2027-01-01 19:07</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg" alt="Kashmir villagers tell BBC they dug for avalanche survivors for days" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-earth-americas"></span>
+                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss" target="_blank">Kashmir villagers tell BBC they dug for avalanche survivors for days</a></span>
+                <span class="feed">BBC News</span>
+                <span class="time">2027-01-01 17:37</span>
             </div>
         </div>
 <div class="story">
@@ -67,30 +94,12 @@
             </div>
         </div>
 <div class="story">
-            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg" alt="More than 40 dead and dozens missing in Kashmir avalanche that buried village" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <img src="https://e3.365dm.com/27/01/1920x1080/skynews-ukraine-russia-drone_7445679.jpg?20270101154117" alt="Ukraine and Russia accuse each other of thousands of New Year truce violations" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
-                <span class="fa fa-fw fa-earth-americas"></span>
-                <span class="title"><a href="https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss" target="_blank">More than 40 dead and dozens missing in Kashmir avalanche that buried village</a></span>
-                <span class="feed">BBC News</span>
-                <span class="time">2027-01-01 11:53</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-globe"></span>
-                <span class="title"><a href="https://www.aljazeera.com/video/newsfeed/2027/1/1/who-did-new-year-best-the-world-welcomes-2027?traffic_source=rss" target="_blank">Who did New Year best? The world welcomes 2027</a></span>
-                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
-                <span class="time">2027-01-01 11:37</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-shield"></span>
-                <span class="title"><a href="https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups" target="_blank">DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups</a></span>
-                <span class="feed">World news | The Guardian</span>
-                <span class="time">2027-01-01 10:45</span>
+                <span class="fa fa-fw fa-satellite"></span>
+                <span class="title"><a href="https://news.sky.com/story/ukraine-and-russia-accuse-each-other-of-thousands-of-new-year-truce-violations-13629101" target="_blank">Ukraine and Russia accuse each other of thousands of New Year truce violations</a></span>
+                <span class="feed">World News - Breaking international news and headlines | Sky News</span>
+                <span class="time">2027-01-01 15:20</span>
             </div>
         </div>
 </div>
@@ -98,6 +107,24 @@
 <div class="news-section tech-news" id="tech">
 <h2 class="section-header">Technology</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-microchip"></span>
+                <span class="title"><a href="https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/" target="_blank">How to regain control of your feed if you’re sticking with social media</a></span>
+                <span class="feed">TechCrunch</span>
+                <span class="time">2027-01-01 18:00</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://media.wired.com/photos/6b30ba833aa86e463c042af1/master/pass/Review--Hyte-Y50-RGB-Essential-Aesthetics-Case.jpg" alt="Hyte Y50 Review: A PC Case With Endless Aura" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-bolt"></span>
+                <span class="title"><a href="https://www.wired.com/review/hyte-y50/" target="_blank">Hyte Y50 Review: A PC Case With Endless Aura</a></span>
+                <span class="feed">WIRED</span>
+                <span class="time">2027-01-01 12:00</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://media.wired.com/photos/6b25cac6e8a605bae26b5ded/master/pass/The-Best-Humidifiers-for-Dry-Winter-Air.jpg" alt="Best Humidifier for Home, Travel &amp; More (2026)" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -108,21 +135,12 @@
             </div>
         </div>
 <div class="story">
-            
+            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="US Enacts First Law Regulating Prediction Market Bets" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
-                <span class="fa fa-fw fa-microchip"></span>
-                <span class="title"><a href="https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/" target="_blank">The government squeezes in one more startup stake before 2027</a></span>
-                <span class="feed">TechCrunch</span>
-                <span class="time">2027-01-01 00:27</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-laptop"></span>
-                <span class="title"><a href="https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year" target="_blank">What made California storms bad enough to postpone the Rose Parade</a></span>
-                <span class="feed">The Verge</span>
-                <span class="time">2026-12-31 19:24</span>
+                <span class="fa fa-fw fa-comments"></span>
+                <span class="title"><a href="https://news.slashdot.org/story/26/12/31/2013223/us-enacts-first-law-regulating-prediction-market-bets?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">US Enacts First Law Regulating Prediction Market Bets</a></span>
+                <span class="feed">Slashdot</span>
+                
             </div>
         </div>
 <div class="story">
@@ -143,20 +161,20 @@
                 
             </div>
         </div>
-<div class="story">
-            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Ask Slashdot: Was 2026 the Year We Stopped Writing Code?" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-comments"></span>
-                <span class="title"><a href="https://ask.slashdot.org/story/26/12/31/049207/ask-slashdot-was-2026-the-year-we-stopped-writing-code?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Ask Slashdot: Was 2026 the Year We Stopped Writing Code?</a></span>
-                <span class="feed">Slashdot</span>
-                
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">Development</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-code"></span>
+                <span class="title"><a href="https://dev.to/daniel_berglund/why-a-missing-parcel-went-to-the-login-queue-in-scikit-learn-395n" target="_blank">Why a missing parcel went to the login queue in scikit-learn</a></span>
+                <span class="feed">DEV Community</span>
+                <span class="time">2027-01-02 00:48</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -202,20 +220,20 @@
                 <span class="time">2027-01-01 11:48</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://res.infoq.com/news/2027/01/malicious-skills-infostealer/en/headerimage/generatedHeaderImage-1798787583821.jpg" alt="LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-info-circle"></span>
-                <span class="title"><a href="https://www.infoq.com/news/2027/01/malicious-skills-infostealer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills</a></span>
-                <span class="feed">InfoQ</span>
-                <span class="time">2027-01-01 08:08</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section lifestyle-news" id="lifestyle">
 <h2 class="section-header">Lifestyle & Culture</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://gizmodo.com/app/uploads/2026/01/iran-btc-1280x854.jpg" alt="US Says It’s Giving Nearly $475 Million of the Crypto It Seized From Iran to Terrorism Victims" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-computer"></span>
+                <span class="title"><a href="https://gizmodo.com/us-says-its-giving-nearly-475-million-of-the-crypto-it-seized-from-iran-to-terrorism-victims-2000859408" target="_blank">US Says It’s Giving Nearly $475 Million of the Crypto It Seized From Iran to Terrorism Victims</a></span>
+                <span class="feed">Gizmodo</span>
+                <span class="time">2027-01-01 22:52</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://gizmodo.com/app/uploads/2027/01/GettyImages-2305000045-1280x853.jpg" alt="Virginia Becomes the Latest State to Declare a State of Emergency Over Cyberattacks" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -234,29 +252,20 @@
                 <span class="time">2027-01-01 01:50</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/Nick-Offernan-as-Parks-and-Rec-s-Ron-Swanson.jpg?fit=1280%2C706&amp;quality=89&amp;ssl=1" alt="&quot;Awful AI Tools&quot; tracks their tricky telemetry" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-arrow-right"></span>
-                <span class="title"><a href="https://boingboing.net/2026/12/31/awful-ai-tools-tracks-their-tricky-telemetry.html" target="_blank">&quot;Awful AI Tools&quot; tracks their tricky telemetry</a></span>
-                <span class="feed">Boing Boing</span>
-                <span class="time">2026-12-31 22:09</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://lifehacker.com/imagery/articles/01MB6XKF0DM9N37W5CQPFVTQ2Z/hero-image.jpg" alt="Where to Find How Much an Empty Gym Machine Weighs" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-life-ring"></span>
-                <span class="title"><a href="https://lifehacker.com/health/how-to-find-how-much-an-empty-gym-machine-weighs?utm_medium=RSS" target="_blank">Where to Find How Much an Empty Gym Machine Weighs</a></span>
-                <span class="feed">Lifehacker</span>
-                <span class="time">2026-12-31 20:59</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section webcomics-section" id="webcomics">
 <h2 class="section-header">Daily Comics</h2>
 <div class="stories-container">
+<div class="story">
+            <img src="https://www.smbc-comics.com/comics/1798835185-20270101.webp" alt="Saturday Morning Breakfast Cereal - Poem" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-smile"></span>
+                <span class="title"><a href="https://www.smbc-comics.com/comic/poem" target="_blank">Saturday Morning Breakfast Cereal - Poem</a></span>
+                <span class="feed">Saturday Morning Breakfast Cereal</span>
+                <span class="time">2027-01-01 20:28</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -266,22 +275,13 @@
                 <span class="time">2027-01-01 08:01</span>
             </div>
         </div>
-<div class="story">
-            <img src="https://www.questionablecontent.net/comics/5995.png" alt="DIRECTEMBER: danger close" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-music"></span>
-                <span class="title"><a href="https://questionablecontent.net/view.php?comic=5995" target="_blank">DIRECTEMBER: danger close</a></span>
-                <span class="feed">QC RSS v2</span>
-                <span class="time">2026-12-31 22:41</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 24 | Last 24h: 28 | Total Sources: 41 | With Images: 284 |
-        Last Updated: 19:17 UTC
+        Displayed: 23 | Last 24h: 26 | Total Sources: 41 | With Images: 284 |
+        Last Updated: 00:58 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
