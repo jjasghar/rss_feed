@@ -1,33 +1,34 @@
-<!-- Processing 54 RSS feeds at 2027-01-02 07:27:35 UTC -->
+<!-- Processing 54 RSS feeds at 2027-01-02 14:55:13 UTC -->
+<!-- Processing: XKCD -->
 <!-- Processing: Saturday Morning Breakfast Cereal -->
+<!-- Processing: Penny Arcade -->
 <!-- Processing: Garfield -->
 <!-- Processing: Dilbert -->
+<!-- Processing: Cyanide & Happiness -->
 <!-- Processing: Questionable Content -->
-<!-- Processing: CNN Top Stories -->
+<!-- Processing: Dinosaur Comics -->
+<!-- Processing: CNN Breaking News -->
 <!-- Processing: BBC Breaking News -->
 <!-- Processing: Al Jazeera Breaking News -->
 <!-- Processing: NPR News -->
-<!-- Processing: CBC News -->
-<!-- Error processing https://rss.cbc.ca/lineup/topstories.xml: The read operation timed out -->
+<!-- Processing: Reuters World News -->
 <!-- Processing: ABC News Breaking -->
-<!-- Processing: Guardian World News -->
-<!-- Processing: O'Reilly Radar -->
-<!-- Processing: WIRED -->
+<!-- Processing: TechCrunch -->
+<!-- Processing: Ars Technica -->
+<!-- Processing: Lobsters Python -->
 <!-- Processing: Hacker News -->
-<!-- Processing: It's FOSS -->
-<!-- Processing: OMG! Ubuntu -->
-<!-- Processing: DistroWatch -->
-<!-- Processing: Red Hat Blog -->
-<!-- Processing: GitHub Blog -->
-<!-- Processing: GitLab Blog -->
-<!-- Processing: The Pragmatic Engineer -->
+<!-- Processing: StackOverflow Blog -->
+<!-- Processing: Phoronix Linux News -->
+<!-- Processing: Ubuntu Blog -->
+<!-- Processing: InfoQ -->
+<!-- Processing: Coding Horror -->
 <!-- Processing: Lifehacker -->
-<!-- Processing: Gizmodo -->
-<!-- Processing: Schneier on Security -->
-<!-- Generated 9 new posts out of 24 feeds processed -->
+<!-- Processing: Kotaku -->
+<!-- Processing: Krebs on Security -->
+<!-- Generated 9 new posts out of 26 feeds processed -->
 <div class="newspaper-header">
-    <h1 class="newspaper-title">The Update Universe</h1>
-    <div class="newspaper-date">Saturday, January 02, 2027 - 07:27 UTC</div>
+    <h1 class="newspaper-title">The Byte Beacon</h1>
+    <div class="newspaper-date">Saturday, January 02, 2027 - 14:55 UTC</div>
     <div class="newspaper-subtitle">Your Personal News Aggregator</div>
 </div>
 
@@ -43,6 +44,33 @@
 <div class="news-section breaking-news" id="breaking">
 <h2 class="section-header">Breaking News</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-globe"></span>
+                <span class="title"><a href="https://www.aljazeera.com/features/longform/2027/1/2/the-curious-case-of-indias-lost-property-detective?traffic_source=rss" target="_blank">The curious case of India’s lost property detective</a></span>
+                <span class="feed">Al Jazeera – Breaking News, World News and Video from Al Jazeera</span>
+                <span class="time">2027-01-02 14:49</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://s.abcnews.com/images/US/abcnewsl-abc-ml-250107_1736267930625_hpMain_4x3t_384.jpg" alt="LIVE:  Trump holds news conference after new strikes on Iran" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-tv"></span>
+                <span class="title"><a href="https://abcnews.com/video/41463246/" target="_blank">LIVE:  Trump holds news conference after new strikes on Iran</a></span>
+                <span class="feed">ABC News: Top Stories</span>
+                <span class="time">2027-01-02 13:51</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-radio"></span>
+                <span class="title"><a href="https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference" target="_blank">Trump holds news conference on renewed attacks on Iran</a></span>
+                <span class="feed">NPR Topics: News</span>
+                <span class="time">2027-01-02 13:06</span>
+            </div>
+        </div>
 <div class="story">
             <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg" alt="Burnham urged alternative to Iran strikes in Trump call, No 10 says" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
@@ -70,33 +98,6 @@
                 <span class="time">2027-01-02 05:35</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana" target="_blank">Cuba shows strike damage as U.S. intelligence offers cautious assessment</a></span>
-                <span class="feed">NPR Topics: News</span>
-                <span class="time">2027-01-02 03:38</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-radio"></span>
-                <span class="title"><a href="https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran" target="_blank">The U.S. and Israel have launched new strikes against Iran</a></span>
-                <span class="feed">NPR Topics: News</span>
-                <span class="time">2027-01-01 23:48</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://s.abcnews.com/images/US/california-storm-main_1798803355486_hpMain_4x3t_384.jpg" alt="Rose Bowl game postponed amid safety concerns due to severe storm hitting West Coast" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-tv"></span>
-                <span class="title"><a href="https://abcnews.com/US/millions-extreme-flood-mudslide-threats-amid-west-coast/story?id=139296613" target="_blank">Rose Bowl game postponed amid safety concerns due to severe storm hitting West Coast</a></span>
-                <span class="feed">ABC News: Top Stories</span>
-                <span class="time">2027-01-01 19:07</span>
-            </div>
-        </div>
 </div>
 </div>
 <div class="news-section tech-news" id="tech">
@@ -112,30 +113,21 @@
             </div>
         </div>
 <div class="story">
+            <img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-500x500.jpg" alt="Exotic quantum vortexes can be modeled with soap bubbles" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-cog"></span>
+                <span class="title"><a href="https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/" target="_blank">Exotic quantum vortexes can be modeled with soap bubbles</a></span>
+                <span class="feed">Ars Technica</span>
+                <span class="time">2027-01-01 19:01</span>
+            </div>
+        </div>
+<div class="story">
             
             <div class="story-content">
                 <span class="fa fa-fw fa-microchip"></span>
                 <span class="title"><a href="https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/" target="_blank">How to regain control of your feed if you’re sticking with social media</a></span>
                 <span class="feed">TechCrunch</span>
                 <span class="time">2027-01-01 18:00</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://media.wired.com/photos/6b30ba833aa86e463c042af1/master/pass/Review--Hyte-Y50-RGB-Essential-Aesthetics-Case.jpg" alt="Hyte Y50 Review: A PC Case With Endless Aura" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-bolt"></span>
-                <span class="title"><a href="https://www.wired.com/review/hyte-y50/" target="_blank">Hyte Y50 Review: A PC Case With Endless Aura</a></span>
-                <span class="feed">WIRED</span>
-                <span class="time">2027-01-01 12:00</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://media.wired.com/photos/6b25cac6e8a605bae26b5ded/master/pass/The-Best-Humidifiers-for-Dry-Winter-Air.jpg" alt="Best Humidifier for Home, Travel &amp; More (2026)" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-bolt"></span>
-                <span class="title"><a href="https://www.wired.com/story/best-humidifiers/" target="_blank">Best Humidifier for Home, Travel &amp; More (2026)</a></span>
-                <span class="feed">WIRED</span>
-                <span class="time">2027-01-01 11:34</span>
             </div>
         </div>
 <div class="story">
@@ -156,11 +148,47 @@
                 
             </div>
         </div>
+<div class="story">
+            <img src="https://a.fsdn.com/sd/twitter_icon_large.png" alt="Scientists Turned Fish Cells Into Lasers" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-comments"></span>
+                <span class="title"><a href="https://science.slashdot.org/story/26/12/30/0745256/scientists-turned-fish-cells-into-lasers?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank">Scientists Turned Fish Cells Into Lasers</a></span>
+                <span class="feed">Slashdot</span>
+                
+            </div>
+        </div>
 </div>
 </div>
 <div class="news-section dev-news" id="dev">
 <h2 class="section-header">Development</h2>
 <div class="stories-container">
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-linux"></span>
+                <span class="title"><a href="https://www.phoronix.com/news/Plasma-6.9-Locker-Less-RAM" target="_blank">KDE Plasma 6.9 Screen Locker Consuming Less RAM, Other Nice Improvements</a></span>
+                <span class="feed">Phoronix</span>
+                <span class="time">2027-01-02 14:02</span>
+            </div>
+        </div>
+<div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-y"></span>
+                <span class="title"><a href="https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/" target="_blank">CoMaps release 2026.12.27 – Indoor maps</a></span>
+                <span class="feed">Hacker News</span>
+                <span class="time">2027-01-02 13:29</span>
+            </div>
+        </div>
+<div class="story">
+            <img src="https://res.infoq.com/news/2027/01/rune-ide/en/headerimage/generatedHeaderImage-1798837580504.jpg" alt="Rune, an OSS Go-Based Native GPU-Accelerated IDE, with a Contributor Revenue-Sharing Program" class="story-image" loading="lazy" onerror="this.style.display='none'">
+            <div class="story-content">
+                <span class="fa fa-fw fa-info-circle"></span>
+                <span class="title"><a href="https://www.infoq.com/news/2027/01/rune-ide/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank">Rune, an OSS Go-Based Native GPU-Accelerated IDE, with a Contributor Revenue-Sharing Program</a></span>
+                <span class="feed">InfoQ</span>
+                <span class="time">2027-01-02 05:05</span>
+            </div>
+        </div>
 <div class="story">
             
             <div class="story-content">
@@ -186,33 +214,6 @@
                 <span class="title"><a href="https://dev.to/ninjazum/how-i-built-a-reproducible-backtesting-engine-with-nodejs-typescript-and-mcp-23h8" target="_blank">How I Built a Reproducible Backtesting Engine with Node.js, TypeScript and MCP</a></span>
                 <span class="feed">DEV Community</span>
                 <span class="time">2027-01-01 19:13</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-y"></span>
-                <span class="title"><a href="https://microsoft.github.io/TRELLIS.3/" target="_blank">TRELLIS.3</a></span>
-                <span class="feed">Hacker News</span>
-                <span class="time">2027-01-01 17:06</span>
-            </div>
-        </div>
-<div class="story">
-            <img src="https://i0.wp.com/www.omgubuntu.co.uk/wp-content/uploads/2026/06/proton-drive-linux.webp?resize=406%2C232&amp;ssl=1" alt="Proton Drive’s Linux client is in testing (for a lucky few)" class="story-image" loading="lazy" onerror="this.style.display='none'">
-            <div class="story-content">
-                <span class="fa fa-fw fa-ubuntu"></span>
-                <span class="title"><a href="https://www.omgubuntu.co.uk/2027/01/proton-drive-linux-app-in-testing" target="_blank">Proton Drive’s Linux client is in testing (for a lucky few)</a></span>
-                <span class="feed">OMG! Ubuntu</span>
-                <span class="time">2027-01-01 16:40</span>
-            </div>
-        </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-stack-overflow"></span>
-                <span class="title"><a href="https://stackoverflow.blog/2027/01/01/no-dumb-questions-mcp/" target="_blank">No Dumb Questions: What is an MCP server and why do I care?</a></span>
-                <span class="feed">Stack Overflow Blog</span>
-                <span class="time">2027-01-01 15:00</span>
             </div>
         </div>
 </div>
@@ -267,6 +268,15 @@
 <h2 class="section-header">Daily Comics</h2>
 <div class="stories-container">
 <div class="story">
+            
+            <div class="story-content">
+                <span class="fa fa-fw fa-gamepad"></span>
+                <span class="title"><a href="https://www.penny-arcade.com/news/post/2027/01/02/the-cult-of-the-spool" target="_blank">The Cult Of The Spool</a></span>
+                <span class="feed">Penny Arcade</span>
+                <span class="time">2027-01-02 05:23</span>
+            </div>
+        </div>
+<div class="story">
             <img src="https://www.smbc-comics.com/comics/1798835185-20270101.webp" alt="Saturday Morning Breakfast Cereal - Poem" class="story-image" loading="lazy" onerror="this.style.display='none'">
             <div class="story-content">
                 <span class="fa fa-fw fa-smile"></span>
@@ -275,22 +285,13 @@
                 <span class="time">2027-01-01 20:28</span>
             </div>
         </div>
-<div class="story">
-            
-            <div class="story-content">
-                <span class="fa fa-fw fa-gamepad"></span>
-                <span class="title"><a href="https://www.penny-arcade.com/comic/2027/01/01/the-cult-of-the-spool" target="_blank">The Cult Of The Spool</a></span>
-                <span class="feed">Penny Arcade</span>
-                <span class="time">2027-01-01 08:01</span>
-            </div>
-        </div>
 </div>
 </div>
 
 <div class="newspaper-footer">
     <div class="stats">
-        Displayed: 24 | Last 24h: 34 | Total Sources: 41 | With Images: 283 |
-        Last Updated: 07:27 UTC
+        Displayed: 24 | Last 24h: 31 | Total Sources: 41 | With Images: 283 |
+        Last Updated: 14:55 UTC
     </div>
     <div class="footer-note">
         Showing recent articles (max 6 per section) • Updated every hour • Built with ❤️ using RSS feeds
